@@ -3,7 +3,7 @@
 	(generator "eeschema")
 	(generator_version "10.0")
 	(uuid "3b485aaf-0d2e-415b-b880-0effb00f7fd6")
-	(paper "A4")
+	(paper "A3")
 	(title_block
 		(title "Controlleur PWM")
 		(date "2026-11-26")
@@ -2685,6 +2685,722 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Alim_EPTM:TEN_60-4812WIN"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TEN 60-4812WIN"
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Alim_EPTM:TEN_60WIN_TRP"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Convertisseur DC/DC isolé 60 W, entrée 18-75 VDC (48 V nominal), sortie 12 VDC 5 A, boîtier 2\" x 1\" traversant, TRACO POWER TEN 60-4812WIN. REMOTE ouvert = marche."
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "DC/DC isole 48V 12V TRACO TEN60"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "TEN?60WIN*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TEN_60-4812WIN_0_1"
+				(rectangle
+					(start -7.62 7.62)
+					(end 7.62 -7.62)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "TEN_60-4812WIN_1_1"
+				(pin passive line
+					(at -10.16 5.08 0)
+					(length 2.54)
+					(name "+VIN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -10.16 0 0)
+					(length 2.54)
+					(name "-VIN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -10.16 -5.08 0)
+					(length 2.54)
+					(name "REMOTE"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 10.16 5.08 180)
+					(length 2.54)
+					(name "+VOUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 0 180)
+					(length 2.54)
+					(name "-VOUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 10.16 -5.08 180)
+					(length 2.54)
+					(name "TRIM"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Alim_EPTM:TSR_2-2450"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TSR 2-2450"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Alim_EPTM:TRACO_TSR-2_THT"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Régulateur à découpage 5 V 2 A, entrée 6,5-36 VDC, SIP-3 compatible 78xx, TRACO POWER TSR 2-2450. Brochage : 1 +Vin, 2 GND, 3 +Vout."
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "regulateur decoupage 5V TRACO TSR2"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "TRACO?TSR*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TSR_2-2450_0_1"
+				(rectangle
+					(start -5.08 2.54)
+					(end 5.08 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "TSR_2-2450_1_1"
+				(pin passive line
+					(at -7.62 0 0)
+					(length 2.54)
+					(name "VIN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 7.62 0 180)
+					(length 2.54)
+					(name "VOUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Alim_EPTM:D_Schottky_DPAK"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "STPS5H100B"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Alim_EPTM:TO-252-2"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Diode Schottky boîtier DPAK (TO-252) : languette = cathode, les deux pattes (1 et 3) reliées à l'anode (la patte non connectée du composant ne gêne pas). STPS5H100B : 100 V, 5 A."
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode schottky DPAK TO-252"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "TO?252*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "D_Schottky_DPAK_0_1"
+				(polyline
+					(pts
+						(xy -1.27 1.27) (xy -1.27 -1.27) (xy 1.27 0) (xy -1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.905 1.016) (xy 1.905 1.27) (xy 1.27 1.27) (xy 1.27 -1.27) (xy 0.635 -1.27) (xy 0.635 -1.016)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 0) (xy 1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "D_Schottky_DPAK_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Alim_EPTM:D_TVS_Uni"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 2.54 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "SMCJ58A"
+				(at 2.54 -1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Alim_EPTM:D_SMC"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Diode TVS unidirectionnelle (1 = cathode, 2 = anode). SMCJ58A : Vrwm 58 V, 1500 W, SMC."
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode TVS transil unidirectionnelle"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "D*SMC*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "D_TVS_Uni_0_1"
+				(polyline
+					(pts
+						(xy -1.27 -1.27) (xy 1.27 -1.27) (xy 0 1.27) (xy -1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.905 0.635) (xy -1.27 1.27) (xy 1.27 1.27) (xy 1.905 1.905)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -1.27) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "D_TVS_Uni_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Connector:Conn_01x03_Socket"
 			(pin_names
 				(offset 1.016)
@@ -3949,6 +4665,131 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "TestPoint_EPTM:TP"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TP"
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "TP"
+				(at 10.16 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "TestPoint_EPTM:TP_Boucle_D2.2mm_Drill1.0mm"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Point de test : boucle Keystone 5000-5004 ou fil nu, pastille ronde 2,2 mm, trou 1,0 mm, soudé au BOTTOM"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "test point TP boucle Keystone"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "TP_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TP_0_1"
+				(circle
+					(center 3.302 0)
+					(radius 0.762)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TP_1_1"
+				(pin passive line
+					(at 0 0 0)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:+5V"
 			(power global)
 			(pin_numbers
@@ -4229,6 +5070,18 @@
 		(uuid "1332437d-154c-45b9-9854-538c5c777b6c")
 	)
 	(rectangle
+		(start 200.66 114.3)
+		(end 281.94 147.32)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "148de823-f4b6-4ea4-b25f-884b209381cd")
+	)
+	(rectangle
 		(start 120.65 54.61)
 		(end 195.58 140.97)
 		(stroke
@@ -4298,6 +5151,17 @@
 		)
 		(uuid "1902a9d3-3163-484f-bbee-35ce33909327")
 	)
+	(text "raccord : R4 pastille 1"
+		(exclude_from_sim no)
+		(at 252.73 118.11 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "277f51d3-308c-4493-8de9-d3c96736532e")
+	)
 	(text "Microcontrôleur central"
 		(exclude_from_sim no)
 		(at 131.826 53.594 0)
@@ -4308,6 +5172,17 @@
 		)
 		(uuid "40c37a65-89d9-48d6-9e40-eb850537717f")
 	)
+	(text "raccord : R4 pastille 2"
+		(exclude_from_sim no)
+		(at 252.73 143.51 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4808c17f-4d7c-4d44-bc7b-a2d00ee9c434")
+	)
 	(text "Quartz pic"
 		(exclude_from_sim no)
 		(at 62.23 15.494 0)
@@ -4317,6 +5192,17 @@
 			)
 		)
 		(uuid "516542a1-5edc-4cba-8889-2fb10c470974")
+	)
+	(text "raccord : R13 pastille 2"
+		(exclude_from_sim no)
+		(at 252.73 125.73 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "65abad24-0b60-40e1-ae97-bf92259224eb")
 	)
 	(text "Communication RS485"
 		(exclude_from_sim no)
@@ -4349,7 +5235,7 @@
 		)
 		(uuid "9722d713-b046-4c11-8c41-2118c2d82edb")
 	)
-	(text "5V alim : pin 8 weidmuller du controlleur sur le kart\nGND : pin1 du weidmuller du controlleur sur le kart"
+	(text "J10 : 2 = +48 V batterie, 1 = GND_BAT\nF1 -> U6 (5 V) ; F2 -> VBUS 12 V"
 		(exclude_from_sim no)
 		(at 175.006 19.812 0)
 		(effects
@@ -4370,6 +5256,38 @@
 		)
 		(uuid "aee542a8-dd1d-42e9-b4a4-450c3696b97b")
 	)
+	(text "raccord : J2 broche 2"
+		(exclude_from_sim no)
+		(at 252.73 133.35 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b3628df4-626d-4517-ae38-8d667d8222ed")
+	)
+	(text "Points de test"
+		(exclude_from_sim no)
+		(at 211.836 113.284 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "bac5a659-dd32-41ad-93fc-064356d306a5")
+	)
+	(text "raccord : R3 pastille 1"
+		(exclude_from_sim no)
+		(at 252.73 138.43 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d7fee29b-ebbd-446a-9855-2e92d95f4899")
+	)
 	(text "Alimentation pic\n"
 		(exclude_from_sim no)
 		(at 112.014 15.494 0)
@@ -4379,100 +5297,6 @@
 			)
 		)
 		(uuid "e9d42123-2149-4680-8103-1083e11f7f94")
-	)
-	(wire
-		(pts
-			(xy 260.35 72.39) (xy 260.35 77.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "46bf68a8-94bd-42e6-832d-c3be772c82ea")
-	)
-	(global_label "VBUS"
-		(shape passive)
-		(at 260.35 72.39 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "e2463d5b-59c6-45ca-8fad-3e29cbb72119")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 260.35 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 190.5 30.48) (xy 190.5 20.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "976d3999-1202-496f-a5a2-95a43ec261cd")
-	)
-	(wire
-		(pts
-			(xy 190.5 20.32) (xy 195.58 20.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2c4cf84e-60de-48bc-8f90-6eaa693c5dca")
-	)
-	(junction
-		(at 190.5 30.48)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ec836f08-52b2-460c-b6bc-0e36cab04ce7")
-	)
-	(wire
-		(pts
-			(xy 203.2 20.32) (xy 208.28 20.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bbf934e6-4ef9-48ae-8bc1-166b5f1e46bb")
-	)
-	(global_label "VBUS"
-		(shape passive)
-		(at 208.28 20.32 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "227b49c9-d185-4df2-af86-42eac933fd95")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 208.28 20.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
 	)
 	(junction
 		(at 36.83 119.38)
@@ -4523,6 +5347,12 @@
 		(uuid "1c24ac6a-24d4-4bca-b915-a12f40574e04")
 	)
 	(junction
+		(at 248.92 78.74)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1d8d42b7-a318-4d53-b201-b7f8138c9e12")
+	)
+	(junction
 		(at 97.79 78.74)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4569,6 +5399,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3939fa89-ac4f-46d5-91a6-97b301a2e2df")
+	)
+	(junction
+		(at 248.92 88.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3a3fe647-663b-460f-8fd2-05e87ae22850")
 	)
 	(junction
 		(at 95.25 147.32)
@@ -4983,6 +5819,16 @@
 			(type default)
 		)
 		(uuid "036f3f17-b5b0-4227-aedd-9d36c5148bd4")
+	)
+	(wire
+		(pts
+			(xy 227.33 118.11) (xy 232.41 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "046a6737-12a3-4220-bd47-a74fb26c29ad")
 	)
 	(wire
 		(pts
@@ -5406,6 +6252,16 @@
 	)
 	(wire
 		(pts
+			(xy 190.5 20.32) (xy 195.58 20.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2c4cf84e-60de-48bc-8f90-6eaa693c5dca")
+	)
+	(wire
+		(pts
 			(xy 90.17 86.36) (xy 86.36 86.36)
 		)
 		(stroke
@@ -5413,16 +6269,6 @@
 			(type default)
 		)
 		(uuid "2e241a57-5b71-43fa-b20c-30759353f704")
-	)
-	(wire
-		(pts
-			(xy 203.2 30.48) (xy 208.28 30.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2e54ad0c-304f-43c4-ab6e-00c58a975bcc")
 	)
 	(wire
 		(pts
@@ -5493,6 +6339,16 @@
 			(type default)
 		)
 		(uuid "361c032a-5381-49df-88ef-a208da9aa159")
+	)
+	(wire
+		(pts
+			(xy 227.33 138.43) (xy 232.41 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "361d5d73-38fc-492d-9f07-de1d58ff32ac")
 	)
 	(wire
 		(pts
@@ -5626,6 +6482,16 @@
 	)
 	(wire
 		(pts
+			(xy 227.33 133.35) (xy 232.41 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "42967357-d57c-42bb-8e01-c57602ede685")
+	)
+	(wire
+		(pts
 			(xy 115.57 30.48) (xy 115.57 26.67)
 		)
 		(stroke
@@ -5653,6 +6519,16 @@
 			(type default)
 		)
 		(uuid "46ac20f4-eed0-4ef1-bd65-801ec41b59dc")
+	)
+	(wire
+		(pts
+			(xy 260.35 72.39) (xy 260.35 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "46bf68a8-94bd-42e6-832d-c3be772c82ea")
 	)
 	(wire
 		(pts
@@ -5943,6 +6819,16 @@
 			(type default)
 		)
 		(uuid "6603e309-709f-4061-adb7-0457efc7d110")
+	)
+	(wire
+		(pts
+			(xy 227.33 143.51) (xy 232.41 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "674d74e0-c058-467e-b17c-6a4afc970a57")
 	)
 	(wire
 		(pts
@@ -6466,16 +7352,6 @@
 	)
 	(wire
 		(pts
-			(xy 208.28 43.18) (xy 190.5 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "91741a28-2f36-4863-bdb0-17d730bbb7fc")
-	)
-	(wire
-		(pts
 			(xy 90.17 100.33) (xy 90.17 86.36)
 		)
 		(stroke
@@ -6533,6 +7409,26 @@
 			(type default)
 		)
 		(uuid "94532c2d-29e1-4851-a3c4-a8b9725a41ef")
+	)
+	(wire
+		(pts
+			(xy 227.33 125.73) (xy 232.41 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "954c589d-0f51-4bca-9488-efcf65cb6a37")
+	)
+	(wire
+		(pts
+			(xy 190.5 30.48) (xy 190.5 20.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "976d3999-1202-496f-a5a2-95a43ec261cd")
 	)
 	(wire
 		(pts
@@ -6626,6 +7522,26 @@
 	)
 	(wire
 		(pts
+			(xy 248.92 88.9) (xy 248.92 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a0a2b4e1-9f02-4a60-b86c-c51970addbf7")
+	)
+	(wire
+		(pts
+			(xy 248.92 78.74) (xy 248.92 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a12f5f91-6726-4d13-a06b-900d78c1b38b")
+	)
+	(wire
+		(pts
 			(xy 261.62 100.33) (xy 261.62 99.06)
 		)
 		(stroke
@@ -6713,16 +7629,6 @@
 			(type default)
 		)
 		(uuid "ae541926-e0e3-4161-9134-6d759b764010")
-	)
-	(wire
-		(pts
-			(xy 190.5 38.1) (xy 190.5 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b0c662e0-fa12-4840-8c2f-831e850140cb")
 	)
 	(wire
 		(pts
@@ -6833,6 +7739,16 @@
 			(type default)
 		)
 		(uuid "badeba45-0870-4e90-b2db-c1927a58ad7c")
+	)
+	(wire
+		(pts
+			(xy 203.2 20.32) (xy 208.28 20.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bbf934e6-4ef9-48ae-8bc1-166b5f1e46bb")
 	)
 	(wire
 		(pts
@@ -7426,16 +8342,6 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 30.48) (xy 190.5 35.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fe43f829-b68d-4eff-bbab-c9adfd00cadf")
-	)
-	(wire
-		(pts
 			(xy 95.25 81.28) (xy 86.36 81.28)
 		)
 		(stroke
@@ -7481,6 +8387,30 @@
 		(uuid "2107c4c5-5183-486e-8f6f-69bf4ac658af")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 100.7147 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "VBUS"
+		(shape passive)
+		(at 208.28 20.32 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "227b49c9-d185-4df2-af86-42eac933fd95")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 208.28 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7777,6 +8707,30 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+	)
+	(global_label "VDD"
+		(shape passive)
+		(at 227.33 133.35 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "67e83839-2d59-4ee5-a36d-cbb0bced4552")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 220.7214 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 	)
@@ -8164,6 +9118,54 @@
 			)
 		)
 	)
+	(global_label "RS485_A"
+		(shape bidirectional)
+		(at 227.33 138.43 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "caaa2528-7592-42eb-9732-6050b4697108")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 215.0757 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "RS485_B"
+		(shape bidirectional)
+		(at 227.33 143.51 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "cefa3cc8-6e38-4d8f-a183-be89f2cda94e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 214.8943 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "TX1"
 		(shape bidirectional)
 		(at 222.25 87.63 180)
@@ -8177,6 +9179,54 @@
 		(uuid "df56dee1-3e2e-4a99-a478-53f423ce914b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 214.7669 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "VBUS"
+		(shape passive)
+		(at 260.35 72.39 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e2463d5b-59c6-45ca-8fad-3e29cbb72119")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 260.35 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "RS485_B"
+		(shape bidirectional)
+		(at 248.92 91.44 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ef644154-e30b-4899-83ab-025d3d24a5e7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 248.92 103.8757 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8225,6 +9275,30 @@
 		(uuid "f20dcca4-2dd9-469b-85a6-2dd04574ea1b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 53.12 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "RS485_A"
+		(shape bidirectional)
+		(at 248.92 76.2 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f922d84c-a07b-4a22-a710-39b639b1aacb")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 248.92 63.9457 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8395,6 +9469,84 @@
 			(project "001_Controlleur_PWM"
 				(path "/3b485aaf-0d2e-415b-b880-0effb00f7fd6"
 					(reference "C4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TestPoint_EPTM:TP")
+		(at 232.41 143.51 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0a9cd323-3eab-4812-9681-b2f530110899")
+		(property "Reference" "TP5"
+			(at 237.49 143.51 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "B"
+			(at 242.57 143.51 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint_EPTM:TP_Boucle_D2.2mm_Drill1.0mm"
+			(at 232.41 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 232.41 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Point de test : boucle Keystone 5000-5004 ou fil nu, pastille ronde 2,2 mm, trou 1,0 mm, soudé au BOTTOM"
+			(at 232.41 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c2df2c58-c160-46b3-badc-4e7c3a055852")
+		)
+		(instances
+			(project "001_Controlleur_PWM"
+				(path "/3b485aaf-0d2e-415b-b880-0effb00f7fd6"
+					(reference "TP5")
 					(unit 1)
 				)
 			)
@@ -8649,6 +9801,85 @@
 		)
 	)
 	(symbol
+		(lib_id "00_Fuse:Fuse_THT_Clip_5x20_typ52")
+		(at 199.39 20.32 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "18581067-426d-4b80-9de1-9c351e929a46")
+		(property "Reference" "F2"
+			(at 194.31 15.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "T1A"
+			(at 201.93 15.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "00_Fuse:Fuseholder_Clip-5x20mm_P15.00x5.00mm_D1.3mm_Horizontal"
+			(at 199.39 22.098 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 199.39 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Fuse"
+			(at 199.39 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b7ae5430-4d65-46f2-b351-2301010814d5")
+		)
+		(pin "2"
+			(uuid "ae513893-b7dc-4f2f-bb23-839aa35346be")
+		)
+		(instances
+			(project "001_Controlleur_PWM"
+				(path "/3b485aaf-0d2e-415b-b880-0effb00f7fd6"
+					(reference "F2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "00_Mecanic:Spacer_M3x10")
 		(at 185.42 163.83 0)
 		(unit 1)
@@ -8878,6 +10109,84 @@
 			(project "001_Controlleur_PWM"
 				(path "/3b485aaf-0d2e-415b-b880-0effb00f7fd6"
 					(reference "R13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TestPoint_EPTM:TP")
+		(at 232.41 125.73 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "24f9c77b-6d58-4f01-a60d-d09c8eb48d2d")
+		(property "Reference" "TP2"
+			(at 237.49 125.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "GND"
+			(at 242.57 125.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint_EPTM:TP_Boucle_D2.2mm_Drill1.0mm_GND"
+			(at 232.41 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 232.41 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Point de test : boucle Keystone 5000-5004 ou fil nu, pastille ronde 2,2 mm, trou 1,0 mm, soudé au BOTTOM"
+			(at 232.41 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f66c1f24-9792-41d8-8220-53fb99366eec")
+		)
+		(instances
+			(project "001_Controlleur_PWM"
+				(path "/3b485aaf-0d2e-415b-b880-0effb00f7fd6"
+					(reference "TP2")
 					(unit 1)
 				)
 			)
@@ -10599,6 +11908,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 227.33 125.73 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "63b545af-45f9-4244-bfd7-faabf3bac67c")
+		(property "Reference" "#PWR021"
+			(at 227.33 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 227.33 130.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 227.33 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 227.33 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 227.33 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b5575dbd-7b74-4c16-87d2-0cb8dea7dd6f")
+		)
+		(instances
+			(project "001_Controlleur_PWM"
+				(path "/3b485aaf-0d2e-415b-b880-0effb00f7fd6"
+					(reference "#PWR021")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "00_Mecanic:Spacer_M3x10")
 		(at 198.12 163.83 0)
 		(unit 1)
@@ -11228,6 +12615,84 @@
 			(project "001_Controlleur_PWM"
 				(path "/3b485aaf-0d2e-415b-b880-0effb00f7fd6"
 					(reference "C5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TestPoint_EPTM:TP")
+		(at 232.41 118.11 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7e66475b-3545-4171-84cc-72b0b9172be1")
+		(property "Reference" "TP1"
+			(at 237.49 118.11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "GND"
+			(at 242.57 118.11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint_EPTM:TP_Boucle_D2.2mm_Drill1.0mm_GND"
+			(at 232.41 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 232.41 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Point de test : boucle Keystone 5000-5004 ou fil nu, pastille ronde 2,2 mm, trou 1,0 mm, soudé au BOTTOM"
+			(at 232.41 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "918998f2-c53c-42fb-89c9-4514a49d107e")
+		)
+		(instances
+			(project "001_Controlleur_PWM"
+				(path "/3b485aaf-0d2e-415b-b880-0effb00f7fd6"
+					(reference "TP1")
 					(unit 1)
 				)
 			)
@@ -11963,6 +13428,84 @@
 		)
 	)
 	(symbol
+		(lib_id "TestPoint_EPTM:TP")
+		(at 232.41 138.43 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a5ea4e2d-5c37-4257-a0c5-e1842c709713")
+		(property "Reference" "TP4"
+			(at 237.49 138.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "A"
+			(at 242.57 138.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint_EPTM:TP_Boucle_D2.2mm_Drill1.0mm"
+			(at 232.41 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 232.41 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Point de test : boucle Keystone 5000-5004 ou fil nu, pastille ronde 2,2 mm, trou 1,0 mm, soudé au BOTTOM"
+			(at 232.41 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "186c7c03-4db5-4559-af21-d43e45eafa06")
+		)
+		(instances
+			(project "001_Controlleur_PWM"
+				(path "/3b485aaf-0d2e-415b-b880-0effb00f7fd6"
+					(reference "TP4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 208.28 45.72 0)
 		(unit 1)
@@ -12139,7 +13682,7 @@
 				)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "48V IN"
 			(at 182.88 33.02 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12562,6 +14105,84 @@
 			(project "001_Controlleur_PWM"
 				(path "/3b485aaf-0d2e-415b-b880-0effb00f7fd6"
 					(reference "R17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 227.33 118.11 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c6341e65-2cea-4bf6-885e-7a1b9b966c8c")
+		(property "Reference" "#PWR020"
+			(at 227.33 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 227.33 123.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 227.33 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 227.33 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 227.33 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "07d77b14-4d32-44ac-96cc-223ab952a3b3")
+		)
+		(instances
+			(project "001_Controlleur_PWM"
+				(path "/3b485aaf-0d2e-415b-b880-0effb00f7fd6"
+					(reference "#PWR020")
 					(unit 1)
 				)
 			)
@@ -13154,6 +14775,84 @@
 		)
 	)
 	(symbol
+		(lib_id "TestPoint_EPTM:TP")
+		(at 232.41 133.35 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "dab12d81-58bc-4c0d-8108-0a89a8fae8fd")
+		(property "Reference" "TP3"
+			(at 237.49 133.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "VDD"
+			(at 242.57 133.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint_EPTM:TP_Boucle_D2.2mm_Drill1.0mm"
+			(at 232.41 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 232.41 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Point de test : boucle Keystone 5000-5004 ou fil nu, pastille ronde 2,2 mm, trou 1,0 mm, soudé au BOTTOM"
+			(at 232.41 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e25fddb9-e100-4e8d-9d56-f087ce9ddcc9")
+		)
+		(instances
+			(project "001_Controlleur_PWM"
+				(path "/3b485aaf-0d2e-415b-b880-0effb00f7fd6"
+					(reference "TP3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "00_Resistor:R_0805")
 		(at 82.55 86.36 90)
 		(unit 1)
@@ -13493,7 +15192,7 @@
 				)
 			)
 		)
-		(property "Value" "T150mA"
+		(property "Value" "T500mA"
 			(at 199.39 26.67 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13546,85 +15245,6 @@
 			(project "001_Controlleur_PWM"
 				(path "/3b485aaf-0d2e-415b-b880-0effb00f7fd6"
 					(reference "F1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "00_Fuse:Fuse_THT_Clip_5x20_typ52")
-		(at 199.39 20.32 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "18581067-426d-4b80-9de1-9c351e929a46")
-		(property "Reference" "F2"
-			(at 194.31 15.24 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "T1A"
-			(at 201.93 15.24 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "00_Fuse:Fuseholder_Clip-5x20mm_P15.00x5.00mm_D1.3mm_Horizontal"
-			(at 199.39 22.098 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 199.39 20.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Fuse"
-			(at 199.39 20.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b7ae5430-4d65-46f2-b351-2301010814d5")
-		)
-		(pin "2"
-			(uuid "ae513893-b7dc-4f2f-bb23-839aa35346be")
-		)
-		(instances
-			(project "001_Controlleur_PWM"
-				(path "/3b485aaf-0d2e-415b-b880-0effb00f7fd6"
-					(reference "F2")
 					(unit 1)
 				)
 			)
@@ -14407,6 +16027,1642 @@
 			(project "001_Controlleur_PWM"
 				(path "/3b485aaf-0d2e-415b-b880-0effb00f7fd6"
 					(reference "R2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "+48V_IN"
+		(shape input)
+		(at 190.5 35.56 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c179d7c5-1b2a-41ba-9639-c8d8b0736a8b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 201.4629 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "GND_BAT"
+		(shape passive)
+		(at 190.5 38.1 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "15cbd089-939a-4cbc-9b88-3d4054c904f0")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 201.6443 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "+12V"
+		(shape input)
+		(at 190.5 30.48 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "340af33d-e094-40cd-bb98-f1f2543002f9")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 182.44 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "+12V_LOC"
+		(shape output)
+		(at 203.2 30.48 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "859e6f15-b7f6-460e-9822-874f15c8c538")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 203.2 43.1362 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(rectangle
+		(start 297.18 16.51)
+		(end 407.67 113.03)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "e1576ca4-d1bd-4758-951f-0e5819bdc35a")
+	)
+	(text "Alimentation 48 V batterie -> 12 V (bus RS485, VBUS) -> 5 V (VDD local)"
+		(exclude_from_sim no)
+		(at 299.72 19.05 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2d3477c2-e92b-44a9-834e-eef95b86281c")
+	)
+	(global_label "+48V_IN"
+		(shape input)
+		(at 307.34 40.64 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "fb214a0d-d818-435d-abf4-feecd9269a0b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 296.3771 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 307.34 40.64) (xy 312.42 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3894cb48-7a7c-418e-91fb-26ffa6527f28")
+	)
+	(symbol
+		(lib_id "00_Fuse:Fuse_THT_Clip_5x20_typ52")
+		(at 316.23 40.64 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "83775417-2f08-4095-a4ce-4e99ef32e2b1")
+		(property "Reference" "F3"
+			(at 316.23 34.29 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "T6.3A"
+			(at 316.23 36.83 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "00_Fuse:Fuseholder_Clip-5x20mm_P15.00x5.00mm_D1.3mm_Horizontal"
+			(at 316.23 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 316.23 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Farnell" "1360860"
+			(at 316.23 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Fuse"
+			(at 316.23 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f3e025b3-f9f4-4ddb-886e-b212eb740a01")
+		)
+		(pin "2"
+			(uuid "8fc73fa6-4c08-46de-ae2a-3eb05c5ec097")
+		)
+		(instances
+			(project "001_Controlleur_PWM"
+				(path "/3b485aaf-0d2e-415b-b880-0effb00f7fd6"
+					(reference "F3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 320.04 40.64) (xy 326.39 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ff14cf6f-02c6-49d2-8f17-b24a9b8ab7ce")
+	)
+	(global_label "+48V_F"
+		(shape passive)
+		(at 323.85 40.64 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "be8fbceb-28ba-49c8-8c71-234cb5894f4d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 323.85 30.5238 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Alim_EPTM:D_Schottky_DPAK")
+		(at 330.2 40.64 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6f39620a-e51e-4a3d-b16a-ad11b8f20930")
+		(property "Reference" "D2"
+			(at 330.2 36.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "STPS5H100B"
+			(at 330.2 44.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Alim_EPTM:TO-252-2"
+			(at 330.2 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 330.2 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Farnell" "3129905"
+			(at 330.2 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode Schottky 100 V 5 A DPAK : protection inversion de polarité"
+			(at 330.2 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "749a23be-a3f9-4bb3-8089-d9f8488d9bb9")
+		)
+		(pin "2"
+			(uuid "0b0d60e0-7be5-4698-8cb1-c7523d5902de")
+		)
+		(pin "3"
+			(uuid "f5b08533-3b47-4aa6-9538-3edf1dde361e")
+		)
+		(instances
+			(project "001_Controlleur_PWM"
+				(path "/3b485aaf-0d2e-415b-b880-0effb00f7fd6"
+					(reference "D2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 334.01 40.64) (xy 358.14 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b93c68c6-3a27-4d47-b79f-24a3893ed42e")
+	)
+	(global_label "+48V"
+		(shape passive)
+		(at 354.33 40.64 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "384c6d55-18c2-4d37-b3b2-e6a106b2fb38")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 354.33 32.58 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(junction
+		(at 340.36 40.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a3a9c051-0e3e-42b9-b07a-a460af21dd52")
+	)
+	(junction
+		(at 347.98 40.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a846c20b-6d8c-4066-a0eb-51ae914495dc")
+	)
+	(wire
+		(pts
+			(xy 340.36 40.64) (xy 340.36 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "81bf1621-e3d4-4e32-8fc0-898844856570")
+	)
+	(symbol
+		(lib_id "Alim_EPTM:D_TVS_Uni")
+		(at 340.36 46.99 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e03ef610-9a2d-4f28-97c5-0d841e17fe63")
+		(property "Reference" "D3"
+			(at 336.55 45.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "SMCJ58A"
+			(at 336.55 48.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Alim_EPTM:D_SMC"
+			(at 340.36 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 340.36 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Farnell" "2836201"
+			(at 340.36 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "TVS unidirectionnelle 58 V 1500 W (SMC), Bourns SMCJ58A"
+			(at 340.36 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1b0f8746-7426-46f5-b33c-4c463a899e45")
+		)
+		(pin "2"
+			(uuid "39900248-abd0-47ce-bd39-10e986562360")
+		)
+		(instances
+			(project "001_Controlleur_PWM"
+				(path "/3b485aaf-0d2e-415b-b880-0effb00f7fd6"
+					(reference "D3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 347.98 40.64) (xy 347.98 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "936535e4-6ac6-4dec-b37e-54046266cde2")
+	)
+	(symbol
+		(lib_id "00_Capacitor:C_POL_6.3mm")
+		(at 347.98 46.99 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e166e112-746b-48bb-9538-3ba995c7b61d")
+		(property "Reference" "C14"
+			(at 349.885 45.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "220uF 100V"
+			(at 349.885 48.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Alim_EPTM:CP_Radial_D12.5mm_P5.00mm"
+			(at 347.98 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 347.98 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Farnell" "4631261"
+			(at 347.98 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Électrolytique 220 µF 100 V, Ø12,5 x 25 mm, pas 5 mm, Chemi-Con EKYA101ELL221MK25S"
+			(at 347.98 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4785d21f-5fe0-4e77-b0e9-c9f63554662a")
+		)
+		(pin "2"
+			(uuid "6fef0a03-1382-48fb-b980-971b41beb3dd")
+		)
+		(instances
+			(project "001_Controlleur_PWM"
+				(path "/3b485aaf-0d2e-415b-b880-0effb00f7fd6"
+					(reference "C14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "GND_BAT"
+		(shape passive)
+		(at 322.58 55.88 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "29d2b370-96b6-4b16-84f7-d8f0ad672795")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 311.4357 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 322.58 55.88) (xy 354.33 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b752bc97-be7d-46cc-985b-df82a2d740e7")
+	)
+	(junction
+		(at 330.2 55.88)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "94691ab4-3b39-4393-b183-46dff54a1b63")
+	)
+	(junction
+		(at 340.36 55.88)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4c036529-1fea-4ffc-9d5e-86c43eb56d53")
+	)
+	(junction
+		(at 347.98 55.88)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "00df4097-737b-4193-a18c-60c623a1c27b")
+	)
+	(wire
+		(pts
+			(xy 340.36 50.8) (xy 340.36 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "19557a13-d83c-470c-853a-77da80f1c3f4")
+	)
+	(wire
+		(pts
+			(xy 347.98 50.8) (xy 347.98 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "81e82b56-ceb6-4841-85f6-c9357300ed60")
+	)
+	(wire
+		(pts
+			(xy 354.33 55.88) (xy 354.33 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2c622be4-9137-4312-9560-1449dc96f806")
+	)
+	(wire
+		(pts
+			(xy 354.33 45.72) (xy 358.14 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "59c90271-9f20-4200-8fe5-2c81ae130086")
+	)
+	(wire
+		(pts
+			(xy 330.2 55.88) (xy 330.2 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "469a7ae5-a702-4c9e-9944-e269070680cc")
+	)
+	(symbol
+		(lib_id "00_Resistor:R_0805")
+		(at 330.2 62.23 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b405993a-43ca-41b9-aa4f-4669fd9d438d")
+		(property "Reference" "R22"
+			(at 332.105 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "0R"
+			(at 332.105 63.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "00_Resistor:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 330.2 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 330.2 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 330.2 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f49631b7-3de3-4734-a991-4c0e7aa7ab24")
+		)
+		(pin "2"
+			(uuid "f9e2f452-90a3-40f6-ac0b-e504f70d7403")
+		)
+		(instances
+			(project "001_Controlleur_PWM"
+				(path "/3b485aaf-0d2e-415b-b880-0effb00f7fd6"
+					(reference "R22")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 330.2 66.04 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ad57a683-a6ca-466c-a116-aeeda1516cd9")
+		(property "Reference" "#PWR022"
+			(at 330.2 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 330.2 69.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 330.2 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 330.2 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 330.2 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "48949cb5-47ad-4cb2-8655-b80e2f39ff49")
+		)
+		(instances
+			(project "001_Controlleur_PWM"
+				(path "/3b485aaf-0d2e-415b-b880-0effb00f7fd6"
+					(reference "#PWR022")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Alim_EPTM:TEN_60-4812WIN")
+		(at 368.3 45.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "66b61785-3af3-4a3b-80e6-2a674861e799")
+		(property "Reference" "U5"
+			(at 368.3 35.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TEN 60-4812WIN"
+			(at 368.3 55.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Alim_EPTM:TEN_60WIN_TRP"
+			(at 368.3 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 368.3 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Convertisseur DC/DC isolé 60 W, 18-75 V -> 12 V 5 A (TRACO)"
+			(at 368.3 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c4b76df8-7259-45db-864b-a3d685ee3968")
+		)
+		(pin "2"
+			(uuid "e694628f-e87c-42bb-872d-4e14ca12f1c5")
+		)
+		(pin "3"
+			(uuid "1cd22406-1253-4a03-9104-f888bffb33d2")
+		)
+		(pin "4"
+			(uuid "19e8ccef-eef8-4919-baef-60667a93da4e")
+		)
+		(pin "5"
+			(uuid "f06fac0b-947c-44ec-ba0e-2f0b90834350")
+		)
+		(pin "6"
+			(uuid "90440c16-e8cb-4e71-99aa-1d76bb15de68")
+		)
+		(instances
+			(project "001_Controlleur_PWM"
+				(path "/3b485aaf-0d2e-415b-b880-0effb00f7fd6"
+					(reference "U5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(no_connect
+		(at 358.14 50.8)
+		(uuid "fdc86c85-f64a-41ab-a6c6-22860134931a")
+	)
+	(no_connect
+		(at 378.46 50.8)
+		(uuid "3dfb277a-45a7-4372-8469-35bae67b56ec")
+	)
+	(wire
+		(pts
+			(xy 378.46 40.64) (xy 386.08 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "08597eec-855a-4b25-b803-5cc77f054af0")
+	)
+	(global_label "+12V"
+		(shape output)
+		(at 386.08 40.64 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d0350406-0896-4eb1-b4b1-75a2617d4702")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 394.14 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 378.46 45.72) (xy 383.54 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b348408b-8a73-4a15-a268-989c2ee624b2")
+	)
+	(wire
+		(pts
+			(xy 383.54 45.72) (xy 383.54 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "06c44b92-a9c8-4653-a287-98c9e14b9a73")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 383.54 48.26 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e909e428-c546-49f6-8239-a8ab893c1c7e")
+		(property "Reference" "#PWR023"
+			(at 383.54 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 383.54 52.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 383.54 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 383.54 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 383.54 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "31de13bf-d4f6-4615-9f96-5222699b9678")
+		)
+		(instances
+			(project "001_Controlleur_PWM"
+				(path "/3b485aaf-0d2e-415b-b880-0effb00f7fd6"
+					(reference "#PWR023")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "+12V_LOC"
+		(shape input)
+		(at 330.2 81.28 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "8485abb2-c1f2-416e-a769-124ab914f099")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 317.5438 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 330.2 81.28) (xy 337.82 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "72bd3e4a-a588-4b74-abf8-448f1f33584a")
+	)
+	(symbol
+		(lib_id "Alim_EPTM:TSR_2-2450")
+		(at 345.44 81.28 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c39bf0f3-c750-4458-8a28-fd25740b3271")
+		(property "Reference" "U6"
+			(at 345.44 76.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TSR 2-2450"
+			(at 345.44 77.724 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Alim_EPTM:TRACO_TSR-2_THT"
+			(at 345.44 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 345.44 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Farnell" "2848984"
+			(at 345.44 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Régulateur à découpage 5 V 2 A (TRACO)"
+			(at 345.44 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a6ca721b-0cdb-492a-b9d8-d16b2b6c55c4")
+		)
+		(pin "2"
+			(uuid "233e337f-786b-4b37-b162-03359d9908b3")
+		)
+		(pin "3"
+			(uuid "39bb9b95-31d0-48f1-9f93-884113f03430")
+		)
+		(instances
+			(project "001_Controlleur_PWM"
+				(path "/3b485aaf-0d2e-415b-b880-0effb00f7fd6"
+					(reference "U6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 345.44 86.36 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ceb5f922-48ab-427e-a597-be5f2cc65c24")
+		(property "Reference" "#PWR024"
+			(at 345.44 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 345.44 90.17 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 345.44 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 345.44 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 345.44 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "21dc445f-bb49-4d20-bd7d-d46ce37533f2")
+		)
+		(instances
+			(project "001_Controlleur_PWM"
+				(path "/3b485aaf-0d2e-415b-b880-0effb00f7fd6"
+					(reference "#PWR024")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 353.06 81.28) (xy 360.68 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "55b724b2-6ab4-42c7-9ccf-3f4b6ea44c2d")
+	)
+	(wire
+		(pts
+			(xy 360.68 81.28) (xy 360.68 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "deb88912-58e3-4129-aca9-f4dd53ecc0de")
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 360.68 78.74 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "970f24ef-b94b-450e-a7e0-ef9045ddbf2f")
+		(property "Reference" "#PWR025"
+			(at 360.68 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 360.68 74.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 360.68 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 360.68 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 360.68 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8d3b3f01-e6ea-4517-ad7c-9716713d4f7d")
+		)
+		(instances
+			(project "001_Controlleur_PWM"
+				(path "/3b485aaf-0d2e-415b-b880-0effb00f7fd6"
+					(reference "#PWR025")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(text "F3 : Schurter 0001.2512, T6,3 A, 150 VDC, céramique 5x20 (fusible conseillé par TRACO : 6,3 A lent)"
+		(exclude_from_sim no)
+		(at 299.72 93.98 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c377d03a-616c-4f4f-b77d-41155d2c282e")
+	)
+	(text "D2 : protection contre l'inversion de polarité (chute 0,61 V max à 5 A)"
+		(exclude_from_sim no)
+		(at 299.72 96.52 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "535b6045-cd11-4ce7-a17a-8d1e900dfcfd")
+	)
+	(text "D3 : TVS SMCJ58A 58 V 1,5 kW -> batterie 58 V max (100 V max en entrée du TEN 60 pendant 100 ms)"
+		(exclude_from_sim no)
+		(at 299.72 99.06 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "14823bd6-8d0e-4ae0-906b-c46430ae42f5")
+	)
+	(text "C14 : 220 µF / 100 V faible ESR (Chemi-Con KYA, EKYA101ELL221MK25S), au plus près de U5"
+		(exclude_from_sim no)
+		(at 299.72 101.6 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0e52eb1b-dc5a-4059-9fc8-b1dae18cafb9")
+	)
+	(text "R22 : 0 R = liaison unique GND_BAT - GND (retirer R22 pour garder l'isolement du TEN 60)"
+		(exclude_from_sim no)
+		(at 299.72 104.14 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8fedc47e-af82-4db0-a71c-bca2fe2c35ae")
+	)
+	(text "U5 : REMOTE ouvert = marche ; TRIM non connecté (12,0 V nominal)"
+		(exclude_from_sim no)
+		(at 299.72 106.68 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8a1a1637-2bc1-4078-80a5-c8dadaa8aa23")
+	)
+	(text "U6 : alimente VDD du 001 ; le +12V part vers les modules par F2 -> VBUS -> J9 (RJ12 broches 1 et 6)"
+		(exclude_from_sim no)
+		(at 299.72 109.22 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "15ca1504-b10b-4a84-9992-48b2e2786dec")
+	)
+	(symbol
+		(lib_id "00_Mecanic:Spacer_M3x10")
+		(at 204.47 163.83 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "69c9b603-4148-4bc9-bd94-85b33794bb42")
+		(property "Reference" "M3x5"
+			(at 204.724 166.878 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "M3x10"
+			(at 204.47 160.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "00_Mecanic:Spacer_M3x10mm"
+			(at 204.47 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 204.47 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 204.47 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "001_Controlleur_PWM"
+				(path "/3b485aaf-0d2e-415b-b880-0effb00f7fd6"
+					(reference "M3x5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "00_Mecanic:Spacer_M3x10")
+		(at 210.82 163.83 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a901c1aa-d0c2-4841-931f-2a6fb47cdade")
+		(property "Reference" "M3x6"
+			(at 211.074 166.878 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "M3x10"
+			(at 210.82 160.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "00_Mecanic:Spacer_M3x10mm"
+			(at 210.82 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 210.82 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 210.82 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "001_Controlleur_PWM"
+				(path "/3b485aaf-0d2e-415b-b880-0effb00f7fd6"
+					(reference "M3x6")
 					(unit 1)
 				)
 			)

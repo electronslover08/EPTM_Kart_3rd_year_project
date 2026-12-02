@@ -1,22 +1,31 @@
 (version 1)
 
-# Regles EPTM (gravure perchlo, sans metallisation) - doc ManufactureOfPCB v26, ch. 6.2.2 / 6.2.5
-# Isolation 20 mil, piste mini 15 mil (20 conseille), trou/cuivre 20 mil, cuivre/bord 25 mil, via 50/25 mil.
+# Regles de fabrication Eurocircuits (PCB proto / classe 6, 2 couches, trous metallises), 2026-12-02.
+# Minimums Eurocircuits : piste 0,150 mm, isolation 0,150 mm, anneau exterieur (OAR) 0,125 mm
+# calcule sur l'outil de percage = trou fini + 0,10 mm (trou <= 0,45 mm) ou + 0,15 mm (au-dessus),
+# cuivre-bord 0,25 mm. Valeurs du projet (plus prudentes, classes dans Fichier > Configuration de la carte) :
+#   isolation 0,30 mm (Alim_1A 0,40 mm ; Alim_48V 0,60 mm = IPC-2221 B2, 31-150 V), pistes 0,30 / 0,50 / 1,00 mm,
+#   vias 0,7/0,3 mm (signaux, GND), 0,8/0,4 mm (VDD), 1,0/0,5 mm (Alim_1A, Alim_48V).
+# Anciennes regles : _sauvegarde_2026-12-02_avant_alim48V\
 
-(rule "EPTM via 50/25 mil"
+(rule "Trou-cuivre 0,25 mm"
+  (constraint hole_clearance (min 0.25mm)))
+
+(rule "Cuivre-bord 0,5 mm"
+  (constraint edge_clearance (min 0.5mm)))
+
+# Eurocircuits : OAR >= 0,125 mm avec l'outil (trou fini + 0,10 mm) -> anneau fini >= 0,175 mm.
+(rule "Eurocircuits : anneau des vias 0,175 mm"
   (condition "A.Type == 'Via'")
-  (constraint via_diameter (min 1.27mm))
-  (constraint hole_size (min 0.6mm)))
+  (constraint annular_width (min 0.175mm)))
 
-(rule "EPTM isolation trou-cuivre"
-  (constraint hole_clearance (min 0.508mm)))
+# 48 V batterie : isolation 0,6 mm vers tout autre net (IPC-2221, B2 : 31-150 V, cuivre externe nu).
+(rule "48 V : isolation 0,6 mm"
+  (condition "A.NetClass == 'Alim_48V'")
+  (constraint clearance (min 0.6mm)))
 
-(rule "EPTM bord"
-  (constraint edge_clearance (min 0.635mm)))
-
-# Marge acceptee : eventail du TQFP-44 (pas 0,8 mm). Pastilles retrecies a 0,40 mm
-# -> ecart pastille/pastille 0,40 mm = 15,7 mil (limite "tres soigneux" du document).
-(rule "Marge TQFP U3 (15 mil)"
-  (condition "A.intersectsCourtyard('U3') || B.intersectsCourtyard('U3')")
-  (constraint clearance (min 0.38mm))
-  (constraint track_width (min 0.381mm)))
+# Seule exception : les pastilles du TQFP-44 du PIC (pas 0,8 mm, pastilles 0,55 mm
+# -> 0,25 mm entre deux pastilles voisines). Ne concerne que les pastilles de U3.
+(rule "Pastilles TQFP U3 : isolation 0,24 mm"
+  (condition "(A.Type == 'Pad' && A.intersectsCourtyard('U3')) || (B.Type == 'Pad' && B.intersectsCourtyard('U3'))")
+  (constraint clearance (min 0.24mm)))
