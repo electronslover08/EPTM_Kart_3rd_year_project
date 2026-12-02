@@ -2,4 +2,6 @@
 	(version 7)
 	(lib (name "PIC18F45K22") (type "KiCad") (uri "${KIPRJMOD}/lib_PIC18F45K22/PIC18F45K22-I_PT.kicad_sym") (options "") (descr ""))
 	(lib (name "MAX485EESA") (type "KiCad") (uri "${KIPRJMOD}/lib_MAX485EESA/MAX485EESA.kicad_sym") (options "") (descr ""))
+	(lib (name "TestPoint_EPTM") (type "KiCad") (uri "${KIPRJMOD}/lib_TestPoint/TestPoint_EPTM.kicad_sym") (options "") (descr "Points de test EPTM (boucle / fil)"))
+	(lib (name "Alim_EPTM") (type "KiCad") (uri "${KIPRJMOD}/lib_Alim_EPTM/Alim_EPTM.kicad_sym") (options "") (descr "Alimentation 48 V / 12 V / 5 V"))
 )

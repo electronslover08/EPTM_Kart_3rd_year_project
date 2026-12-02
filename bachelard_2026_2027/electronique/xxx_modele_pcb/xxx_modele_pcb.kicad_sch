@@ -2178,6 +2178,329 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Alim_EPTM:TSR_2-2450"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TSR 2-2450"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Alim_EPTM:TRACO_TSR-2_THT"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Régulateur à découpage 5 V 2 A, entrée 6,5-36 VDC, SIP-3 compatible 78xx, TRACO POWER TSR 2-2450. Brochage : 1 +Vin, 2 GND, 3 +Vout."
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "regulateur decoupage 5V TRACO TSR2"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "TRACO?TSR*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TSR_2-2450_0_1"
+				(rectangle
+					(start -5.08 2.54)
+					(end 5.08 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "TSR_2-2450_1_1"
+				(pin passive line
+					(at -7.62 0 0)
+					(length 2.54)
+					(name "VIN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 7.62 0 180)
+					(length 2.54)
+					(name "VOUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Alim_EPTM:D_TVS_Uni"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 2.54 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "SMCJ58A"
+				(at 2.54 -1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Alim_EPTM:D_SMC"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Diode TVS unidirectionnelle (1 = cathode, 2 = anode). SMCJ58A : Vrwm 58 V, 1500 W, SMC."
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode TVS transil unidirectionnelle"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "D*SMC*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "D_TVS_Uni_0_1"
+				(polyline
+					(pts
+						(xy -1.27 -1.27) (xy 1.27 -1.27) (xy 0 1.27) (xy -1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.905 0.635) (xy -1.27 1.27) (xy 1.27 1.27) (xy 1.905 1.905)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -1.27) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "D_TVS_Uni_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Connector:Conn_01x03_Socket"
 			(pin_names
 				(offset 1.016)
@@ -5774,7 +6097,7 @@
 			)
 		)
 	)
-	(global_label "BUS_5V"
+	(global_label "BUS_12V"
 		(shape passive)
 		(at 154.94 67.31 180)
 		(fields_autoplaced yes)
@@ -5942,7 +6265,7 @@
 			)
 		)
 	)
-	(global_label "BUS_5V"
+	(global_label "BUS_12V"
 		(shape passive)
 		(at 248.92 22.86 180)
 		(fields_autoplaced yes)
@@ -9638,7 +9961,7 @@
 	)
 	(symbol
 		(lib_id "00_Fuse:Fuse_THT_Clip_5x20_typ52")
-		(at 195.58 78.74 90)
+		(at 246.38 68.58 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9649,7 +9972,7 @@
 		(fields_autoplaced yes)
 		(uuid "6616606d-171e-4b68-8294-a1802bdbeccb")
 		(property "Reference" "F2"
-			(at 195.58 81.28 0)
+			(at 246.38 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9658,8 +9981,8 @@
 				)
 			)
 		)
-		(property "Value" "150mA"
-			(at 195.58 83.82 0)
+		(property "Value" "500mA"
+			(at 246.38 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9669,7 +9992,7 @@
 			)
 		)
 		(property "Footprint" "00_Fuse:Fuseholder_Clip-5x20mm_P15.00x5.00mm_D1.3mm_Horizontal"
-			(at 195.58 80.518 90)
+			(at 246.38 70.358 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9680,7 +10003,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 195.58 78.74 0)
+			(at 246.38 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9691,7 +10014,7 @@
 			)
 		)
 		(property "Description" "Fuse"
-			(at 195.58 78.74 0)
+			(at 246.38 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9716,50 +10039,6 @@
 			)
 		)
 	)
-	(wire
-		(pts
-			(xy 199.39 78.74) (xy 203.2 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6dac92ea-4281-4924-ab87-73c73e5658bc")
-	)
-	(wire
-		(pts
-			(xy 191.77 78.74) (xy 189.23 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f9b7b1bf-8f19-4652-9030-c9b64a3afb51")
-	)
-	(global_label "BUS_5V"
-		(shape passive)
-		(at 189.23 78.74 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "0580d1f6-ef09-4509-86cf-069762c35297")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 181.23 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(rectangle
 		(start 179.07 54.61)
 		(end 228.6 99.06)
@@ -9772,7 +10051,7 @@
 		)
 		(uuid "0f0197bc-8f12-4117-a88e-4e1a642d51a1")
 	)
-	(text "JP1 1-2 : alim locale (J10 + F1)\nJP1 2-3 : alim par le bus RS485 (via F2)\nJP1 ouvert : module non alimenté\nF1 / F2 : 150 mA (protection du module)\nBUS_5V : piste >= 1 mm (J9 -> J11)"
+	(text "JP1 1-2 : alim locale 5 V (J10 + F1)\nJP1 2-3 : alim par le bus 12 V (F2 + U5 -> BUS_5V)\nJP1 ouvert : module non alimenté\nF1 : 150 mA ; F2 : 500 mA (à adapter à la charge)\nBUS_12V : piste >= 1 mm (J9 -> J11)"
 		(exclude_from_sim no)
 		(at 181.61 87.63 0)
 		(effects
@@ -9782,6 +10061,728 @@
 			(justify left top)
 		)
 		(uuid "713392ea-e0d0-4963-8665-52ae963aabf9")
+	)
+	(global_label "BUS_5V"
+		(shape passive)
+		(at 203.2 78.74 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "c65b488f-8a75-43c8-ab9e-be132c05a0f5")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 193.1443 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(rectangle
+		(start 232.41 54.61)
+		(end 284.48 99.06)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "6f80f3f9-4bd0-41a3-a18b-6587a41c2593")
+	)
+	(text "Conversion bus 12 V -> 5 V"
+		(exclude_from_sim no)
+		(at 234.95 53.594 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "434d40f6-ae24-41ef-b771-c0836ba8533e")
+	)
+	(global_label "BUS_12V"
+		(shape passive)
+		(at 237.49 68.58 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0de610f9-4667-4966-b984-21644e61ae2f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 237.49 57.3148 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 237.49 68.58) (xy 242.57 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7f6eef0b-faed-4f4f-bbf1-cb76b28e2b45")
+	)
+	(wire
+		(pts
+			(xy 250.19 68.58) (xy 259.08 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3e520581-cd5a-4e79-b22d-35f8297c1fc8")
+	)
+	(global_label "BUS_12V_F"
+		(shape passive)
+		(at 254 68.58 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b3f1e9a3-c421-4678-ae0f-626bae0c17bf")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 254 55.2586 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(junction
+		(at 252.73 68.58)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "259338b6-0fed-4c85-91aa-9cf1de187e34")
+	)
+	(junction
+		(at 256.54 68.58)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2bbae3f4-9499-44fd-8a26-f85662f283be")
+	)
+	(wire
+		(pts
+			(xy 252.73 68.58) (xy 252.73 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9688dc42-6146-4dab-a559-d190ca09e0bf")
+	)
+	(symbol
+		(lib_id "00_Capacitor:C_POL_6.3mm")
+		(at 252.73 76.2 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d336231b-0f7f-41a2-be34-64759e69cd0f")
+		(property "Reference" "C7"
+			(at 250.825 74.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "22uF 50V"
+			(at 250.825 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "00_Capacitor:CP_Elec_6.3x7.7"
+			(at 252.73 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 252.73 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Polarized capacitor"
+			(at 252.73 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c1a6ead6-6ea8-4e1a-833a-27409c22ea24")
+		)
+		(pin "2"
+			(uuid "0aa74f5a-8d2d-4833-9403-cf9b2151e35d")
+		)
+		(instances
+			(project "xxx_modele_pcb"
+				(path "/69256e75-c76a-4cb6-859b-fa9903cec5a3"
+					(reference "C7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 252.73 80.01 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f260f26a-641c-455b-b54d-37b7e5175130")
+		(property "Reference" "#PWR023"
+			(at 252.73 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 252.73 83.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 252.73 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 252.73 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 252.73 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ce3c9947-c793-422a-a040-cdbed56c5150")
+		)
+		(instances
+			(project "xxx_modele_pcb"
+				(path "/69256e75-c76a-4cb6-859b-fa9903cec5a3"
+					(reference "#PWR023")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 256.54 68.58) (xy 256.54 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d3826531-94f9-4b5b-abd4-19eb5d258ce1")
+	)
+	(symbol
+		(lib_id "Alim_EPTM:D_TVS_Uni")
+		(at 256.54 76.2 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "09478cd4-2ae7-4f02-adc2-ea5be148c7ca")
+		(property "Reference" "D2"
+			(at 259.08 74.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SMBJ15A"
+			(at 259.08 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Alim_EPTM:D_SMB"
+			(at 256.54 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 256.54 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "TVS unidirectionnelle 15 V 600 W (SMB)"
+			(at 256.54 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bb255016-7bab-4bff-a8a4-f59ae5a4004a")
+		)
+		(pin "2"
+			(uuid "6032cf4a-143b-4131-9c73-bb05114d90e4")
+		)
+		(instances
+			(project "xxx_modele_pcb"
+				(path "/69256e75-c76a-4cb6-859b-fa9903cec5a3"
+					(reference "D2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 256.54 80.01 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "18862324-41e6-4484-8f83-6bc49a707ec9")
+		(property "Reference" "#PWR024"
+			(at 256.54 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 256.54 83.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 256.54 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 256.54 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 256.54 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4a446c83-72fc-4520-b850-b52a674ed91a")
+		)
+		(instances
+			(project "xxx_modele_pcb"
+				(path "/69256e75-c76a-4cb6-859b-fa9903cec5a3"
+					(reference "#PWR024")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Alim_EPTM:TSR_2-2450")
+		(at 266.7 68.58 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c6e16e8b-0473-4d23-9ed7-9e25c68b1248")
+		(property "Reference" "U5"
+			(at 266.7 63.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TSR 2-2450"
+			(at 266.7 65.024 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Alim_EPTM:TRACO_TSR-2_THT"
+			(at 266.7 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 266.7 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Régulateur à découpage 5 V 2 A (TRACO)"
+			(at 266.7 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "15e4b895-c98a-415f-b524-9020031f89f7")
+		)
+		(pin "2"
+			(uuid "d9499818-d847-4b88-9cfe-faab4d2d26de")
+		)
+		(pin "3"
+			(uuid "d7df3af6-d35f-4c3d-ad83-a2ad46bc65b7")
+		)
+		(instances
+			(project "xxx_modele_pcb"
+				(path "/69256e75-c76a-4cb6-859b-fa9903cec5a3"
+					(reference "U5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 266.7 73.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "706c1903-c702-4ff0-a5fe-96df4e9ee233")
+		(property "Reference" "#PWR025"
+			(at 266.7 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 266.7 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 266.7 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 266.7 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 266.7 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "56a04f47-38a9-42ed-8bce-78e34009e87b")
+		)
+		(instances
+			(project "xxx_modele_pcb"
+				(path "/69256e75-c76a-4cb6-859b-fa9903cec5a3"
+					(reference "#PWR025")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 274.32 68.58) (xy 276.86 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eb876e3a-5330-49f8-9d52-02f68fa723c4")
+	)
+	(global_label "BUS_5V"
+		(shape passive)
+		(at 276.86 68.58 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "11f813ca-11d2-44ab-a856-fc294234371e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 276.86 78.6357 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(text "Le 12 V du 001 arrive par J9 (RJ12 broches 1 et 6)"
+		(exclude_from_sim no)
+		(at 234.95 86.36 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "924f9457-0c17-4ae1-adc7-deb2a37be208")
+	)
+	(text "et repart vers le module suivant par J11 (BUS_12V)."
+		(exclude_from_sim no)
+		(at 234.95 88.56 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c2d15d20-1692-4c88-a627-a7e68b053d26")
+	)
+	(text "U5 TSR 2-2450 : 5 V 2 A max, rendement 89-94 %."
+		(exclude_from_sim no)
+		(at 234.95 90.76 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f8ccae49-5657-4111-b8fe-cc3bd0bb5ca7")
+	)
+	(text "C7 22 µF / 50 V : conseillé par TRACO quand"
+		(exclude_from_sim no)
+		(at 234.95 92.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c1441a00-dac2-4f99-bb82-ba1f8e8ea11e")
+	)
+	(text "l'entrée est branchée à chaud (prise RJ12)."
+		(exclude_from_sim no)
+		(at 234.95 95.16 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a99648c4-89ce-4b7d-9b59-60336d42bf8a")
+	)
+	(text "D2 SMBJ15A : écrête les surtensions du câble."
+		(exclude_from_sim no)
+		(at 234.95 97.36 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "dfb87671-e3e8-4059-ab1d-0a56862c268d")
 	)
 	(sheet_instances
 		(path "/"
