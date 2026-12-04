@@ -2195,6 +2195,12 @@
 		(uuid "98c4ec70-140a-4ff3-83f9-426b8b168bca")
 	)
 	(junction
+		(at 55.88 21.59)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bdbdf8e3-9828-4db9-b85c-849987bba0ac")
+	)
+	(junction
 		(at 50.8 92.71)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2330,16 +2336,6 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 105.41) (xy 77.47 105.41)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "21d280c7-6a85-4511-bede-b793a4034584")
-	)
-	(wire
-		(pts
 			(xy 144.78 20.32) (xy 142.24 20.32)
 		)
 		(stroke
@@ -2460,16 +2456,6 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 110.49) (xy 77.47 110.49)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4b924118-34c5-4b96-8eb2-c671593d8694")
-	)
-	(wire
-		(pts
 			(xy 27.94 57.15) (xy 27.94 64.77)
 		)
 		(stroke
@@ -2490,17 +2476,7 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 110.49) (xy 76.2 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5e16188c-d46e-4255-bf22-7802c1c8c14e")
-	)
-	(wire
-		(pts
-			(xy 36.83 21.59) (xy 66.04 21.59)
+			(xy 36.83 21.59) (xy 55.88 21.59)
 		)
 		(stroke
 			(width 0)
@@ -2567,6 +2543,16 @@
 			(type default)
 		)
 		(uuid "7ace77b5-456a-4276-89d6-d68e601a41ec")
+	)
+	(wire
+		(pts
+			(xy 55.88 21.59) (xy 55.88 19.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7f0d5fe1-4488-468d-9fc7-554e17343f0d")
 	)
 	(wire
 		(pts
@@ -2677,16 +2663,6 @@
 			(type default)
 		)
 		(uuid "9cfae98e-99ce-4c3c-96e6-48d8c83291d1")
-	)
-	(wire
-		(pts
-			(xy 76.2 102.87) (xy 76.2 105.41)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9e72c4b3-ff6f-4ff8-ab9b-90a17645df20")
 	)
 	(wire
 		(pts
@@ -2827,6 +2803,16 @@
 			(type default)
 		)
 		(uuid "cba52a34-bfac-42da-ad6f-4d467d6ece94")
+	)
+	(wire
+		(pts
+			(xy 55.88 21.59) (xy 66.04 21.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d180d126-d3ff-48e4-946a-af3f20a5bc69")
 	)
 	(wire
 		(pts
@@ -3280,30 +3266,6 @@
 			)
 		)
 	)
-	(global_label "PCB_5V"
-		(shape output)
-		(at 77.47 105.41 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "7aca567c-cb69-484a-afbf-facbb284b2cd")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 87.5309 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
 	(global_label "V_OUT"
 		(shape input)
 		(at 142.24 20.32 180)
@@ -3349,30 +3311,6 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
-			)
-		)
-	)
-	(global_label "PCB_GND"
-		(shape output)
-		(at 77.47 110.49 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "99b07036-ab05-441b-8d3b-dd097368d9cf")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 89.1033 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 			)
 		)
 	)
@@ -5221,84 +5159,6 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 76.2 102.87 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "6bc2e846-fafa-4b80-8542-692e14b8505e")
-		(property "Reference" "#PWR016"
-			(at 76.2 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 76.2 97.79 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 76.2 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 76.2 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 76.2 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "dc8247aa-14ff-4fc8-92ff-c5aacc058a1a")
-		)
-		(instances
-			(project "003_Contrôleur_Phares_Aileron"
-				(path "/04dfe2d8-753a-4f42-9e77-e20b98ce8689/d1d783aa-ca52-4ca1-a8e2-7ec1e5c2a39d"
-					(reference "#PWR016")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
 		(at 116.84 85.09 0)
 		(unit 1)
 		(body_style 1)
@@ -5706,6 +5566,84 @@
 			(project "003_Contrôleur_Phares_Aileron"
 				(path "/04dfe2d8-753a-4f42-9e77-e20b98ce8689/d1d783aa-ca52-4ca1-a8e2-7ec1e5c2a39d"
 					(reference "#PWR036")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 55.88 19.05 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "96e6d40c-ad29-4527-a7bd-159be1d87854")
+		(property "Reference" "#PWR050"
+			(at 55.88 12.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 55.88 15.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 55.88 19.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 55.88 19.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 55.88 19.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9b71f816-4841-4aa4-a247-490b3b5eb80a")
+		)
+		(instances
+			(project "003_Contrôleur_Phares_Aileron"
+				(path "/04dfe2d8-753a-4f42-9e77-e20b98ce8689/d1d783aa-ca52-4ca1-a8e2-7ec1e5c2a39d"
+					(reference "#PWR050")
 					(unit 1)
 				)
 			)
@@ -6781,84 +6719,6 @@
 			(project "003_Contrôleur_Phares_Aileron"
 				(path "/04dfe2d8-753a-4f42-9e77-e20b98ce8689/d1d783aa-ca52-4ca1-a8e2-7ec1e5c2a39d"
 					(reference "R13")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 76.2 111.76 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "d61eec71-eaa2-4f9f-b9d0-dd603f880bb2")
-		(property "Reference" "#PWR023"
-			(at 76.2 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 76.2 116.84 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 76.2 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 76.2 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 76.2 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0887e90e-7c78-4f31-85a9-d3a0bc391bab")
-		)
-		(instances
-			(project "003_Contrôleur_Phares_Aileron"
-				(path "/04dfe2d8-753a-4f42-9e77-e20b98ce8689/d1d783aa-ca52-4ca1-a8e2-7ec1e5c2a39d"
-					(reference "#PWR023")
 					(unit 1)
 				)
 			)

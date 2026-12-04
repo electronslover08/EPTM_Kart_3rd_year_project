@@ -10013,6 +10013,17 @@
 				)
 			)
 		)
+		(property "Farnell" "3515970"
+			(at 246.38 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" "Fuse"
 			(at 246.38 68.58 0)
 			(hide yes)
@@ -10254,6 +10265,17 @@
 				)
 			)
 		)
+		(property "Farnell" "9695915"
+			(at 252.73 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" "Polarized capacitor"
 			(at 252.73 76.2 0)
 			(hide yes)
@@ -10422,6 +10444,17 @@
 				)
 			)
 		)
+		(property "Farnell" "7277733"
+			(at 256.54 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" "TVS unidirectionnelle 15 V 600 W (SMB)"
 			(at 256.54 76.2 0)
 			(hide yes)
@@ -10568,6 +10601,17 @@
 			)
 		)
 		(property "Datasheet" ""
+			(at 266.7 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Farnell" "2848984"
 			(at 266.7 68.58 0)
 			(hide yes)
 			(show_name no)

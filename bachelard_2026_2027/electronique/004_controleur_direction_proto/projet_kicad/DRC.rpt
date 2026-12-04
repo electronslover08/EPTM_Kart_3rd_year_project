@@ -1,0 +1,262 @@
+** Drc report for 004_Contrôleur_Direction.kicad_pcb **
+** Created on 2026-12-04T17:27:56 **
+** Report includes: Errors, Warnings **
+
+** Found 60 DRC violations **
+[starved_thermal]: Connexion de frein thermique à la zone incomplète (couche F.Cu ; zone nbre min de rayons 2 ; réel 1)
+    Local override; error
+    @(3937.01 mils, 2362.20 mils): Zone [VDD] on F.Cu, priority 1
+    @(4582.68 mils, 2811.02 mils): Pad 2 [VDD] of R2 on F.Cu
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(4537.60 mils, 3203.15 mils): Segment of J16 on F.Silkscreen
+    @(4566.93 mils, 3192.52 mils): Reference field of J15
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(4537.60 mils, 3203.15 mils): Segment of J16 on F.Silkscreen
+    @(4566.93 mils, 3192.52 mils): Reference field of J15
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(4537.60 mils, 3203.15 mils): Segment of J16 on F.Silkscreen
+    @(4566.93 mils, 3192.52 mils): Reference field of J15
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(4537.60 mils, 3174.21 mils): Segment of J16 on F.Silkscreen
+    @(4566.93 mils, 3192.52 mils): Reference field of J15
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(4695.08 mils, 3808.46 mils): Segment of J13 on F.Silkscreen
+    @(4750.00 mils, 3818.90 mils): Reference field of R7
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(4574.80 mils, 2865.75 mils): Reference field of J5
+    @(4596.46 mils, 2889.76 mils): Reference field of R4
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(4596.46 mils, 2889.76 mils): Reference field of R4
+    @(4545.47 mils, 2900.20 mils): Segment of J5 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(4524.80 mils, 2959.06 mils): Reference field of J1
+    @(4545.47 mils, 2929.13 mils): Segment of J5 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(4545.47 mils, 2958.07 mils): Segment of J5 on F.Silkscreen
+    @(4524.80 mils, 2959.06 mils): Reference field of J1
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(4524.80 mils, 2959.06 mils): Reference field of J1
+    @(4545.47 mils, 2958.07 mils): Segment of J5 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(4566.93 mils, 2944.49 mils): Reference field of J17
+    @(4545.47 mils, 2958.07 mils): Segment of J5 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(4524.80 mils, 2959.06 mils): Reference field of J1
+    @(4545.47 mils, 2958.07 mils): Segment of J5 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(4566.93 mils, 2944.49 mils): Reference field of J17
+    @(4601.79 mils, 2958.07 mils): Segment of J5 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(4566.93 mils, 2944.49 mils): Reference field of J17
+    @(4604.13 mils, 2958.07 mils): Segment of J5 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(5394.19 mils, 2866.93 mils): Reference field of R10
+    @(5384.76 mils, 2867.52 mils): Segment of R6 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(5385.25 mils, 3055.71 mils): Segment of R9 on F.Silkscreen
+    @(5393.70 mils, 3060.63 mils): Reference field of R8
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(4433.07 mils, 3415.35 mils): Reference field of R5
+    @(4492.52 mils, 3413.78 mils): Segment of J1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(4537.60 mils, 3119.49 mils): Segment of J18 on F.Silkscreen
+    @(4566.93 mils, 3110.83 mils): Reference field of J16
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(4537.60 mils, 3119.49 mils): Segment of J18 on F.Silkscreen
+    @(4566.93 mils, 3110.83 mils): Reference field of J16
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(4566.93 mils, 3110.83 mils): Reference field of J16
+    @(4537.60 mils, 3119.49 mils): Segment of J18 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(4537.60 mils, 3090.55 mils): Segment of J18 on F.Silkscreen
+    @(4566.93 mils, 3110.83 mils): Reference field of J16
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(4537.60 mils, 3036.81 mils): Segment of J17 on F.Silkscreen
+    @(4566.93 mils, 3027.17 mils): Reference field of J18
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(4537.60 mils, 3036.81 mils): Segment of J17 on F.Silkscreen
+    @(4566.93 mils, 3027.17 mils): Reference field of J18
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(4537.60 mils, 3036.81 mils): Segment of J17 on F.Silkscreen
+    @(4566.93 mils, 3027.17 mils): Reference field of J18
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(4566.93 mils, 3110.83 mils): Reference field of J16
+    @(4593.92 mils, 3119.49 mils): Segment of J18 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(4722.64 mils, 2856.89 mils): Segment of J6 on F.Silkscreen
+    @(4773.62 mils, 2885.83 mils): Reference field of R3
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(4773.62 mils, 2885.83 mils): Reference field of R3
+    @(4778.96 mils, 2914.76 mils): Segment of J6 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(4781.30 mils, 2914.76 mils): Segment of J6 on F.Silkscreen
+    @(4773.62 mils, 2885.83 mils): Reference field of R3
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(4773.62 mils, 2885.83 mils): Reference field of R3
+    @(4722.64 mils, 2914.76 mils): Segment of J6 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(4537.60 mils, 3007.87 mils): Segment of J17 on F.Silkscreen
+    @(4566.93 mils, 3027.17 mils): Reference field of J18
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(4566.93 mils, 3027.17 mils): Reference field of J18
+    @(4593.92 mils, 3036.81 mils): Segment of J17 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(4537.60 mils, 3007.87 mils): Segment of J17 on F.Silkscreen
+    @(4524.80 mils, 2959.06 mils): Reference field of J1
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(4537.60 mils, 2978.94 mils): Segment of J17 on F.Silkscreen
+    @(4524.80 mils, 2959.06 mils): Reference field of J1
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(4566.93 mils, 2944.49 mils): Reference field of J17
+    @(4524.80 mils, 2959.06 mils): Reference field of J1
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(4566.93 mils, 2944.49 mils): Reference field of J17
+    @(4596.46 mils, 2889.76 mils): Reference field of R4
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(5667.22 mils, 3081.30 mils): Segment of D2 on F.Silkscreen
+    @(5570.87 mils, 3099.21 mils): Reference field of D3
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(5667.72 mils, 2982.87 mils): Segment of D3 on F.Silkscreen
+    @(5570.87 mils, 3004.72 mils): Reference field of D4
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(5570.87 mils, 2910.24 mils): Reference field of D1
+    @(5667.72 mils, 2888.39 mils): Segment of D4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(5394.19 mils, 2961.81 mils): Reference field of R9
+    @(5385.25 mils, 2960.83 mils): Segment of R10 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(5507.87 mils, 2977.76 mils): Segment of D4 on F.Silkscreen
+    @(5570.87 mils, 3004.72 mils): Reference field of D4
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(4566.93 mils, 3192.52 mils): Reference field of J15
+    @(4566.93 mils, 3174.21 mils): PTH pad 1 [DB1] of J16
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(4750.00 mils, 3818.90 mils): Reference field of R7
+    @(4724.41 mils, 3779.53 mils): PTH pad 1 [BTN2_DIRECTION] of J13
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(5570.87 mils, 3099.21 mils): Reference field of D3
+    @(5628.94 mils, 3125.98 mils): Pad 1 [GND] of D2 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(5394.19 mils, 2866.93 mils): Reference field of R10
+    @(5354.33 mils, 2838.58 mils): Pad 1 [VDD] of R6 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(5394.19 mils, 2866.93 mils): Reference field of R10
+    @(5433.07 mils, 2838.58 mils): Pad 2 [Net-(D1-A)] of R6 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(5394.19 mils, 2961.81 mils): Reference field of R9
+    @(5354.82 mils, 2931.89 mils): Pad 1 [LED_CCW] of R10 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(5393.70 mils, 3060.63 mils): Reference field of R8
+    @(5354.82 mils, 3026.77 mils): Pad 1 [LED_CW] of R9 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(5393.70 mils, 3060.63 mils): Reference field of R8
+    @(5433.56 mils, 3026.77 mils): Pad 2 [Net-(D3-A)] of R9 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(4566.93 mils, 3110.83 mils): Reference field of J16
+    @(4566.93 mils, 3090.55 mils): PTH pad 1 [GND] of J18
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(4773.62 mils, 2885.83 mils): Reference field of R3
+    @(4751.97 mils, 2885.83 mils): PTH pad 1 [ALARM +] of J6
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(4566.93 mils, 3027.17 mils): Reference field of J18
+    @(4566.93 mils, 3007.87 mils): PTH pad 1 [RESET] of J17
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(4596.46 mils, 2889.76 mils): Reference field of R4
+    @(4574.80 mils, 2929.13 mils): PTH pad 1 [PEND +] of J5
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(4566.93 mils, 2944.49 mils): Reference field of J17
+    @(4574.80 mils, 2929.13 mils): PTH pad 1 [PEND +] of J5
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(5570.87 mils, 3099.21 mils): Reference field of D3
+    @(5511.81 mils, 3125.98 mils): Pad 2 [Net-(D2-A)] of D2 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(5394.19 mils, 2961.81 mils): Reference field of R9
+    @(5433.56 mils, 2931.89 mils): Pad 2 [Net-(D4-A)] of R10 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(5570.87 mils, 3004.72 mils): Reference field of D4
+    @(5512.30 mils, 3027.56 mils): Pad 2 [Net-(D3-A)] of D3 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(5570.87 mils, 3004.72 mils): Reference field of D4
+    @(5629.43 mils, 3027.56 mils): Pad 1 [GND] of D3 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(5570.87 mils, 2910.24 mils): Reference field of D1
+    @(5512.30 mils, 2933.07 mils): Pad 2 [Net-(D4-A)] of D4 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(5570.87 mils, 2910.24 mils): Reference field of D1
+    @(5629.43 mils, 2933.07 mils): Pad 1 [GND] of D4 on F.Cu
+
+** Found 1 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(4592.33 mils, 2779.53 mils): Track [VDD] on B.Cu, length 699.01 mils
+    @(4582.68 mils, 2811.02 mils): Pad 2 [VDD] of R2 on F.Cu
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

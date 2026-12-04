@@ -1,0 +1,81 @@
+{
+ "chemins": {
+  "VBUS_J10_F2": {
+   "L_mm": 31.3,
+   "R_mohm": 15.4,
+   "vias": 0
+  },
+  "VBUS_F2_J9_6": {
+   "L_mm": 15.0,
+   "R_mohm": 7.4,
+   "vias": 0
+  },
+  "VBUS_F2_J9_1": {
+   "L_mm": 3.7,
+   "R_mohm": 1.8,
+   "vias": 0
+  },
+  "IN_J10_F1": {
+   "L_mm": 4.2,
+   "R_mohm": 2.1,
+   "vias": 0
+  },
+  "VDD_F1_U2": {
+   "L_mm": 32.7,
+   "R_mohm": 46.0,
+   "vias": 2
+  },
+  "VDD_F1_U3_28": {
+   "L_mm": 16.4,
+   "R_mohm": 17.5,
+   "vias": 1
+  },
+  "VDD_F1_U3_7": {
+   "L_mm": 59.7,
+   "R_mohm": 90.1,
+   "vias": 2
+  },
+  "VDD_U3_28_C4": {
+   "L_mm": 3.2,
+   "R_mohm": 5.3,
+   "vias": 0
+  },
+  "GND_U3_29_C4": {
+   "L_mm": 8.0,
+   "R_mohm": 13.1,
+   "vias": 0
+  },
+  "VDD_U3_7_C3": {
+   "L_mm": 8.7,
+   "R_mohm": 14.3,
+   "vias": 0
+  },
+  "GND_U3_6_C3": {
+   "L_mm": 4.1,
+   "R_mohm": 6.7,
+   "vias": 0
+  },
+  "OSC1": {
+   "L_mm": 13.0,
+   "R_mohm": 21.3,
+   "vias": 0
+  },
+  "OSC2": {
+   "L_mm": 6.6,
+   "R_mohm": 10.8,
+   "vias": 0
+  }
+ },
+ "chute_VBUS_1A_mV": 22.8,
+ "chute_VDD_100mA_mV": 9.2,
+ "dT_1mm_1A": 1.38,
+ "I_1mm_dT10": 2.39,
+ "dT_VDD_0_5mm_100mA": 0.023,
+ "quartz": {
+  "Cpiste_OSC1_pF": 0.97,
+  "Cpiste_OSC2_pF": 0.45,
+  "CL_eff_pF": 13.86,
+  "ecart_ppm_CL18": 87,
+  "ecart_ppm_CL20": 119
+ }
+}

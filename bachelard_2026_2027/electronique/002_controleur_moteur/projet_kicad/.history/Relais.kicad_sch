@@ -2183,6 +2183,12 @@
 		(uuid "6ca59f90-ed94-4133-b87c-da351e41f9c4")
 	)
 	(junction
+		(at 55.88 21.59)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6d90d13a-3e37-4868-82e8-19d57c5777fd")
+	)
+	(junction
 		(at 43.18 57.15)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2338,16 +2344,6 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 105.41) (xy 77.47 105.41)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "21d280c7-6a85-4511-bede-b793a4034584")
-	)
-	(wire
-		(pts
 			(xy 144.78 20.32) (xy 142.24 20.32)
 		)
 		(stroke
@@ -2458,16 +2454,6 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 110.49) (xy 77.47 110.49)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4b924118-34c5-4b96-8eb2-c671593d8694")
-	)
-	(wire
-		(pts
 			(xy 27.94 57.15) (xy 27.94 64.77)
 		)
 		(stroke
@@ -2488,17 +2474,7 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 110.49) (xy 76.2 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5e16188c-d46e-4255-bf22-7802c1c8c14e")
-	)
-	(wire
-		(pts
-			(xy 36.83 21.59) (xy 66.04 21.59)
+			(xy 36.83 21.59) (xy 55.88 21.59)
 		)
 		(stroke
 			(width 0)
@@ -2618,6 +2594,16 @@
 	)
 	(wire
 		(pts
+			(xy 55.88 21.59) (xy 55.88 19.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "93205536-42ff-4bee-a50c-a6f8aaf321d8")
+	)
+	(wire
+		(pts
 			(xy 77.47 60.96) (xy 77.47 63.5)
 		)
 		(stroke
@@ -2675,16 +2661,6 @@
 			(type default)
 		)
 		(uuid "9cfae98e-99ce-4c3c-96e6-48d8c83291d1")
-	)
-	(wire
-		(pts
-			(xy 76.2 102.87) (xy 76.2 105.41)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9e72c4b3-ff6f-4ff8-ab9b-90a17645df20")
 	)
 	(wire
 		(pts
@@ -2945,6 +2921,16 @@
 			(type default)
 		)
 		(uuid "f7002202-c9d6-4eb7-8d76-9df8891c5bb4")
+	)
+	(wire
+		(pts
+			(xy 55.88 21.59) (xy 66.04 21.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fa16946e-ddc4-4a14-b110-72651cf7c112")
 	)
 	(wire
 		(pts
@@ -3268,30 +3254,6 @@
 			)
 		)
 	)
-	(global_label "PCB_5V"
-		(shape output)
-		(at 77.47 105.41 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "7aca567c-cb69-484a-afbf-facbb284b2cd")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 87.5309 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
 	(global_label "CTRL_IN"
 		(shape input)
 		(at 142.24 20.32 180)
@@ -3337,30 +3299,6 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
-			)
-		)
-	)
-	(global_label "PCB_GND"
-		(shape output)
-		(at 77.47 110.49 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "99b07036-ab05-441b-8d3b-dd097368d9cf")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 89.1033 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 			)
 		)
 	)
@@ -4244,6 +4182,84 @@
 			(project "002_Contrôleur_MOTEUR"
 				(path "/04dfe2d8-753a-4f42-9e77-e20b98ce8689/d1d783aa-ca52-4ca1-a8e2-7ec1e5c2a39d"
 					(reference "#PWR038")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 55.88 19.05 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2b4ee644-22bc-4722-8050-b857cd3fc57c")
+		(property "Reference" "#PWR050"
+			(at 55.88 12.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 55.88 15.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 55.88 19.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 55.88 19.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 55.88 19.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "17e7a530-40bb-4863-8fca-c4297dc7e992")
+		)
+		(instances
+			(project "002_Contrôleur_MOTEUR"
+				(path "/04dfe2d8-753a-4f42-9e77-e20b98ce8689/d1d783aa-ca52-4ca1-a8e2-7ec1e5c2a39d"
+					(reference "#PWR050")
 					(unit 1)
 				)
 			)
@@ -5155,84 +5171,6 @@
 				(path "/04dfe2d8-753a-4f42-9e77-e20b98ce8689/d1d783aa-ca52-4ca1-a8e2-7ec1e5c2a39d"
 					(reference "K2")
 					(unit 2)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 76.2 102.87 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "6bc2e846-fafa-4b80-8542-692e14b8505e")
-		(property "Reference" "#PWR016"
-			(at 76.2 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 76.2 97.79 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 76.2 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 76.2 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 76.2 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "dc8247aa-14ff-4fc8-92ff-c5aacc058a1a")
-		)
-		(instances
-			(project "002_Contrôleur_MOTEUR"
-				(path "/04dfe2d8-753a-4f42-9e77-e20b98ce8689/d1d783aa-ca52-4ca1-a8e2-7ec1e5c2a39d"
-					(reference "#PWR016")
-					(unit 1)
 				)
 			)
 		)
@@ -6721,84 +6659,6 @@
 			(project "002_Contrôleur_MOTEUR"
 				(path "/04dfe2d8-753a-4f42-9e77-e20b98ce8689/d1d783aa-ca52-4ca1-a8e2-7ec1e5c2a39d"
 					(reference "R13")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 76.2 111.76 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "d61eec71-eaa2-4f9f-b9d0-dd603f880bb2")
-		(property "Reference" "#PWR023"
-			(at 76.2 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 76.2 116.84 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 76.2 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 76.2 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 76.2 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0887e90e-7c78-4f31-85a9-d3a0bc391bab")
-		)
-		(instances
-			(project "002_Contrôleur_MOTEUR"
-				(path "/04dfe2d8-753a-4f42-9e77-e20b98ce8689/d1d783aa-ca52-4ca1-a8e2-7ec1e5c2a39d"
-					(reference "#PWR023")
 					(unit 1)
 				)
 			)

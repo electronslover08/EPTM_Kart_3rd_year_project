@@ -1,0 +1,122 @@
+[
+ {
+  "VDD": 4.17,
+  "Vrx": 3.0,
+  "marge_VIH_HCT_V": 1.0,
+  "VOH_pic_V": 4.17,
+  "marge_VIH_PIC_V": 0.834,
+  "largeur_us": 1500.537,
+  "erreur_ns": 537.0,
+  "hors_spec_HCT": true
+ },
+ {
+  "VDD": 4.17,
+  "Vrx": 3.3,
+  "marge_VIH_HCT_V": 1.3,
+  "VOH_pic_V": 4.17,
+  "marge_VIH_PIC_V": 0.834,
+  "largeur_us": 1500.5783,
+  "erreur_ns": 578.3,
+  "hors_spec_HCT": true
+ },
+ {
+  "VDD": 4.17,
+  "Vrx": 5.0,
+  "marge_VIH_HCT_V": 3.0,
+  "VOH_pic_V": 4.17,
+  "marge_VIH_PIC_V": 0.834,
+  "largeur_us": 1500.7205,
+  "erreur_ns": 720.5,
+  "hors_spec_HCT": true
+ },
+ {
+  "VDD": 4.69,
+  "Vrx": 3.0,
+  "marge_VIH_HCT_V": 1.0,
+  "VOH_pic_V": 4.69,
+  "marge_VIH_PIC_V": 0.938,
+  "largeur_us": 1500.537,
+  "erreur_ns": 537.0,
+  "hors_spec_HCT": false
+ },
+ {
+  "VDD": 4.69,
+  "Vrx": 3.3,
+  "marge_VIH_HCT_V": 1.3,
+  "VOH_pic_V": 4.69,
+  "marge_VIH_PIC_V": 0.938,
+  "largeur_us": 1500.5783,
+  "erreur_ns": 578.3,
+  "hors_spec_HCT": false
+ },
+ {
+  "VDD": 4.69,
+  "Vrx": 5.0,
+  "marge_VIH_HCT_V": 3.0,
+  "VOH_pic_V": 4.69,
+  "marge_VIH_PIC_V": 0.938,
+  "largeur_us": 1500.7205,
+  "erreur_ns": 720.5,
+  "hors_spec_HCT": false
+ },
+ {
+  "VDD": 5.0,
+  "Vrx": 3.0,
+  "marge_VIH_HCT_V": 1.0,
+  "VOH_pic_V": 5.0,
+  "marge_VIH_PIC_V": 1.0,
+  "largeur_us": 1500.537,
+  "erreur_ns": 537.0,
+  "hors_spec_HCT": false
+ },
+ {
+  "VDD": 5.0,
+  "Vrx": 3.3,
+  "marge_VIH_HCT_V": 1.3,
+  "VOH_pic_V": 5.0,
+  "marge_VIH_PIC_V": 1.0,
+  "largeur_us": 1500.5783,
+  "erreur_ns": 578.3,
+  "hors_spec_HCT": false
+ },
+ {
+  "VDD": 5.0,
+  "Vrx": 5.0,
+  "marge_VIH_HCT_V": 3.0,
+  "VOH_pic_V": 5.0,
+  "marge_VIH_PIC_V": 1.0,
+  "largeur_us": 1500.7205,
+  "erreur_ns": 720.5,
+  "hors_spec_HCT": false
+ },
+ {
+  "VDD": 5.25,
+  "Vrx": 3.0,
+  "marge_VIH_HCT_V": 1.0,
+  "VOH_pic_V": 5.25,
+  "marge_VIH_PIC_V": 1.05,
+  "largeur_us": 1500.537,
+  "erreur_ns": 537.0,
+  "hors_spec_HCT": false
+ },
+ {
+  "VDD": 5.25,
+  "Vrx": 3.3,
+  "marge_VIH_HCT_V": 1.3,
+  "VOH_pic_V": 5.25,
+  "marge_VIH_PIC_V": 1.05,
+  "largeur_us": 1500.5783,
+  "erreur_ns": 578.3,
+  "hors_spec_HCT": false
+ },
+ {
+  "VDD": 5.25,
+  "Vrx": 5.0,
+  "marge_VIH_HCT_V": 3.0,
+  "VOH_pic_V": 5.25,
+  "marge_VIH_PIC_V": 1.05,
+  "largeur_us": 1500.7205,
+  "erreur_ns": 720.5,
+  "hors_spec_HCT": false
+ }
+]

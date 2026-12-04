@@ -1,0 +1,48 @@
+* SIM4 : RS-485 1000000.0 bit/s, câble 5.0 m (120 ohms, 5 ns/m), terminaison distante 120
+Vdd vcc 0 5
+* MAX485 (comportemental) : sorties push-pull 0/5 V, 40 ohms par branche, fronts 15 ns
+Vdata d 0 PULSE(0 5 1e-06 15n 15n 1e-06 2e-06)
+Bda da 0 V = V(d)
+Bdb db 0 V = 5 - V(d)
+Rda da ua 40
+Rdb db ub 40
+RTA_0 ua TA_m0 0.0281916
+LTA_0 TA_m0 TA_1 1.19466e-08
+CTA_0 TA_1 0 7.63163e-13
+RTA_1 TA_1 TA_m1 0.0281916
+LTA_1 TA_m1 TA_2 1.19466e-08
+CTA_1 TA_2 0 7.63163e-13
+RTA_2 TA_2 TA_m2 0.0281916
+LTA_2 TA_m2 TA_3 1.19466e-08
+CTA_2 TA_3 0 7.63163e-13
+RTA_3 TA_3 TA_m3 0.0281916
+LTA_3 TA_m3 ja 1.19466e-08
+CTA_3 ja 0 7.63163e-13
+CTA_in ua 0 3.81581e-13
+
+RTB_0 ub TB_m0 0.0243216
+LTB_0 TB_m0 TB_1 1.03067e-08
+CTB_0 TB_1 0 6.584e-13
+RTB_1 TB_1 TB_m1 0.0243216
+LTB_1 TB_m1 TB_2 1.03067e-08
+CTB_1 TB_2 0 6.584e-13
+RTB_2 TB_2 TB_m2 0.0243216
+LTB_2 TB_m2 TB_3 1.03067e-08
+CTB_2 TB_3 0 6.584e-13
+RTB_3 TB_3 TB_m3 0.0243216
+LTB_3 TB_m3 jb 1.03067e-08
+CTB_3 jb 0 6.584e-13
+CTB_in ub 0 3.292e-13
+
+R3 ua vcc 390
+R4 ub 0 390
+R5 ua ub 120
+Tcab ja jb fa fb Z0=120 TD=2.5e-08
+Rfar fa fb 120
+.options method=gear
+.tran 1e-10 6e-06 0 1e-9
+.meas tran v_haut FIND par('v(fa)-v(fb)') AT=1.8999999999999998e-06
+.meas tran v_bas FIND par('v(fa)-v(fb)') AT=2.8999999999999998e-06
+.meas tran t_bascule WHEN par('v(fa)-v(fb)')=0 FALL=1
+.meas tran v_min_haut MIN par('v(fa)-v(fb)') FROM=1.05e-06 TO=1.95e-06
+.end
