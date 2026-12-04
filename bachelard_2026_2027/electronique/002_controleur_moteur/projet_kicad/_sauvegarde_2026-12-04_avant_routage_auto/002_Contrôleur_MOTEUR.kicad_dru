@@ -1,0 +1,28 @@
+(version 1)
+
+# Regles de conception du 002_Controleur_MOTEUR, 2026-12-03, reprises de la logique du 001 (identiques au 003)
+# (001_Controlleur_PWM\Version_EPTM\001_Controlleur_PWM.kicad_dru du 2026-12-02).
+# Fabricant non encore choisi : valeurs Eurocircuits (PCB proto / classe 6, 2 couches, trous metallises).
+# Minimums Eurocircuits : piste 0,150 mm, isolation 0,150 mm, anneau exterieur (OAR) 0,125 mm
+# calcule sur l'outil de percage = trou fini + 0,10 mm (trou <= 0,45 mm) ou + 0,15 mm (au-dessus),
+# cuivre-bord 0,25 mm. Si gravure EPTM (perchlorure) : reprendre les regles 20 mil de l'ecole.
+# Classes (Fichier > Configuration de la carte > Classes d'equipotentielles) :
+#   Default 0,30 / 0,30 mm, via 0,7/0,3 ; GND 0,50 mm ; Alim_5V (+5V, PCB_5V, VDD, LOC_5V, BUS_5V, J10) 0,50 mm, via 0,8/0,4 ;
+#   Alim_1A (BUS_12V traversant J9 -> J11, BUS_12V_F) 1,00 mm, isolation 0,40 mm, via 1,0/0,5.
+
+(rule "Trou-cuivre 0,25 mm"
+  (constraint hole_clearance (min 0.25mm)))
+
+(rule "Cuivre-bord 0,5 mm"
+  (constraint edge_clearance (min 0.5mm)))
+
+# Eurocircuits : OAR >= 0,125 mm avec l'outil (trou fini + 0,10 mm) -> anneau fini >= 0,175 mm.
+(rule "Eurocircuits : anneau des vias 0,175 mm"
+  (condition "A.Type == 'Via'")
+  (constraint annular_width (min 0.175mm)))
+
+# Seule exception : les pastilles du TQFP-44 du PIC (pas 0,8 mm, pastilles 0,55 mm
+# -> 0,25 mm entre deux pastilles voisines). Ne concerne que les pastilles de U3.
+(rule "Pastilles TQFP U3 : isolation 0,24 mm"
+  (condition "(A.Type == 'Pad' && A.intersectsCourtyard('U3')) || (B.Type == 'Pad' && B.intersectsCourtyard('U3'))")
+  (constraint clearance (min 0.24mm)))

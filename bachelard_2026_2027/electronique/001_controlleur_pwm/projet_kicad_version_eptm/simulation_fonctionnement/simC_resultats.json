@@ -1,0 +1,141 @@
+{
+ "hypotheses": {
+  "R1": 40.0,
+  "Cm": 1.8e-14,
+  "Lm": 0.0035180966542478396,
+  "C0": 5e-12,
+  "Cpar_par_broche": 5e-12
+ },
+ "resistance_negative": [
+  {
+   "C_ext_pF": 22.0,
+   "gm_mA_V": 0.5,
+   "R_neg_ohm": -18.3,
+   "marge_R1_40": 0.46,
+   "marge_R1_60": 0.3
+  },
+  {
+   "C_ext_pF": 22.0,
+   "gm_mA_V": 1.0,
+   "R_neg_ohm": -41.3,
+   "marge_R1_40": 1.03,
+   "marge_R1_60": 0.69
+  },
+  {
+   "C_ext_pF": 22.0,
+   "gm_mA_V": 2.0,
+   "R_neg_ohm": -86.7,
+   "marge_R1_40": 2.17,
+   "marge_R1_60": 1.45
+  },
+  {
+   "C_ext_pF": 22.0,
+   "gm_mA_V": 3.0,
+   "R_neg_ohm": -131.2,
+   "marge_R1_40": 3.28,
+   "marge_R1_60": 2.19
+  },
+  {
+   "C_ext_pF": 22.0,
+   "gm_mA_V": 5.0,
+   "R_neg_ohm": -215.6,
+   "marge_R1_40": 5.39,
+   "marge_R1_60": 3.59
+  },
+  {
+   "C_ext_pF": 22.0,
+   "gm_mA_V": 10.0,
+   "R_neg_ohm": -388.0,
+   "marge_R1_40": 9.7,
+   "marge_R1_60": 6.47
+  },
+  {
+   "C_ext_pF": 22.0,
+   "gm_mA_V": 20.0,
+   "R_neg_ohm": -548.8,
+   "marge_R1_40": 13.72,
+   "marge_R1_60": 9.15
+  },
+  {
+   "C_ext_pF": 15.0,
+   "gm_mA_V": 0.5,
+   "R_neg_ohm": -27.7,
+   "marge_R1_40": 0.69,
+   "marge_R1_60": 0.46
+  },
+  {
+   "C_ext_pF": 15.0,
+   "gm_mA_V": 1.0,
+   "R_neg_ohm": -62.4,
+   "marge_R1_40": 1.56,
+   "marge_R1_60": 1.04
+  },
+  {
+   "C_ext_pF": 15.0,
+   "gm_mA_V": 2.0,
+   "R_neg_ohm": -129.8,
+   "marge_R1_40": 3.25,
+   "marge_R1_60": 2.16
+  },
+  {
+   "C_ext_pF": 15.0,
+   "gm_mA_V": 3.0,
+   "R_neg_ohm": -193.3,
+   "marge_R1_40": 4.83,
+   "marge_R1_60": 3.22
+  },
+  {
+   "C_ext_pF": 15.0,
+   "gm_mA_V": 5.0,
+   "R_neg_ohm": -304.0,
+   "marge_R1_40": 7.6,
+   "marge_R1_60": 5.07
+  },
+  {
+   "C_ext_pF": 15.0,
+   "gm_mA_V": 10.0,
+   "R_neg_ohm": -468.6,
+   "marge_R1_40": 11.72,
+   "marge_R1_60": 7.81
+  },
+  {
+   "C_ext_pF": 15.0,
+   "gm_mA_V": 20.0,
+   "R_neg_ohm": -490.4,
+   "marge_R1_40": 12.26,
+   "marge_R1_60": 8.17
+  }
+ ],
+ "gm_min_marge5_sansC0_22pF": {
+  "R1_40": 2.3,
+  "R1_60": 3.45
+ },
+ "gm_min_marge5_sansC0_15pF": {
+  "R1_40": 1.26,
+  "R1_60": 1.89
+ },
+ "demarrage_22pF_R1_40": [
+  {
+   "gm_mA_V": 1.0,
+   "Vpp_25us": 0.0013,
+   "Vpp_1ms": 0.0
+  },
+  {
+   "gm_mA_V": 3.0,
+   "Vpp_25us": 0.001,
+   "Vpp_1ms": 2.2693
+  },
+  {
+   "gm_mA_V": 10.0,
+   "Vpp_25us": 0.001,
+   "Vpp_1ms": 4.0071
+  }
+ ],
+ "ecart_frequence_ppm": {
+  "CL_spec_12pF": -53.2,
+  "CL_spec_16pF": 47.6,
+  "CL_spec_18pF": 84.9,
+  "CL_spec_20pF": 116.2
+ },
+ "tolerance_UART_115200": "erreur de baud admissible ~2 % = 20 000 ppm"
+}

@@ -1,0 +1,38 @@
+* SIM1 : voie STR complète (47.7 mm en entrée, 17.3 mm vers le PIC, 2 vias)
+
+* 74HCT541 (comportemental) : seuil d'entrée 1,4 V (VIH 2,0 / VIL 0,8 V), tpd 12 ns, sortie 50 ohms
+.subckt HCTBUF in out vcc
+Cin in 0 3.5p
+Bx x 0 V = V(vcc)*(1+tanh((V(in)-1.4)*25))/2
+Rx x x1 50
+Tdel x1 0 x2 0 Z0=50 TD=12n
+Rt x2 0 50
+Ex x3 0 x2 0 2
+Ro x3 out 50
+.ends
+
+Vdd vcc 0 5
+Vrx src 0 PULSE(0 3.3 1u 50n 50n 20u 100u)
+Rrx src j4 100
+RIN j4 u1x 1m
+
+Lvin u1x u1in 1e-15
+Cvin u1in 0 1e-18
+R10 u1in 0 10k
+XU1 u1in y1 vcc HCTBUF
+RY y1 r17 1m
+
+R17 r17 thr 1k
+C12 thr 0 100p
+RTHR thr pic 1m
+
+Lvia pic picv 1e-15
+Cvia picv 0 1e-18
+Cpic picv 0 10p
+.options method=gear
+.tran 0.2n 30u 0 0.5n
+.meas tran trs WHEN v(src)=1.65 RISE=1
+.meas tran tfs WHEN v(src)=1.65 FALL=1
+.meas tran trp WHEN v(picv)=4.0 RISE=1
+.meas tran tfp WHEN v(picv)=1.0 FALL=1
+.end

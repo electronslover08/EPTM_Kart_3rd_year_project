@@ -1,0 +1,345 @@
+** Drc report for 001_Controlleur_PWM.kicad_pcb **
+** Created on 2026-12-03T13:01:14 **
+** Report includes: Errors, Warnings **
+
+** Found 82 DRC violations **
+[courtyards_overlap]: Courtyards overlap
+    Rule: configuration des contraintes des zones d'occupation; error
+    @(126.6400 mm, 95.0000 mm): Footprint J5
+    @(126.6400 mm, 92.4600 mm): Footprint J6
+[courtyards_overlap]: Courtyards overlap
+    Rule: configuration des contraintes des zones d'occupation; error
+    @(126.6400 mm, 95.0000 mm): Footprint J5
+    @(126.6400 mm, 97.5400 mm): Footprint J4
+[courtyards_overlap]: Courtyards overlap
+    Rule: configuration des contraintes des zones d'occupation; error
+    @(126.6400 mm, 89.9200 mm): Footprint J7
+    @(126.6400 mm, 92.4600 mm): Footprint J6
+[courtyards_overlap]: Courtyards overlap
+    Rule: configuration des contraintes des zones d'occupation; error
+    @(126.6400 mm, 89.9200 mm): Footprint J7
+    @(126.6400 mm, 87.3800 mm): Footprint J8
+[courtyards_overlap]: Courtyards overlap
+    Rule: configuration des contraintes des zones d'occupation; error
+    @(126.6400 mm, 102.6200 mm): Footprint J2
+    @(126.6400 mm, 100.0800 mm): Footprint J3
+[courtyards_overlap]: Courtyards overlap
+    Rule: configuration des contraintes des zones d'occupation; error
+    @(126.6400 mm, 97.5400 mm): Footprint J4
+    @(126.6400 mm, 100.0800 mm): Footprint J3
+[lib_footprint_mismatch]: L’empreinte 'LOGO_EPTM_15mm_sérigraphie' ne correspond pas à la copie en librairie '00_Misc'
+    Local override; warning
+    @(147.1000 mm, 74.7000 mm): Footprint U4
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(174.7700 mm, 97.8400 mm): Reference field of J9
+    @(174.1000 mm, 99.3000 mm): Segment of F2 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(135.8400 mm, 82.9300 mm): Reference field of J1
+    @(115.2000 mm, 82.9000 mm): Rectangle on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(125.3700 mm, 91.2500 mm): Segment of J7 on F.Silkscreen
+    @(120.2300 mm, 91.1300 mm): Segment of J6 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(125.3700 mm, 91.1300 mm): Segment of J6 on F.Silkscreen
+    @(125.3700 mm, 91.2500 mm): Segment of J7 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(120.2300 mm, 91.1300 mm): Segment of J6 on F.Silkscreen
+    @(120.2300 mm, 88.5900 mm): Segment of J7 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(120.2300 mm, 93.6700 mm): Segment of J5 on F.Silkscreen
+    @(120.2300 mm, 91.1300 mm): Segment of J6 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(125.3700 mm, 93.6700 mm): Segment of J5 on F.Silkscreen
+    @(120.2300 mm, 91.1300 mm): Segment of J6 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(125.3700 mm, 91.1300 mm): Segment of J6 on F.Silkscreen
+    @(125.3700 mm, 88.5900 mm): Segment of J7 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(125.3700 mm, 93.6700 mm): Segment of J5 on F.Silkscreen
+    @(125.3700 mm, 91.1300 mm): Segment of J6 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(125.3700 mm, 91.1300 mm): Segment of J6 on F.Silkscreen
+    @(125.3700 mm, 93.6700 mm): Segment of J5 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(125.3700 mm, 91.1300 mm): Segment of J6 on F.Silkscreen
+    @(120.2300 mm, 88.5900 mm): Segment of J7 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(125.3700 mm, 88.7100 mm): Segment of J8 on F.Silkscreen
+    @(120.2300 mm, 88.5900 mm): Segment of J7 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(120.2300 mm, 86.0500 mm): Segment of J8 on F.Silkscreen
+    @(120.2300 mm, 88.5900 mm): Segment of J7 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(125.3700 mm, 88.5900 mm): Segment of J7 on F.Silkscreen
+    @(125.3700 mm, 86.0500 mm): Segment of J8 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(120.2300 mm, 86.0500 mm): Segment of J8 on F.Silkscreen
+    @(125.3700 mm, 88.5900 mm): Segment of J7 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(125.3700 mm, 91.1300 mm): Segment of J6 on F.Silkscreen
+    @(125.3700 mm, 88.5900 mm): Segment of J7 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(125.3700 mm, 88.7100 mm): Segment of J8 on F.Silkscreen
+    @(125.3700 mm, 88.5900 mm): Segment of J7 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(125.3700 mm, 88.5900 mm): Segment of J7 on F.Silkscreen
+    @(125.3700 mm, 86.0500 mm): Segment of J8 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(125.3700 mm, 93.7900 mm): Segment of J6 on F.Silkscreen
+    @(120.2300 mm, 93.6700 mm): Segment of J5 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(120.2300 mm, 93.6700 mm): Segment of J5 on F.Silkscreen
+    @(125.3700 mm, 96.2100 mm): Segment of J4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(120.2300 mm, 93.6700 mm): Segment of J5 on F.Silkscreen
+    @(120.2300 mm, 96.2100 mm): Segment of J4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(125.3700 mm, 93.7900 mm): Segment of J6 on F.Silkscreen
+    @(125.3700 mm, 93.6700 mm): Segment of J5 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(125.3700 mm, 96.2100 mm): Segment of J4 on F.Silkscreen
+    @(125.3700 mm, 93.6700 mm): Segment of J5 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(125.3700 mm, 96.2100 mm): Segment of J4 on F.Silkscreen
+    @(125.3700 mm, 93.6700 mm): Segment of J5 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(125.3700 mm, 96.2100 mm): Segment of J4 on F.Silkscreen
+    @(125.3700 mm, 96.3300 mm): Segment of J5 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(125.3700 mm, 96.3300 mm): Segment of J5 on F.Silkscreen
+    @(120.2300 mm, 96.2100 mm): Segment of J4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(125.3700 mm, 96.2100 mm): Segment of J4 on F.Silkscreen
+    @(125.3700 mm, 98.7500 mm): Segment of J3 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(125.3700 mm, 98.7500 mm): Segment of J3 on F.Silkscreen
+    @(120.2300 mm, 96.2100 mm): Segment of J4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(125.3700 mm, 101.2900 mm): Segment of J2 on F.Silkscreen
+    @(125.3700 mm, 98.7500 mm): Segment of J3 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(125.3700 mm, 96.2100 mm): Segment of J4 on F.Silkscreen
+    @(125.3700 mm, 98.7500 mm): Segment of J3 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(125.3700 mm, 101.2900 mm): Segment of J2 on F.Silkscreen
+    @(125.3700 mm, 98.7500 mm): Segment of J3 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(125.3700 mm, 98.8700 mm): Segment of J4 on F.Silkscreen
+    @(125.3700 mm, 98.7500 mm): Segment of J3 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(120.2300 mm, 101.2900 mm): Segment of J2 on F.Silkscreen
+    @(125.3700 mm, 101.4100 mm): Segment of J3 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(125.3700 mm, 101.2900 mm): Segment of J2 on F.Silkscreen
+    @(125.3700 mm, 101.4100 mm): Segment of J3 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(120.2300 mm, 98.7500 mm): Segment of J3 on F.Silkscreen
+    @(120.2300 mm, 101.2900 mm): Segment of J2 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(125.3700 mm, 101.2900 mm): Segment of J2 on F.Silkscreen
+    @(120.2300 mm, 98.7500 mm): Segment of J3 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(120.2300 mm, 98.7500 mm): Segment of J3 on F.Silkscreen
+    @(120.2300 mm, 96.2100 mm): Segment of J4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(125.3700 mm, 98.8700 mm): Segment of J4 on F.Silkscreen
+    @(120.2300 mm, 98.7500 mm): Segment of J3 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(134.6650 mm, 94.6271 mm): Segment of R11 on B.Silkscreen
+    @(135.0500 mm, 94.4000 mm): Reference field of R12
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(132.6650 mm, 94.6271 mm): Segment of R12 on B.Silkscreen
+    @(133.0500 mm, 94.4000 mm): Reference field of R13
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(158.0400 mm, 104.9900 mm): Segment of Y1 on B.Silkscreen
+    @(171.0000 mm, 104.8300 mm): Reference field of C1
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(162.6000 mm, 104.6800 mm): Reference field of C4
+    @(158.0400 mm, 104.9900 mm): Segment of Y1 on B.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(164.0000 mm, 104.0500 mm): Reference field of Y1
+    @(162.6000 mm, 104.6800 mm): Reference field of C4
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(136.6650 mm, 94.6271 mm): Segment of R10 on B.Silkscreen
+    @(137.0500 mm, 94.4000 mm): Reference field of R11
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(148.1500 mm, 90.2500 mm): Reference field of R8
+    @(144.8791 mm, 90.1711 mm): Segment of U2 on B.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(146.6000 mm, 109.1200 mm): Reference field of C7
+    @(147.4000 mm, 109.6500 mm): Reference field of R16
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(146.8613 mm, 110.0650 mm): Segment of C7 on B.Silkscreen
+    @(147.4000 mm, 109.6500 mm): Reference field of R16
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(146.6000 mm, 109.1200 mm): Reference field of C7
+    @(147.1729 mm, 108.7350 mm): Segment of R16 on B.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(147.1729 mm, 107.2650 mm): Segment of R16 on B.Silkscreen
+    @(147.4000 mm, 107.4500 mm): Reference field of R17
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(149.9781 mm, 89.2186 mm): Footprint text of U2 (*)
+    @(149.9781 mm, 89.2186 mm): Footprint text of U2 (*)
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(146.6000 mm, 84.2500 mm): Reference field of R19
+    @(146.3729 mm, 84.6650 mm): Segment of R21 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(135.0500 mm, 94.4000 mm): Reference field of R12
+    @(135.4000 mm, 93.4000 mm): Pad 2 [GND] of R11 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(133.0500 mm, 94.4000 mm): Reference field of R13
+    @(133.4000 mm, 93.4000 mm): Pad 2 [GND] of R12 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(184.4500 mm, 104.8000 mm): Reference field of R4
+    @(185.2500 mm, 103.7500 mm): PTH pad 1 [RS485_B] of TP5
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(154.2800 mm, 108.6000 mm): Reference field of C12
+    @(158.0625 mm, 107.6000 mm): Pad 2 [OSC2] of Y1 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(156.1625 mm, 116.9975 mm): Segment of C6 on B.Silkscreen
+    @(155.0000 mm, 117.2000 mm): PTH pad 1 [+12V] of F1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(178.2500 mm, 104.8000 mm): Reference field of R3
+    @(178.7000 mm, 103.4000 mm): Pad 1 [RS485_B] of R5 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(134.1400 mm, 111.1100 mm): Segment of U1 on B.Silkscreen
+    @(140.0000 mm, 112.2000 mm): PTH pad 2 [+12V_LOC] of F1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(132.0500 mm, 101.0000 mm): Reference field of R14
+    @(133.3500 mm, 100.1550 mm): Pad 9 [GND] of U1 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(132.0500 mm, 101.0000 mm): Reference field of R14
+    @(133.3500 mm, 101.4250 mm): Pad 8 [GND] of U1 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.0500 mm, 94.4000 mm): Reference field of R11
+    @(137.4000 mm, 95.4000 mm): Pad 1 [Net-(J4-Pin_1)] of R10 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(135.0500 mm, 94.4000 mm): Reference field of R12
+    @(135.4000 mm, 95.4000 mm): Pad 1 [Net-(J5-Pin_1)] of R11 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.0500 mm, 94.4000 mm): Reference field of R11
+    @(137.4000 mm, 93.4000 mm): Pad 2 [GND] of R10 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(133.0500 mm, 94.4000 mm): Reference field of R13
+    @(133.4000 mm, 95.4000 mm): Pad 1 [Net-(J6-Pin_1)] of R12 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(143.7800 mm, 90.6000 mm): Reference field of C5
+    @(144.2758 mm, 90.8950 mm): Pad 8 [VDD] of U2 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(164.0000 mm, 104.0500 mm): Reference field of Y1
+    @(163.6375 mm, 103.0000 mm): Pad 2 [GND] of C4 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(147.4000 mm, 109.6500 mm): Reference field of R16
+    @(147.6375 mm, 110.8000 mm): Pad 1 [VDD] of C7 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(146.6000 mm, 109.1200 mm): Reference field of C7
+    @(146.4000 mm, 108.0000 mm): Pad 1 [Net-(U1-Y0)] of R16 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(147.4000 mm, 107.4500 mm): Reference field of R17
+    @(146.4000 mm, 108.0000 mm): Pad 1 [Net-(U1-Y0)] of R16 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(147.4000 mm, 107.4500 mm): Reference field of R17
+    @(148.4000 mm, 108.0000 mm): Pad 2 [STR] of R16 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(149.5200 mm, 87.2000 mm): Reference field of C8
+    @(149.1500 mm, 88.6000 mm): Pad 2 [GND] of R8 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(149.9781 mm, 89.2186 mm): Footprint text of U2 (*)
+    @(149.1500 mm, 88.6000 mm): Pad 2 [GND] of R8 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(149.9781 mm, 89.2186 mm): Footprint text of U2 (*)
+    @(149.1500 mm, 88.6000 mm): Pad 2 [GND] of R8 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(146.6000 mm, 84.2500 mm): Reference field of R19
+    @(147.6000 mm, 85.4000 mm): Pad 2 [AUX4] of R21 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(146.6000 mm, 84.2500 mm): Reference field of R19
+    @(145.6000 mm, 85.4000 mm): Pad 1 [Net-(U1-Y5)] of R21 on B.Cu
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

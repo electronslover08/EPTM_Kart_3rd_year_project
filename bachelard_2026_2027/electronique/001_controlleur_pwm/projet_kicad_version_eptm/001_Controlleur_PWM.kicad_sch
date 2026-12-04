@@ -4790,7 +4790,122 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "power:+5V"
+		(symbol "power:PWR_FLAG"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name "pwr"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:VDD"
 			(power global)
 			(pin_numbers
 				(hide yes)
@@ -4815,7 +4930,7 @@
 					)
 				)
 			)
-			(property "Value" "+5V"
+			(property "Value" "VDD"
 				(at 0 3.556 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4847,7 +4962,7 @@
 					)
 				)
 			)
-			(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(property "Description" "Power symbol creates a global label with name \"VDD\""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4869,7 +4984,7 @@
 					)
 				)
 			)
-			(symbol "+5V_0_1"
+			(symbol "VDD_0_1"
 				(polyline
 					(pts
 						(xy -0.762 1.27) (xy 0 2.54)
@@ -4907,7 +5022,7 @@
 					)
 				)
 			)
-			(symbol "+5V_1_1"
+			(symbol "VDD_1_1"
 				(pin power_in line
 					(at 0 0 90)
 					(length 0)
@@ -5699,6 +5814,10 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fa558551-c6fd-4cfb-a383-f5580e0dde16")
+	)
+	(no_connect
+		(at 34.29 66.04)
+		(uuid "df997837-f3b4-42e1-b26c-e210a9b568a0")
 	)
 	(no_connect
 		(at 184.15 85.09)
@@ -6739,16 +6858,6 @@
 			(type default)
 		)
 		(uuid "5c520465-083a-41fb-9314-561e02741689")
-	)
-	(wire
-		(pts
-			(xy 34.29 66.04) (xy 39.37 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5dc62d17-b79b-4697-95c5-7d4b06cf9409")
 	)
 	(wire
 		(pts
@@ -9262,30 +9371,6 @@
 			)
 		)
 	)
-	(global_label "BATT{slash}PROG"
-		(shape output)
-		(at 39.37 66.04 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "f20dcca4-2dd9-469b-85a6-2dd04574ea1b")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 53.12 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
 	(global_label "RS485_A"
 		(shape bidirectional)
 		(at 248.92 76.2 90)
@@ -9307,6 +9392,84 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 383.54 48.26 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b511c896-2d73-4653-ac2a-f7c350d4067e")
+		(property "Reference" "#FLG01"
+			(at 385.445 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 387.60400000000004 48.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 383.54 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 383.54 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 383.54 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9031902c-43ba-4a03-8b45-db0b90434083")
+		)
+		(instances
+			(project "001_Controlleur_PWM"
+				(path "/3b485aaf-0d2e-415b-b880-0effb00f7fd6"
+					(reference "#FLG01")
+					(unit 1)
+				)
 			)
 		)
 	)
@@ -9821,7 +9984,7 @@
 				)
 			)
 		)
-		(property "Value" "T1A"
+		(property "Value" "T1.6A"
 			(at 201.93 15.24 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10193,7 +10356,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+5V")
+		(lib_id "power:VDD")
 		(at 50.8 24.13 0)
 		(unit 1)
 		(body_style 1)
@@ -10215,7 +10378,7 @@
 				)
 			)
 		)
-		(property "Value" "+5V"
+		(property "Value" "VDD"
 			(at 50.8 19.05 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10247,7 +10410,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
+		(property "Description" "Power symbol creates a global label with name \"VDD\""
 			(at 50.8 24.13 0)
 			(hide yes)
 			(show_name no)
@@ -10352,7 +10515,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+5V")
+		(lib_id "power:VDD")
 		(at 130.81 24.13 0)
 		(unit 1)
 		(body_style 1)
@@ -10374,7 +10537,7 @@
 				)
 			)
 		)
-		(property "Value" "+5V"
+		(property "Value" "VDD"
 			(at 130.81 19.05 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10406,7 +10569,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
+		(property "Description" "Power symbol creates a global label with name \"VDD\""
 			(at 130.81 24.13 0)
 			(hide yes)
 			(show_name no)
@@ -11419,7 +11582,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+5V")
+		(lib_id "power:VDD")
 		(at 232.41 60.96 0)
 		(unit 1)
 		(body_style 1)
@@ -11441,7 +11604,7 @@
 				)
 			)
 		)
-		(property "Value" "+5V"
+		(property "Value" "VDD"
 			(at 232.41 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11473,7 +11636,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
+		(property "Description" "Power symbol creates a global label with name \"VDD\""
 			(at 232.41 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -13036,7 +13199,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+5V")
+		(lib_id "power:VDD")
 		(at 36.83 62.23 0)
 		(unit 1)
 		(body_style 1)
@@ -13058,7 +13221,7 @@
 				)
 			)
 		)
-		(property "Value" "+5V"
+		(property "Value" "VDD"
 			(at 36.83 57.15 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13090,7 +13253,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
+		(property "Description" "Power symbol creates a global label with name \"VDD\""
 			(at 36.83 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -13350,7 +13513,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+5V")
+		(lib_id "power:VDD")
 		(at 260.35 67.31 0)
 		(unit 1)
 		(body_style 1)
@@ -13372,7 +13535,7 @@
 				)
 			)
 		)
-		(property "Value" "+5V"
+		(property "Value" "VDD"
 			(at 260.35 62.23 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13404,7 +13567,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
+		(property "Description" "Power symbol creates a global label with name \"VDD\""
 			(at 260.35 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -15093,7 +15256,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+5V")
+		(lib_id "power:VDD")
 		(at 208.28 27.94 0)
 		(unit 1)
 		(body_style 1)
@@ -15115,7 +15278,7 @@
 				)
 			)
 		)
-		(property "Value" "+5V"
+		(property "Value" "VDD"
 			(at 208.28 22.86 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15147,7 +15310,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
+		(property "Description" "Power symbol creates a global label with name \"VDD\""
 			(at 208.28 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -15192,7 +15355,7 @@
 				)
 			)
 		)
-		(property "Value" "T500mA"
+		(property "Value" "T1.25A"
 			(at 199.39 26.67 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15795,7 +15958,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+5V")
+		(lib_id "power:VDD")
 		(at 66.04 60.96 0)
 		(unit 1)
 		(body_style 1)
@@ -15817,7 +15980,7 @@
 				)
 			)
 		)
-		(property "Value" "+5V"
+		(property "Value" "VDD"
 			(at 66.04 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15849,7 +16012,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
+		(property "Description" "Power symbol creates a global label with name \"VDD\""
 			(at 66.04 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -16206,7 +16369,7 @@
 				)
 			)
 		)
-		(property "Value" "T6.3A"
+		(property "Value" "T3.15A"
 			(at 316.23 36.83 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16238,7 +16401,7 @@
 				)
 			)
 		)
-		(property "Farnell" "1360860"
+		(property "Farnell" "1360855"
 			(at 316.23 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -16480,7 +16643,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "SMCJ58A"
+		(property "Value" "SMDJ58A"
 			(at 336.55 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16513,7 +16676,7 @@
 				)
 			)
 		)
-		(property "Farnell" "2836201"
+		(property "Farnell" "2763057"
 			(at 340.36 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -16524,7 +16687,7 @@
 				)
 			)
 		)
-		(property "Description" "TVS unidirectionnelle 58 V 1500 W (SMC), Bourns SMCJ58A"
+		(property "Description" "TVS unidirectionnelle 58 V 3000 W (SMC), Littelfuse SMDJ58A"
 			(at 340.36 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -17367,7 +17530,7 @@
 		(uuid "deb88912-58e3-4129-aca9-f4dd53ecc0de")
 	)
 	(symbol
-		(lib_id "power:+5V")
+		(lib_id "power:VDD")
 		(at 360.68 78.74 0)
 		(unit 1)
 		(body_style 1)
@@ -17388,7 +17551,7 @@
 				)
 			)
 		)
-		(property "Value" "+5V"
+		(property "Value" "VDD"
 			(at 360.68 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17420,7 +17583,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
+		(property "Description" "Power symbol creates a global label with name \"VDD\""
 			(at 360.68 78.74 0)
 			(hide yes)
 			(show_name no)
