@@ -1,0 +1,33 @@
+** Drc report for 003_Contrôleur_Phares_Aileron.kicad_pcb **
+** Created on 2026-12-10T08:30:30 **
+** Report includes: Errors, Warnings **
+
+** Found 4 DRC violations **
+[lib_footprint_mismatch]: L’empreinte 'C_0805_2012Metric_Pad1.18x1.45mm_HandSolder' ne correspond pas à la copie en librairie 'Capacitor_SMD'
+    Local override; warning
+    @(153.7617 mm, 83.3000 mm): Footprint C7
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(140.1000 mm, 137.3000 mm): Segment of K2 on F.Silkscreen
+    @(138.0950 mm, 138.1500 mm): PCB text 'ENTRÉE' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(116.1000 mm, 137.3000 mm): Segment of K4 on F.Silkscreen
+    @(112.8150 mm, 138.1500 mm): PCB text 'ENTRÉE' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(168.4550 mm, 138.1500 mm): PCB text 'ENTRÉE' on F.Silkscreen
+    @(171.6000 mm, 137.3000 mm): Segment of K6 on F.Silkscreen
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **
