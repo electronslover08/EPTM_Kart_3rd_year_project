@@ -1,0 +1,13 @@
+Gerber Eurocircuits - 003_Controleur_Phares_Aileron
+Genere le 10.12.2026 (2e version, apres ajout de la serigraphie 'D9: K7 ACTIF') avec KiCad 10.0.8 (kicad-cli) a partir du .kicad_pcb enregistre le 10.12.2026 a 10:3x.
+
+Contenu du zip (a deposer tel quel chez Eurocircuits, sans dossier) :
+- Gerber X2 (noms KiCad, un fichier par couche) : cuivre F/B, masque F/B, serigraphie F/B, pate dessus, contour Edge_Cuts
+- Percage Excellon (mm, decimal) : PTH et NPTH separes
+- Fichier .gbrjob (job Gerber demande par Eurocircuits)
+Carte 2 couches, 1,6 mm, environ 104 x 82 mm.
+
+Etat DRC au moment de l'export : 4 avertissements (3 serigraphie 'ENTREE' sur K2, K4, K6 ; 1 empreinte C7 differente de la bibliotheque), 0 erreur, 0 pastille non connectee.
+
+Le dossier _brut_kicad contient les memes fichiers tels que KiCad les a ecrits (noms avec accent) ; il peut etre supprime.
+Avant de commander : charger le zip dans le PCB Visualizer d'Eurocircuits et verifier visuellement.
