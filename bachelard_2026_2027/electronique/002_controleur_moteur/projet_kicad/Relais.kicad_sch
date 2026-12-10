@@ -3134,6 +3134,28 @@
 			)
 		)
 	)
+	(global_label "CMD_REL_MAN_RC"
+		(shape input)
+		(at 101.6 52.07 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "420a6d4d-aa3c-4b5b-977b-80684856a91b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 101.6 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
 	(global_label "CTRL_MES"
 		(shape output)
 		(at 77.47 63.5 270)
@@ -3206,30 +3228,6 @@
 			)
 		)
 	)
-	(global_label "CMD_REL_SWITCH_MAN_RC"
-		(shape input)
-		(at 101.6 52.07 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "6d14d119-a722-46b6-8a3f-c23064c86dcf")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 101.6 24.5316 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
 	(global_label "CMD_REL_DIR_MAN_RC"
 		(shape input)
 		(at 101.6 102.87 90)
@@ -3251,6 +3249,28 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+	)
+	(global_label "CMD_REL_MAN_RC"
+		(shape input)
+		(at 27.94 57.15 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7785fad6-0456-409e-9e0b-fe46938a1cb8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 27.94 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -3347,30 +3367,6 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
-			)
-		)
-	)
-	(global_label "CMD_REL_MES_MAN_RC"
-		(shape input)
-		(at 27.94 57.15 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "a8cc3cb3-c102-4148-8169-0c4d2834abfc")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 27.94 32.6355 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 			)
 		)
 	)

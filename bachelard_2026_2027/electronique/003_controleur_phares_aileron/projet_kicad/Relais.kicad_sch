@@ -11,6 +11,241 @@
 		(company "EPTM - Nathanaël Bachelard")
 	)
 	(lib_symbols
+		(symbol "00_Switch:SW_Push_THT_MPSA-22E08"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "SW"
+				(at 0 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" ""
+				(at 0 -5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Footprint" "00_Switch_Button:SW_Push_THT_MPSA-22E08"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 -7.62 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "SW_Push_THT_MPSA-22E08_0_1"
+				(circle
+					(center -2.032 0)
+					(radius 0.4572)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.651 0.254) (xy 1.651 2.286)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 2.54)
+					(radius 0.4572)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 -2.54)
+					(radius 0.4572)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SW_Push_THT_MPSA-22E08_1_1"
+				(rectangle
+					(start -3.175 3.81)
+					(end 3.175 -3.81)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 2.54 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -2.54 180)
+					(length 2.54)
+					(name "C"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "SW_Push_THT_MPSA-22E08_2_1"
+				(rectangle
+					(start -3.175 3.81)
+					(end 3.175 -3.81)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 2.54 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -2.54 180)
+					(length 2.54)
+					(name "C"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "00_Connector:Screw_01x02"
 			(pin_names
 				(offset 1.016)
@@ -1815,6 +2050,196 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Switch:SW_SPDT"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "SW"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SW_SPDT"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Switch, single pole double throw"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "switch single-pole double-throw spdt ON-ON"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SW_SPDT_0_1"
+				(circle
+					(center -2.032 0)
+					(radius 0.4572)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.651 0.254) (xy 1.651 2.286)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 2.54)
+					(radius 0.4572)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 -2.54)
+					(radius 0.4572)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SW_SPDT_1_1"
+				(rectangle
+					(start -3.175 3.81)
+					(end 3.175 -3.81)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at 5.08 2.54 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -2.54 180)
+					(length 2.54)
+					(name "C"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:+5V"
 			(power global)
 			(pin_numbers
@@ -2069,6 +2494,201 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:LED"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "LED"
+				(at 0 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Light emitting diode"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Sim.Pins" "1=K 2=A"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "LED diode"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "LED* LED_SMD:* LED_THT:*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "LED_0_1"
+				(polyline
+					(pts
+						(xy -3.048 -0.762) (xy -4.572 -2.286) (xy -3.81 -2.286) (xy -4.572 -2.286) (xy -4.572 -1.524)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.778 -0.762) (xy -3.302 -2.286) (xy -2.54 -2.286) (xy -3.302 -2.286) (xy -3.302 -1.524)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 0) (xy 1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -1.27) (xy -1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "LED_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(rectangle
+		(start 165.1 15.24)
+		(end 232.41 128.27)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "36b78822-e0ab-4c10-ad38-d1a9f56027e3")
 	)
 	(rectangle
 		(start 13.97 15.24)
@@ -2104,6 +2724,17 @@
 		)
 		(uuid "00313275-1deb-41f0-a411-8f24aa00455c")
 	)
+	(text "IN entrée\nOUT entrée"
+		(exclude_from_sim no)
+		(at 177.038 21.59 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "1fba2300-75cc-478b-b97d-bcd6b9031ec9")
+	)
 	(text "GND\nMES  SORTIE\n5V"
 		(exclude_from_sim no)
 		(at 73.152 24.384 0)
@@ -2136,6 +2767,16 @@
 		)
 		(uuid "662912e1-0f29-4e04-945c-7c8079d2a720")
 	)
+	(text "arrêt d'urgence\n"
+		(exclude_from_sim no)
+		(at 172.466 14.224 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "77a10cee-efb8-4c4a-8fcb-01d8a2663d66")
+	)
 	(text "IN entrée\nOUT entrée"
 		(exclude_from_sim no)
 		(at 108.458 21.59 0)
@@ -2146,6 +2787,17 @@
 			(justify right)
 		)
 		(uuid "a6014249-a1f7-4de1-98ac-1aa38598a15d")
+	)
+	(text "IN sortie\nOUT sortie"
+		(exclude_from_sim no)
+		(at 220.472 21.844 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b272d5cd-f19a-4e25-88b0-920c5e9b182b")
 	)
 	(text "IN sortie\nOUT sortie"
 		(exclude_from_sim no)
@@ -2171,6 +2823,12 @@
 		(uuid "144b6ef9-efc0-4fb4-88a5-6d6016215ed3")
 	)
 	(junction
+		(at 185.42 52.07)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "163c1fe7-6bae-42fe-ba2a-398b6f5c72af")
+	)
+	(junction
 		(at 116.84 87.63)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2189,10 +2847,28 @@
 		(uuid "7030d286-890c-48c7-a692-9867db651bf4")
 	)
 	(junction
+		(at 170.18 110.49)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7ae8e3bf-d47c-462d-8016-96a5675bd824")
+	)
+	(junction
 		(at 116.84 52.07)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "98c4ec70-140a-4ff3-83f9-426b8b168bca")
+	)
+	(junction
+		(at 185.42 87.63)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9ac4addb-4c97-4f5a-9949-df6b63fefc00")
+	)
+	(junction
+		(at 185.42 36.83)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b822c09b-75c2-4395-b128-de689f062e2b")
 	)
 	(junction
 		(at 55.88 21.59)
@@ -2213,6 +2889,12 @@
 		(uuid "d5be16db-4b74-479c-9813-f17c36299d12")
 	)
 	(junction
+		(at 170.18 59.69)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d8fdfb52-0362-4bff-b76d-e57e88f37185")
+	)
+	(junction
 		(at 43.18 41.91)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2223,6 +2905,16 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "feb953cd-b6fa-4b7f-b2e4-80bfe9650d52")
+	)
+	(junction
+		(at 185.42 102.87)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ff288caa-1c90-4355-88bb-fa242913d6f2")
+	)
+	(no_connect
+		(at 226.06 92.71)
+		(uuid "0b420ded-6653-4f69-9b64-81684acf0e2e")
 	)
 	(no_connect
 		(at 146.05 91.44)
@@ -2286,6 +2978,16 @@
 	)
 	(wire
 		(pts
+			(xy 177.8 110.49) (xy 170.18 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0d9387d4-4af5-48ce-88e8-08fc1212b10d")
+	)
+	(wire
+		(pts
 			(xy 43.18 69.85) (xy 43.18 72.39)
 		)
 		(stroke
@@ -2296,6 +2998,26 @@
 	)
 	(wire
 		(pts
+			(xy 170.18 118.11) (xy 170.18 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "136c2ed7-2778-4e72-bb44-a6108e67e62f")
+	)
+	(wire
+		(pts
+			(xy 184.15 22.86) (xy 186.69 22.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "15c1ace3-664e-4ac3-87e5-fa4074a2187c")
+	)
+	(wire
+		(pts
 			(xy 116.84 115.57) (xy 116.84 118.11)
 		)
 		(stroke
@@ -2303,6 +3025,26 @@
 			(type default)
 		)
 		(uuid "183f3354-340e-4623-bc6f-f3002fe7efdc")
+	)
+	(wire
+		(pts
+			(xy 185.42 100.33) (xy 185.42 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "195c80f3-bd18-4785-9f38-236a376b66d2")
+	)
+	(wire
+		(pts
+			(xy 185.42 52.07) (xy 185.42 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "195f3e2b-85c1-4738-a7b9-fb23553c626a")
 	)
 	(wire
 		(pts
@@ -2336,6 +3078,16 @@
 	)
 	(wire
 		(pts
+			(xy 220.98 90.17) (xy 220.98 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "20bf703d-780a-40f1-aec2-1856af122a9f")
+	)
+	(wire
+		(pts
 			(xy 144.78 20.32) (xy 142.24 20.32)
 		)
 		(stroke
@@ -2356,6 +3108,16 @@
 	)
 	(wire
 		(pts
+			(xy 219.71 54.61) (xy 219.71 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "274ede95-a8e4-4dda-aeae-634877c69e0b")
+	)
+	(wire
+		(pts
 			(xy 55.88 120.65) (xy 59.69 120.65)
 		)
 		(stroke
@@ -2363,6 +3125,16 @@
 			(type default)
 		)
 		(uuid "275cb667-b981-494f-a9be-5f9af2c1631e")
+	)
+	(wire
+		(pts
+			(xy 185.42 87.63) (xy 185.42 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2c88508a-6463-412f-8424-efb17079bd37")
 	)
 	(wire
 		(pts
@@ -2383,6 +3155,16 @@
 			(type default)
 		)
 		(uuid "303572ed-3e2c-4ef5-8a88-118be1424e40")
+	)
+	(wire
+		(pts
+			(xy 177.8 102.87) (xy 185.42 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "311792d8-6efb-455b-ad04-bbcd322ac920")
 	)
 	(wire
 		(pts
@@ -2426,6 +3208,26 @@
 	)
 	(wire
 		(pts
+			(xy 223.52 106.68) (xy 223.52 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3a480ba0-bbc1-45f4-8585-72b494fb8c0d")
+	)
+	(wire
+		(pts
+			(xy 185.42 49.53) (xy 185.42 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3b2aeef1-3c36-4611-8724-be77bf161f55")
+	)
+	(wire
+		(pts
 			(xy 38.1 110.49) (xy 35.56 110.49)
 		)
 		(stroke
@@ -2433,6 +3235,46 @@
 			(type default)
 		)
 		(uuid "3b974f33-abe7-4829-912c-0476e4b39ef6")
+	)
+	(wire
+		(pts
+			(xy 177.8 52.07) (xy 185.42 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "45858abc-7929-4fb5-84db-c140e451bf86")
+	)
+	(wire
+		(pts
+			(xy 177.8 91.44) (xy 177.8 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4797219e-b060-402e-a219-9e8e2471816f")
+	)
+	(wire
+		(pts
+			(xy 185.42 36.83) (xy 185.42 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "47fd13a8-ec66-4921-9465-640143a9e10d")
+	)
+	(wire
+		(pts
+			(xy 185.42 90.17) (xy 185.42 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "492bf3f7-d0a5-4952-bf42-dca4335893ed")
 	)
 	(wire
 		(pts
@@ -2466,6 +3308,26 @@
 	)
 	(wire
 		(pts
+			(xy 170.18 67.31) (xy 170.18 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4dd8f67b-4d6a-4a86-9ada-724bb563c572")
+	)
+	(wire
+		(pts
+			(xy 185.42 64.77) (xy 185.42 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "54421fea-610e-4057-be61-9a2696b54607")
+	)
+	(wire
+		(pts
 			(xy 109.22 52.07) (xy 116.84 52.07)
 		)
 		(stroke
@@ -2476,6 +3338,16 @@
 	)
 	(wire
 		(pts
+			(xy 177.8 59.69) (xy 170.18 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5d744bd9-bee2-4ca7-80fd-86b829144df8")
+	)
+	(wire
+		(pts
 			(xy 36.83 21.59) (xy 55.88 21.59)
 		)
 		(stroke
@@ -2483,6 +3355,16 @@
 			(type default)
 		)
 		(uuid "5fb88136-9bb5-467f-a110-8cfc00ec4f88")
+	)
+	(wire
+		(pts
+			(xy 222.25 39.37) (xy 222.25 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "64c74ca1-3384-4521-836e-e2692531b97b")
 	)
 	(wire
 		(pts
@@ -2513,6 +3395,16 @@
 			(type default)
 		)
 		(uuid "6c7b1cc5-abde-4f71-a456-3b111faa171e")
+	)
+	(wire
+		(pts
+			(xy 200.66 39.37) (xy 200.66 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6cc82b24-d301-4d37-b5fb-33463be960bc")
 	)
 	(wire
 		(pts
@@ -2576,6 +3468,26 @@
 	)
 	(wire
 		(pts
+			(xy 177.8 87.63) (xy 185.42 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "80c5a3ed-cc84-4ddc-9836-415e9765f69d")
+	)
+	(wire
+		(pts
+			(xy 177.8 36.83) (xy 185.42 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "85c2a67b-a3cc-41e1-bfdd-d24256975066")
+	)
+	(wire
+		(pts
 			(xy 35.56 64.77) (xy 27.94 64.77)
 		)
 		(stroke
@@ -2603,6 +3515,16 @@
 			(type default)
 		)
 		(uuid "91c1b9fe-4305-4811-893c-b9b6d25a39c1")
+	)
+	(wire
+		(pts
+			(xy 170.18 52.07) (xy 170.18 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "93c4bd9f-3309-43c4-8cee-d5e3aae037e7")
 	)
 	(wire
 		(pts
@@ -2666,6 +3588,16 @@
 	)
 	(wire
 		(pts
+			(xy 177.8 48.26) (xy 177.8 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9f4c955a-8d4e-4ed9-b07d-4c47bf0787b2")
+	)
+	(wire
+		(pts
 			(xy 36.83 26.67) (xy 66.04 26.67)
 		)
 		(stroke
@@ -2673,6 +3605,16 @@
 			(type default)
 		)
 		(uuid "a1069308-2940-41de-9780-c64849bc2ea2")
+	)
+	(wire
+		(pts
+			(xy 205.74 39.37) (xy 205.74 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a26564d0-bef5-4456-86d5-d509eb426c3a")
 	)
 	(wire
 		(pts
@@ -2693,6 +3635,16 @@
 			(type default)
 		)
 		(uuid "a38d52c2-ad15-463e-b6fa-8580e2756ee1")
+	)
+	(wire
+		(pts
+			(xy 203.2 57.15) (xy 203.2 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a6200ea6-6aeb-45ef-83a2-204134fceadd")
 	)
 	(wire
 		(pts
@@ -2736,6 +3688,26 @@
 	)
 	(wire
 		(pts
+			(xy 220.98 91.44) (xy 220.98 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "afcc7b42-0ed1-4075-9548-ba7d0e7a7fb3")
+	)
+	(wire
+		(pts
+			(xy 170.18 102.87) (xy 170.18 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "afd6fa73-f0f0-4d9d-afaa-48ff8fd3f637")
+	)
+	(wire
+		(pts
 			(xy 35.56 53.34) (xy 35.56 57.15)
 		)
 		(stroke
@@ -2743,6 +3715,16 @@
 			(type default)
 		)
 		(uuid "b17b7e7b-df3f-49a0-833f-6db4905b13d2")
+	)
+	(wire
+		(pts
+			(xy 185.42 39.37) (xy 185.42 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b566f1f9-5b95-4d6d-b4ee-d890a95bba64")
 	)
 	(wire
 		(pts
@@ -2806,6 +3788,26 @@
 	)
 	(wire
 		(pts
+			(xy 177.8 99.06) (xy 177.8 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cc14e3a3-9d49-4c46-b2b3-7787f461d33a")
+	)
+	(wire
+		(pts
+			(xy 213.36 20.32) (xy 210.82 20.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ccde7fff-b3de-4f65-923c-5262e1d8610b")
+	)
+	(wire
+		(pts
 			(xy 55.88 21.59) (xy 66.04 21.59)
 		)
 		(stroke
@@ -2866,6 +3868,26 @@
 	)
 	(wire
 		(pts
+			(xy 177.8 40.64) (xy 177.8 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d6ec40f7-e074-4fe1-ae5a-314d1b9af6f8")
+	)
+	(wire
+		(pts
+			(xy 213.36 22.86) (xy 210.82 22.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d6f3fe94-544c-46da-b263-655a67b4f763")
+	)
+	(wire
+		(pts
 			(xy 148.59 39.37) (xy 148.59 41.91)
 		)
 		(stroke
@@ -2906,6 +3928,16 @@
 	)
 	(wire
 		(pts
+			(xy 184.15 20.32) (xy 186.69 20.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e5814c4c-2a5c-45ef-ab20-1b5ac7d88e1c")
+	)
+	(wire
+		(pts
 			(xy 151.13 88.9) (xy 151.13 91.44)
 		)
 		(stroke
@@ -2926,6 +3958,26 @@
 	)
 	(wire
 		(pts
+			(xy 185.42 102.87) (xy 185.42 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ee39e55d-0237-4e28-bb31-a7fe1b64ead5")
+	)
+	(wire
+		(pts
+			(xy 185.42 115.57) (xy 185.42 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f1430ade-a6a0-4dcb-9dff-2784e81497b4")
+	)
+	(wire
+		(pts
 			(xy 50.8 97.79) (xy 50.8 92.71)
 		)
 		(stroke
@@ -2936,6 +3988,16 @@
 	)
 	(wire
 		(pts
+			(xy 217.17 39.37) (xy 217.17 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f6c45efb-28b7-4b69-af3e-0f79a673a77d")
+	)
+	(wire
+		(pts
 			(xy 101.6 118.11) (xy 101.6 120.65)
 		)
 		(stroke
@@ -2943,6 +4005,16 @@
 			(type default)
 		)
 		(uuid "f7002202-c9d6-4eb7-8d76-9df8891c5bb4")
+	)
+	(wire
+		(pts
+			(xy 223.52 107.95) (xy 223.52 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f90271ed-9f7c-47a8-ad20-2ac5a8914370")
 	)
 	(wire
 		(pts
@@ -2978,6 +4050,30 @@
 			)
 		)
 	)
+	(global_label "OUT_OUT"
+		(shape output)
+		(at 219.71 57.15 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "0ecf93a5-b073-49ff-89cc-2e3b7a8f067a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 219.71 68.36 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "V_IN"
 		(shape input)
 		(at 135.89 88.9 90)
@@ -2999,6 +4095,28 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+	)
+	(global_label "CMD_REL_MAN_RC"
+		(shape input)
+		(at 101.6 52.07 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1d90e6a0-0f8b-4304-a1aa-738c7e8c3c90")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 101.6 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -3098,6 +4216,52 @@
 			)
 		)
 	)
+	(global_label "OUT_IN"
+		(shape input)
+		(at 217.17 39.37 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "27effa18-6a0b-4c61-bd8f-28c9d5298aad")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 217.17 29.8533 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "CMD_REL_MAN_RC"
+		(shape input)
+		(at 170.18 52.07 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "30f51099-f238-4694-b0b6-2862f05a74ba")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 170.18 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
 	(global_label "GND_IN"
 		(shape input)
 		(at 148.59 39.37 90)
@@ -3135,6 +4299,30 @@
 		(uuid "3ed1faee-b93b-4250-b8ac-960ead104b49")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 33.02 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "IN_OUT"
+		(shape output)
+		(at 203.2 57.15 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "465ad130-a4f1-430a-affc-f7f1705aed0a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 203.2 66.6667 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3218,19 +4406,19 @@
 			)
 		)
 	)
-	(global_label "CMD_REL_SWITCH_MAN_RC"
+	(global_label "IN_OUT"
 		(shape input)
-		(at 101.6 52.07 90)
+		(at 210.82 20.32 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
-		(uuid "6d14d119-a722-46b6-8a3f-c23064c86dcf")
+		(uuid "6c195d77-4e10-43e3-975c-83892cdb197b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 101.6 24.5316 90)
+			(at 201.3033 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3238,7 +4426,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 	)
@@ -3255,6 +4443,148 @@
 		(uuid "6f1ccea4-2646-4af2-8de4-a71c79c896ad")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 101.6 83.3748 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "CMD_REL_MAN_RC"
+		(shape input)
+		(at 27.94 57.15 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "72875351-b262-44bf-b105-7479e4849f9a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 27.94 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "IN_IN"
+		(shape input)
+		(at 200.66 39.37 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "79ddfa83-f7f4-486e-9445-f4c7715e0435")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 200.66 31.5466 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "CMD_IN"
+		(shape input)
+		(at 220.98 90.17 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7af4a708-9940-4b41-9eb7-262082cbfc2e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 220.98 80.2905 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "CMD_IN"
+		(shape input)
+		(at 205.74 39.37 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7caedcd9-ecb8-4aa7-9ad2-63d04e02e5f3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 205.74 29.4905 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "CMD_OUT"
+		(shape output)
+		(at 223.52 107.95 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "819449a3-ed29-4acc-a3bc-05a7d2317c09")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 223.52 119.5228 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "IN_IN"
+		(shape output)
+		(at 186.69 20.32 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8b4ebb4d-9e9d-41d6-9209-7c04740c7b8e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 194.5134 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3314,6 +4644,54 @@
 			)
 		)
 	)
+	(global_label "CMD_OUT"
+		(shape input)
+		(at 222.25 39.37 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "9d1251b2-9a59-4da8-b77b-cb808ab20fdf")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 222.25 27.7972 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "OUT_IN"
+		(shape output)
+		(at 186.69 22.86 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a44ff529-6a7c-40d0-840c-9b65ce292524")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 196.2067 22.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "PCB_ADC"
 		(shape input)
 		(at 80.01 45.72 90)
@@ -3362,30 +4740,6 @@
 			)
 		)
 	)
-	(global_label "CMD_REL_MES_MAN_RC"
-		(shape input)
-		(at 27.94 57.15 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "a8cc3cb3-c102-4148-8169-0c4d2834abfc")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 27.94 32.6355 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
 	(global_label "CMD_MES"
 		(shape output)
 		(at 39.37 24.13 0)
@@ -3423,6 +4777,52 @@
 		(uuid "b9ea2320-48a4-4d11-823f-c3d0534a2c13")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 151.13 68.6019 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "CMD_REL_URGENCE"
+		(shape input)
+		(at 170.18 102.87 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c25487fc-acc8-4250-a0d6-8b009a08bd57")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 170.18 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "OUT_OUT"
+		(shape input)
+		(at 210.82 22.86 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "c7406e8e-b0af-460a-8b94-5d946e549464")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 199.61 22.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3575,6 +4975,137 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+	)
+	(symbol
+		(lib_id "00_Transistor:FDN337N")
+		(at 182.88 110.49 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0445e461-70d4-40c7-93a6-4c68c5e32c5b")
+		(property "Reference" "Q7"
+			(at 187.452 107.95 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "FDN337N"
+			(at 189.23 114.046 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "00_Package_TO_SOT_SMD:SOT-23-3"
+			(at 187.96 112.395 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 187.96 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "canal N 2.2A, 30V, VGS 2.5V, 500mW, Rdson 82mohms"
+			(at 182.88 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Library" "${KICAD_EPTM_SPICE_MODELS}\\Transistors\\FDN337N.lib"
+			(at 182.88 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "FDN337N"
+			(at 182.88 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "SUBCKT"
+			(at 182.88 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=10 2=30 3=20"
+			(at 182.88 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7980ae2d-c046-4197-bb91-5c97a409fe55")
+		)
+		(pin "3"
+			(uuid "b9e4ce62-74a5-47d5-ac8f-0d461a481407")
+		)
+		(pin "2"
+			(uuid "ca7d5298-c1e7-4d68-a07a-fdd95ea8f480")
+		)
+		(instances
+			(project "003_Contrôleur_Phares_Aileron"
+				(path "/04dfe2d8-753a-4f42-9e77-e20b98ce8689/d1d783aa-ca52-4ca1-a8e2-7ec1e5c2a39d"
+					(reference "Q7")
+					(unit 1)
+				)
 			)
 		)
 	)
@@ -4248,6 +5779,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 185.42 67.31 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2b41d6a1-e11c-4ac9-8b3c-258fb5eae1a3")
+		(property "Reference" "#PWR053"
+			(at 185.42 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 185.42 72.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 185.42 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 185.42 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 185.42 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2cf04020-4916-4359-a3a2-4d53e86f0cc6")
+		)
+		(instances
+			(project "003_Contrôleur_Phares_Aileron"
+				(path "/04dfe2d8-753a-4f42-9e77-e20b98ce8689/d1d783aa-ca52-4ca1-a8e2-7ec1e5c2a39d"
+					(reference "#PWR053")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "00_Transistor:FDN337N")
 		(at 114.3 110.49 0)
 		(unit 1)
@@ -4454,6 +6063,87 @@
 			(project "003_Contrôleur_Phares_Aileron"
 				(path "/04dfe2d8-753a-4f42-9e77-e20b98ce8689/d1d783aa-ca52-4ca1-a8e2-7ec1e5c2a39d"
 					(reference "D6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D")
+		(at 177.8 95.25 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "36db72a4-f3b7-4c8b-8810-bcae5fc6dcad")
+		(property "Reference" "D8"
+			(at 175.26 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1N4148W"
+			(at 175.26 96.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-123"
+			(at 177.8 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 177.8 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode de roue libre bobine relais"
+			(at 177.8 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "769c00a5-83fc-4827-a0a7-2f9289c38525")
+		)
+		(pin "2"
+			(uuid "41c5fa33-28ae-4d7a-9ad8-87cf55109f6e")
+		)
+		(instances
+			(project "003_Contrôleur_Phares_Aileron"
+				(path "/04dfe2d8-753a-4f42-9e77-e20b98ce8689/d1d783aa-ca52-4ca1-a8e2-7ec1e5c2a39d"
+					(reference "D8")
 					(unit 1)
 				)
 			)
@@ -4820,6 +6510,108 @@
 		)
 	)
 	(symbol
+		(lib_id "00_Relay:Relay_TE_V23079/Omron_G6S-2F")
+		(at 223.52 100.33 0)
+		(unit 2)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4e194f6c-b70d-4612-8c25-ca954ac5f7b8")
+		(property "Reference" "K7"
+			(at 227.33 100.3299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "G6S-2F 5VDC"
+			(at 228.6 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Footprint" "00_Relay:Relay_DPDT_Omron_G6S-2F"
+			(at 228.6 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 223.52 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 223.52 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "10"
+			(uuid "a72ae33c-e10e-4479-abf0-9fa44c1148b0")
+		)
+		(pin "1"
+			(uuid "57fe05b1-3c84-4989-8173-68aa7729d141")
+		)
+		(pin "12"
+			(uuid "f1c00838-a930-432a-b2fb-5e3c77e85723")
+		)
+		(pin "5"
+			(uuid "eea2a34b-2db3-401a-8160-ba6681b0fad8")
+		)
+		(pin "3"
+			(uuid "3aa10956-514d-4f33-b17e-74dff946f152")
+		)
+		(pin "9"
+			(uuid "ad391269-f54e-47aa-954f-8c9b5b7cc95d")
+		)
+		(pin "4"
+			(uuid "0e48dbbd-40b7-47ca-a8cb-ee5be6a9861e")
+		)
+		(pin "8"
+			(uuid "0f46b595-de08-4ab6-a81e-1fabe92c1dee")
+		)
+		(instances
+			(project "003_Contrôleur_Phares_Aileron"
+				(path "/04dfe2d8-753a-4f42-9e77-e20b98ce8689/d1d783aa-ca52-4ca1-a8e2-7ec1e5c2a39d"
+					(reference "K7")
+					(unit 2)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 35.56 113.03 0)
 		(unit 1)
@@ -4978,6 +6770,454 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 185.42 118.11 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "540131c5-1939-4999-a185-0ceb3082cf52")
+		(property "Reference" "#PWR056"
+			(at 185.42 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 185.42 123.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 185.42 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 185.42 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 185.42 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6feec92e-906a-4675-87e2-88dfeb45e835")
+		)
+		(instances
+			(project "003_Contrôleur_Phares_Aileron"
+				(path "/04dfe2d8-753a-4f42-9e77-e20b98ce8689/d1d783aa-ca52-4ca1-a8e2-7ec1e5c2a39d"
+					(reference "#PWR056")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "00_Transistor:FDN337N")
+		(at 182.88 59.69 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "58b00ce6-cc3d-4442-a629-606665460211")
+		(property "Reference" "Q6"
+			(at 187.452 57.15 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "FDN337N"
+			(at 189.23 63.246 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "00_Package_TO_SOT_SMD:SOT-23-3"
+			(at 187.96 61.595 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 187.96 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "canal N 2.2A, 30V, VGS 2.5V, 500mW, Rdson 82mohms"
+			(at 182.88 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Library" "${KICAD_EPTM_SPICE_MODELS}\\Transistors\\FDN337N.lib"
+			(at 182.88 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "FDN337N"
+			(at 182.88 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "SUBCKT"
+			(at 182.88 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=10 2=30 3=20"
+			(at 182.88 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e3c34d55-10a6-4a83-ab1a-715469a11328")
+		)
+		(pin "3"
+			(uuid "967c5730-33e8-4cca-9283-9a99669b7e85")
+		)
+		(pin "2"
+			(uuid "14d72a07-f7cc-408b-8218-171c9ed371bd")
+		)
+		(instances
+			(project "003_Contrôleur_Phares_Aileron"
+				(path "/04dfe2d8-753a-4f42-9e77-e20b98ce8689/d1d783aa-ca52-4ca1-a8e2-7ec1e5c2a39d"
+					(reference "Q6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "00_Connector:Screw_01x02")
+		(at 179.07 20.32 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5a964c7e-7c6b-4150-a0b9-d80299e37b17")
+		(property "Reference" "J6"
+			(at 180.086 17.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" ""
+			(at 179.07 25.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "00_Connector:SCREW_1x02_P5.08mm_Horizontal"
+			(at 179.07 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 179.07 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 179.07 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "7b50ff2c-d447-4dfc-8572-20ee637d7e1e")
+		)
+		(pin "1"
+			(uuid "8b5008e5-ebe8-42fa-bd41-fcb10091b6ce")
+		)
+		(instances
+			(project "003_Contrôleur_Phares_Aileron"
+				(path "/04dfe2d8-753a-4f42-9e77-e20b98ce8689/d1d783aa-ca52-4ca1-a8e2-7ec1e5c2a39d"
+					(reference "J6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 185.42 85.09 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5d2aa293-9964-4c2a-bda1-99a1b5cd8d1c")
+		(property "Reference" "#PWR055"
+			(at 185.42 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 185.42 80.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 185.42 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 185.42 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 185.42 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9d1b3228-90c5-4866-aec7-c6b83da071a5")
+		)
+		(instances
+			(project "003_Contrôleur_Phares_Aileron"
+				(path "/04dfe2d8-753a-4f42-9e77-e20b98ce8689/d1d783aa-ca52-4ca1-a8e2-7ec1e5c2a39d"
+					(reference "#PWR055")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "00_Resistor:R_0805")
+		(at 170.18 114.3 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5d6847f2-5273-4f73-af71-de8ed1a4f7a8")
+		(property "Reference" "R15"
+			(at 170.18 114.3 90)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100k"
+			(at 172.212 114.3 90)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "00_Resistor:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 168.402 114.3 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 170.18 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 177.546 117.856 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "b39b31c9-9ca4-4081-9719-702c1fa1d29b")
+		)
+		(pin "1"
+			(uuid "13c84e49-1187-4dee-963c-5ab5bbfffff0")
+		)
+		(instances
+			(project "003_Contrôleur_Phares_Aileron"
+				(path "/04dfe2d8-753a-4f42-9e77-e20b98ce8689/d1d783aa-ca52-4ca1-a8e2-7ec1e5c2a39d"
+					(reference "R15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+5V")
 		(at 59.69 120.65 0)
 		(unit 1)
@@ -5050,6 +7290,242 @@
 			(project "003_Contrôleur_Phares_Aileron"
 				(path "/04dfe2d8-753a-4f42-9e77-e20b98ce8689/d1d783aa-ca52-4ca1-a8e2-7ec1e5c2a39d"
 					(reference "#PWR045")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "00_Resistor:R_0805")
+		(at 170.18 63.5 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6714c908-01d1-4ea6-8210-48becfb4db15")
+		(property "Reference" "R14"
+			(at 170.18 63.5 90)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100k"
+			(at 172.212 63.5 90)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "00_Resistor:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 168.402 63.5 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 170.18 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 177.546 67.056 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "515adaf3-3a90-40a1-b6f0-0cbcbfa85396")
+		)
+		(pin "1"
+			(uuid "8b50847d-407e-485f-ad27-65f806a8b98c")
+		)
+		(instances
+			(project "003_Contrôleur_Phares_Aileron"
+				(path "/04dfe2d8-753a-4f42-9e77-e20b98ce8689/d1d783aa-ca52-4ca1-a8e2-7ec1e5c2a39d"
+					(reference "R14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 170.18 120.65 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "67811492-f8cf-4055-bc92-d5409667e8d4")
+		(property "Reference" "#PWR054"
+			(at 170.18 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 170.18 125.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 170.18 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 170.18 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 170.18 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0c4e6586-f35d-41f8-b952-275e77032d6e")
+		)
+		(instances
+			(project "003_Contrôleur_Phares_Aileron"
+				(path "/04dfe2d8-753a-4f42-9e77-e20b98ce8689/d1d783aa-ca52-4ca1-a8e2-7ec1e5c2a39d"
+					(reference "#PWR054")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 170.18 69.85 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "69c87f72-ec00-4419-a4d3-c90acc443301")
+		(property "Reference" "#PWR051"
+			(at 170.18 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 170.18 74.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 170.18 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 170.18 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 170.18 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "369296f4-4f38-40d3-94bb-aa0e7d79768f")
+		)
+		(instances
+			(project "003_Contrôleur_Phares_Aileron"
+				(path "/04dfe2d8-753a-4f42-9e77-e20b98ce8689/d1d783aa-ca52-4ca1-a8e2-7ec1e5c2a39d"
+					(reference "#PWR051")
 					(unit 1)
 				)
 			)
@@ -5409,6 +7885,108 @@
 				(path "/04dfe2d8-753a-4f42-9e77-e20b98ce8689/d1d783aa-ca52-4ca1-a8e2-7ec1e5c2a39d"
 					(reference "#PWR031")
 					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "00_Relay:Relay_TE_V23079/Omron_G6S-2F")
+		(at 203.2 49.53 0)
+		(unit 2)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "751aeccb-49af-470a-950f-fc7157aef694")
+		(property "Reference" "K6"
+			(at 207.01 49.5299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "G6S-2F 5VDC"
+			(at 208.28 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Footprint" "00_Relay:Relay_DPDT_Omron_G6S-2F"
+			(at 208.28 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 203.2 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 203.2 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "10"
+			(uuid "a72ae33c-e10e-4479-abf0-9fa44c1148b1")
+		)
+		(pin "1"
+			(uuid "57fe05b1-3c84-4989-8173-68aa7729d142")
+		)
+		(pin "12"
+			(uuid "f1c00838-a930-432a-b2fb-5e3c77e85724")
+		)
+		(pin "5"
+			(uuid "5de753a2-5fa4-4f34-a31a-bf40621df226")
+		)
+		(pin "3"
+			(uuid "d8184a50-fd07-4181-b78b-34f0278a1931")
+		)
+		(pin "9"
+			(uuid "ad391269-f54e-47aa-954f-8c9b5b7cc95e")
+		)
+		(pin "4"
+			(uuid "2616e934-94c5-47bf-b0d9-34f975e1999c")
+		)
+		(pin "8"
+			(uuid "0f46b595-de08-4ab6-a81e-1fabe92c1def")
+		)
+		(instances
+			(project "003_Contrôleur_Phares_Aileron"
+				(path "/04dfe2d8-753a-4f42-9e77-e20b98ce8689/d1d783aa-ca52-4ca1-a8e2-7ec1e5c2a39d"
+					(reference "K6")
+					(unit 2)
 				)
 			)
 		)
@@ -5900,6 +8478,86 @@
 			(project "003_Contrôleur_Phares_Aileron"
 				(path "/04dfe2d8-753a-4f42-9e77-e20b98ce8689/d1d783aa-ca52-4ca1-a8e2-7ec1e5c2a39d"
 					(reference "U1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "00_Connector:Screw_01x02")
+		(at 218.44 20.32 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a8047e55-bfba-4830-83b8-0de187fad587")
+		(property "Reference" "J7"
+			(at 217.17 17.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" ""
+			(at 218.44 25.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "00_Connector:SCREW_1x02_P5.08mm_Horizontal"
+			(at 218.44 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 218.44 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 218.44 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "bb20a458-83cf-4d5e-be1d-778e526fad1d")
+		)
+		(pin "1"
+			(uuid "133315e1-130f-4370-a81d-def1eebb3c24")
+		)
+		(instances
+			(project "003_Contrôleur_Phares_Aileron"
+				(path "/04dfe2d8-753a-4f42-9e77-e20b98ce8689/d1d783aa-ca52-4ca1-a8e2-7ec1e5c2a39d"
+					(reference "J7")
 					(unit 1)
 				)
 			)
@@ -6459,6 +9117,106 @@
 		)
 	)
 	(symbol
+		(lib_id "00_Relay:Relay_TE_V23079/Omron_G6S-2F")
+		(at 185.42 95.25 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c5289c04-ce72-427e-bf80-6f03eecb98d3")
+		(property "Reference" "K7"
+			(at 188.468 92.202 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "G6S-2F 5VDC"
+			(at 189.992 101.092 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Footprint" "00_Relay:Relay_DPDT_Omron_G6S-2F"
+			(at 190.5 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 185.42 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 185.42 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "10"
+			(uuid "6ce53160-5355-4f64-9153-1421e68ec043")
+		)
+		(pin "1"
+			(uuid "766894db-f296-4db2-9e1a-823abdfaf1a6")
+		)
+		(pin "12"
+			(uuid "81bbd935-6c7f-4075-9d14-db7b5b1c1013")
+		)
+		(pin "5"
+			(uuid "398c6c46-bde2-4fa1-b867-300149fd1c79")
+		)
+		(pin "3"
+			(uuid "5ef09788-aba8-4893-a0d1-48f8eff4bbea")
+		)
+		(pin "9"
+			(uuid "d1289aa5-e035-4670-bb98-f6c86b70249c")
+		)
+		(pin "4"
+			(uuid "1af0bf1f-be1c-4fb2-925f-77e6ce1d9d40")
+		)
+		(pin "8"
+			(uuid "4501fc83-aeb9-47f6-8378-7d5759a3e2c5")
+		)
+		(instances
+			(project "003_Contrôleur_Phares_Aileron"
+				(path "/04dfe2d8-753a-4f42-9e77-e20b98ce8689/d1d783aa-ca52-4ca1-a8e2-7ec1e5c2a39d"
+					(reference "K7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "00_Connector:Screw_01x03")
 		(at 31.75 24.13 0)
 		(mirror y)
@@ -6537,6 +9295,87 @@
 			(project "003_Contrôleur_Phares_Aileron"
 				(path "/04dfe2d8-753a-4f42-9e77-e20b98ce8689/d1d783aa-ca52-4ca1-a8e2-7ec1e5c2a39d"
 					(reference "J2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D")
+		(at 177.8 44.45 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c9f20d30-cc83-4f9a-9eda-353a28ab354a")
+		(property "Reference" "D7"
+			(at 175.26 43.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1N4148W"
+			(at 175.26 45.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-123"
+			(at 177.8 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 177.8 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode de roue libre bobine relais"
+			(at 177.8 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5d421494-2460-430d-8f13-0ebdeb99803c")
+		)
+		(pin "2"
+			(uuid "6a22a9e1-5424-43cb-ab6e-6e3f53839440")
+		)
+		(instances
+			(project "003_Contrôleur_Phares_Aileron"
+				(path "/04dfe2d8-753a-4f42-9e77-e20b98ce8689/d1d783aa-ca52-4ca1-a8e2-7ec1e5c2a39d"
+					(reference "D7")
 					(unit 1)
 				)
 			)
@@ -6719,6 +9558,184 @@
 			(project "003_Contrôleur_Phares_Aileron"
 				(path "/04dfe2d8-753a-4f42-9e77-e20b98ce8689/d1d783aa-ca52-4ca1-a8e2-7ec1e5c2a39d"
 					(reference "R13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "00_Relay:Relay_TE_V23079/Omron_G6S-2F")
+		(at 185.42 44.45 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ddd09d5a-28c6-43f7-88b9-7255cb5ab745")
+		(property "Reference" "K6"
+			(at 188.468 41.402 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "G6S-2F 5VDC"
+			(at 189.992 50.292 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Footprint" "00_Relay:Relay_DPDT_Omron_G6S-2F"
+			(at 190.5 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 185.42 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 185.42 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "10"
+			(uuid "6ce53160-5355-4f64-9153-1421e68ec044")
+		)
+		(pin "1"
+			(uuid "93b8017c-a763-4374-9990-92b1e29da9c5")
+		)
+		(pin "12"
+			(uuid "8115a81b-16ee-4847-a7d9-befec9e9714e")
+		)
+		(pin "5"
+			(uuid "398c6c46-bde2-4fa1-b867-300149fd1c7a")
+		)
+		(pin "3"
+			(uuid "5ef09788-aba8-4893-a0d1-48f8eff4bbeb")
+		)
+		(pin "9"
+			(uuid "d1289aa5-e035-4670-bb98-f6c86b70249d")
+		)
+		(pin "4"
+			(uuid "1af0bf1f-be1c-4fb2-925f-77e6ce1d9d41")
+		)
+		(pin "8"
+			(uuid "4501fc83-aeb9-47f6-8378-7d5759a3e2c6")
+		)
+		(instances
+			(project "003_Contrôleur_Phares_Aileron"
+				(path "/04dfe2d8-753a-4f42-9e77-e20b98ce8689/d1d783aa-ca52-4ca1-a8e2-7ec1e5c2a39d"
+					(reference "K6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 185.42 34.29 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e44bb61f-b6de-486d-8059-19c638b54782")
+		(property "Reference" "#PWR052"
+			(at 185.42 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 185.42 29.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 185.42 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 185.42 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 185.42 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ab2abe35-deb8-495c-815c-381ff50e6754")
+		)
+		(instances
+			(project "003_Contrôleur_Phares_Aileron"
+				(path "/04dfe2d8-753a-4f42-9e77-e20b98ce8689/d1d783aa-ca52-4ca1-a8e2-7ec1e5c2a39d"
+					(reference "#PWR052")
 					(unit 1)
 				)
 			)
@@ -6963,6 +9980,108 @@
 		)
 	)
 	(symbol
+		(lib_id "00_Relay:Relay_TE_V23079/Omron_G6S-2F")
+		(at 219.71 49.53 0)
+		(unit 3)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f2f0309a-41a1-4b3b-affa-b6b6c534e725")
+		(property "Reference" "K6"
+			(at 223.52 49.5299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "G6S-2F 5VDC"
+			(at 224.79 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Footprint" "00_Relay:Relay_DPDT_Omron_G6S-2F"
+			(at 224.79 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 219.71 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 219.71 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "10"
+			(uuid "47bf36eb-dfe9-4143-8eca-fa488370a7b3")
+		)
+		(pin "1"
+			(uuid "57fe05b1-3c84-4989-8173-68aa7729d143")
+		)
+		(pin "12"
+			(uuid "f1c00838-a930-432a-b2fb-5e3c77e85725")
+		)
+		(pin "5"
+			(uuid "02c7295e-3ebc-4f42-975c-b05349e834f3")
+		)
+		(pin "3"
+			(uuid "ad31d83b-9cec-48c5-a8d9-a207d7580d38")
+		)
+		(pin "9"
+			(uuid "c9cc5011-4ead-43d3-8f4d-23ab983f16bb")
+		)
+		(pin "4"
+			(uuid "35512b20-1d68-44c3-8a0c-f5b78f96c756")
+		)
+		(pin "8"
+			(uuid "d9793702-e271-4faf-9952-6b8fe284226c")
+		)
+		(instances
+			(project "003_Contrôleur_Phares_Aileron"
+				(path "/04dfe2d8-753a-4f42-9e77-e20b98ce8689/d1d783aa-ca52-4ca1-a8e2-7ec1e5c2a39d"
+					(reference "K6")
+					(unit 3)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "00_Connector:Screw_01x02")
 		(at 110.49 20.32 0)
 		(mirror y)
@@ -7039,6 +10158,888 @@
 				(path "/04dfe2d8-753a-4f42-9e77-e20b98ce8689/d1d783aa-ca52-4ca1-a8e2-7ec1e5c2a39d"
 					(reference "J4")
 					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "00_Resistor:R_0805")
+		(at 195.58 91.44 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "60739da1-18cd-41c6-93cf-b24d5a994cd4")
+		(property "Reference" "R16"
+			(at 195.58 91.44 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "470"
+			(at 197.612 91.44 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "00_Resistor:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 193.802 91.44 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 195.58 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 202.946 87.884 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "90ff49c6-e9f6-41e8-9300-a08b2e58cfff")
+		)
+		(pin "2"
+			(uuid "5eacc86c-4e7f-4181-9209-cd6841c20ffe")
+		)
+		(instances
+			(project "003_Contrôleur_Phares_Aileron"
+				(path "/04dfe2d8-753a-4f42-9e77-e20b98ce8689/d1d783aa-ca52-4ca1-a8e2-7ec1e5c2a39d"
+					(reference "R16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 195.58 99.06 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8f3bf479-0f96-4339-8be7-c0814a624973")
+		(property "Reference" "D9"
+			(at 198.12 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LED VERTE"
+			(at 193.04 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "00_Led:LED_SMD_1206_3216Metric_Pad1.42x1.75mm_HandSolder"
+			(at 195.58 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 195.58 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 195.58 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "67d351c5-cb93-4ac6-8f8e-b3a878e47e22")
+		)
+		(pin "2"
+			(uuid "04d20d17-fe8a-4000-9a59-8023c023ed74")
+		)
+		(instances
+			(project "003_Contrôleur_Phares_Aileron"
+				(path "/04dfe2d8-753a-4f42-9e77-e20b98ce8689/d1d783aa-ca52-4ca1-a8e2-7ec1e5c2a39d"
+					(reference "D9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 195.58 87.63) (xy 185.42 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d1a259c0-e926-4016-a203-93bdc51a90e8")
+	)
+	(wire
+		(pts
+			(xy 195.58 102.87) (xy 185.42 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9ce9a669-3e29-413c-b863-25166badc573")
+	)
+	(symbol
+		(lib_id "00_Resistor:R_0805")
+		(at 215.9 123.19 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "503f4687-2729-4585-8ca6-85c2cdf571ea")
+		(property "Reference" "R17"
+			(at 215.9 123.19 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 217.932 123.19 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "00_Resistor:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 214.122 123.19 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 215.9 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 223.266 119.634 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f12265c0-898d-40f0-8041-6190b5b3f53e")
+		)
+		(pin "2"
+			(uuid "d481168b-ad0b-4275-8551-546b45171402")
+		)
+		(instances
+			(project "003_Contrôleur_Phares_Aileron"
+				(path "/04dfe2d8-753a-4f42-9e77-e20b98ce8689/d1d783aa-ca52-4ca1-a8e2-7ec1e5c2a39d"
+					(reference "R17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "00_Resistor:R_0805")
+		(at 219.71 119.38 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d0136fbb-b45e-4e20-b725-f58b7cced4ca")
+		(property "Reference" "R18"
+			(at 219.71 119.38 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100k"
+			(at 219.71 117.348 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "00_Resistor:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 219.71 121.158 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 219.71 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 216.154 112.014 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f09a6aac-6b8a-4930-8a6d-ad50b7edb772")
+		)
+		(pin "2"
+			(uuid "a74c6bf8-5aac-4ef8-b79e-f79b3684bd5a")
+		)
+		(instances
+			(project "003_Contrôleur_Phares_Aileron"
+				(path "/04dfe2d8-753a-4f42-9e77-e20b98ce8689/d1d783aa-ca52-4ca1-a8e2-7ec1e5c2a39d"
+					(reference "R18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 223.52 123.19 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ae09767c-821e-46df-8832-d1df01954932")
+		(property "Reference" "C9"
+			(at 224.155 125.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 224.155 120.65 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 224.485 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 223.52 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 223.52 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7e98f2c2-0df5-4a58-8501-4705d12ec087")
+		)
+		(pin "2"
+			(uuid "fe987947-d947-4f9c-a72e-6e3577c109af")
+		)
+		(instances
+			(project "003_Contrôleur_Phares_Aileron"
+				(path "/04dfe2d8-753a-4f42-9e77-e20b98ce8689/d1d783aa-ca52-4ca1-a8e2-7ec1e5c2a39d"
+					(reference "C9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 215.9 127 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "97dee360-86a7-4fd4-a688-8960e395a700")
+		(property "Reference" "#PWR06"
+			(at 215.9 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 215.9 123.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 215.9 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 215.9 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 215.9 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "041925b6-6904-4a76-b621-a8781dc75a93")
+		)
+		(instances
+			(project "003_Contrôleur_Phares_Aileron"
+				(path "/04dfe2d8-753a-4f42-9e77-e20b98ce8689/d1d783aa-ca52-4ca1-a8e2-7ec1e5c2a39d"
+					(reference "#PWR06")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 223.52 127 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0e81407a-9249-44dc-b074-8db0fd15f0f8")
+		(property "Reference" "#PWR07"
+			(at 223.52 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 223.52 123.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 223.52 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 223.52 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 223.52 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "19f7b262-ba36-47a7-9ead-45e1b96cfe87")
+		)
+		(instances
+			(project "003_Contrôleur_Phares_Aileron"
+				(path "/04dfe2d8-753a-4f42-9e77-e20b98ce8689/d1d783aa-ca52-4ca1-a8e2-7ec1e5c2a39d"
+					(reference "#PWR07")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 200.66 116.84 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9e56ad18-6e74-44ae-a710-8561973a6063")
+		(property "Reference" "#PWR09"
+			(at 200.66 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 200.66 120.396 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 200.66 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 200.66 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 200.66 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "628a77f7-1b4a-4dbf-9f17-39566e04dc8b")
+		)
+		(instances
+			(project "003_Contrôleur_Phares_Aileron"
+				(path "/04dfe2d8-753a-4f42-9e77-e20b98ce8689/d1d783aa-ca52-4ca1-a8e2-7ec1e5c2a39d"
+					(reference "#PWR09")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 223.52 119.38) (xy 228.6 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1b9105f7-7e49-489e-beba-54614b1031a1")
+	)
+	(junction
+		(at 223.52 119.38)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7b8dfaf9-7522-445a-ba0b-3fee20ed47ce")
+	)
+	(wire
+		(pts
+			(xy 210.82 119.38) (xy 215.9 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7b25fee2-a808-4421-a30a-fa1cf85054d0")
+	)
+	(junction
+		(at 215.9 119.38)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4ce8c808-a176-402d-98c2-8f60d6788745")
+	)
+	(symbol
+		(lib_id "00_Switch:SW_Push_THT_MPSA-22E08")
+		(at 205.74 116.84 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "40db025f-a5e3-4837-8d56-a31f61fb44f9")
+		(property "Reference" "SW2"
+			(at 205.74 110.49 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MPSA-22E08"
+			(at 205.74 123.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "00_Switch_Button:SW_Push_THT_MPSA-22E08"
+			(at 205.74 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 205.74 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Bouton de réarmement du relais K7 (INT0)"
+			(at 205.74 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c949b2ed-9797-4534-ac8a-13737a219e0a")
+		)
+		(pin "3"
+			(uuid "e798e998-8cb7-4c79-ab9a-dde3d7748aa9")
+		)
+		(pin "2"
+			(uuid "86954285-cba1-4167-8e23-d4b6b7d8fe27")
+		)
+		(instances
+			(project "003_Contrôleur_Phares_Aileron"
+				(path "/04dfe2d8-753a-4f42-9e77-e20b98ce8689/d1d783aa-ca52-4ca1-a8e2-7ec1e5c2a39d"
+					(reference "SW2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "00_Switch:SW_Push_THT_MPSA-22E08")
+		(at 228.6 160.02 0)
+		(unit 2)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a634b782-f7f3-4c06-8b3c-dfe1f667cf7f")
+		(property "Reference" "SW2"
+			(at 228.6 153.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MPSA-22E08"
+			(at 228.6 166.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "00_Switch_Button:SW_Push_THT_MPSA-22E08"
+			(at 228.6 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 228.6 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Bouton de réarmement du relais K7 (INT0)"
+			(at 228.6 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "6"
+			(uuid "4360d5ce-5304-499e-9d9a-c414b2f0c9d9")
+		)
+		(pin "4"
+			(uuid "a0be0c1e-8f66-44c1-b922-739fbd6c422a")
+		)
+		(pin "5"
+			(uuid "938c1c16-2726-482b-af58-97f7e427aa2f")
+		)
+		(instances
+			(project "003_Contrôleur_Phares_Aileron"
+				(path "/04dfe2d8-753a-4f42-9e77-e20b98ce8689/d1d783aa-ca52-4ca1-a8e2-7ec1e5c2a39d"
+					(reference "SW2")
+					(unit 2)
+				)
+			)
+		)
+	)
+	(no_connect
+		(at 210.82 114.3)
+		(uuid "edd5ac9b-6df5-45da-8650-8cdabf263f6b")
+	)
+	(no_connect
+		(at 223.52 160.02)
+		(uuid "4b528b05-05f4-4cae-ab5b-e2d5a4de9941")
+	)
+	(no_connect
+		(at 233.68 157.48)
+		(uuid "36278adc-339a-4096-b2fd-17653b7870db")
+	)
+	(no_connect
+		(at 233.68 162.56)
+		(uuid "1028fb75-73b3-4083-ac31-86e9dac64775")
+	)
+	(global_label "REARM"
+		(shape output)
+		(at 228.6 119.38 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4797ae13-be25-43f7-bd22-64c29dc2238b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 228.6 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
