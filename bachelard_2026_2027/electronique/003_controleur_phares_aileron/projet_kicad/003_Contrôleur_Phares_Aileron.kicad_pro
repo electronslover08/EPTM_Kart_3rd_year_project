@@ -164,7 +164,7 @@
           "td_onpthpad": true,
           "td_onroundshapesonly": false,
           "td_onsmdpad": true,
-          "td_ontrackend": false,
+          "td_ontrackend": true,
           "td_onvia": true
         }
       ],
@@ -196,7 +196,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
-          "td_enabled": false,
+          "td_enabled": true,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -472,6 +472,7 @@
       "pin_to_pin": "warning",
       "power_pin_not_driven": "error",
       "same_local_global_label": "warning",
+      "same_local_global_power": "warning",
       "similar_label_and_power": "warning",
       "similar_labels": "warning",
       "similar_power": "warning",
@@ -785,7 +786,7 @@
         "uuid": "04dfe2d8-753a-4f42-9e77-e20b98ce8689"
       }
     ],
-    "used_designators": "K6",
+    "used_designators": "#PWR51-56,D7-8,J6-7,K6-7,Q6-7,R14-15,SW1",
     "variants": []
   },
   "sheets": [

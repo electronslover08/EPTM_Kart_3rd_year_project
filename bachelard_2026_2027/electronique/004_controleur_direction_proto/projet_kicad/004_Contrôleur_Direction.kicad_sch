@@ -3963,8 +3963,12 @@
 		(uuid "8b48b1f0-b901-4d12-b335-408d8be75909")
 	)
 	(no_connect
-		(at 48.26 107.95)
-		(uuid "8e26a975-9918-4bb1-9754-48323c584287")
+		(at 99.06 118.11)
+		(uuid "8e786377-d250-493b-b4ff-58fe6291a185")
+	)
+	(no_connect
+		(at 99.06 120.65)
+		(uuid "944a6cbb-0edd-4f6b-962e-e96bb634db0a")
 	)
 	(no_connect
 		(at 99.06 90.17)
@@ -3977,10 +3981,6 @@
 	(no_connect
 		(at 99.06 74.93)
 		(uuid "dd49354e-03a4-488f-b958-fe178ee5727e")
-	)
-	(no_connect
-		(at 48.26 113.03)
-		(uuid "ea3f94db-d50c-43aa-95db-7ebc8b9fae60")
 	)
 	(no_connect
 		(at 99.06 110.49)
@@ -4588,6 +4588,16 @@
 	)
 	(wire
 		(pts
+			(xy 45.72 113.03) (xy 48.26 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "54c3fce7-3dd8-4908-ab85-2643acd68744")
+	)
+	(wire
+		(pts
 			(xy 168.91 58.42) (xy 171.45 58.42)
 		)
 		(stroke
@@ -5025,6 +5035,16 @@
 			(type default)
 		)
 		(uuid "936a6c7a-a101-439c-8575-1b14cf9da66b")
+	)
+	(wire
+		(pts
+			(xy 45.72 107.95) (xy 48.26 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "93f80055-0069-4ea2-a4d0-1695908a5e97")
 	)
 	(wire
 		(pts
@@ -5478,16 +5498,6 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 118.11) (xy 99.06 118.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dbd87199-9713-4373-b32d-3f690cdba5e9")
-	)
-	(wire
-		(pts
 			(xy 85.09 151.13) (xy 85.09 152.4)
 		)
 		(stroke
@@ -5595,16 +5605,6 @@
 			(type default)
 		)
 		(uuid "ea60fad9-793b-467d-b954-41cccf53b39f")
-	)
-	(wire
-		(pts
-			(xy 101.6 120.65) (xy 99.06 120.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ed46714d-5d82-4f44-a5b1-080d742b81d2")
 	)
 	(wire
 		(pts
@@ -7853,30 +7853,6 @@
 			)
 		)
 	)
-	(global_label "BTN2_DIRECTION"
-		(shape input)
-		(at 101.6 120.65 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "1ded3c7f-200a-4029-bfac-922c7d8e7320")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 120.1276 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
 	(global_label "OSC1"
 		(shape output)
 		(at 81.28 26.67 0)
@@ -7938,6 +7914,30 @@
 		(uuid "2ebdcabd-53ac-41b1-baab-640b545f9f9c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 37.874 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "BTN2_DIRECTION"
+		(shape input)
+		(at 45.72 107.95 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "2fb62d4c-9875-4d91-98a4-d8341fb6ada4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 27.1924 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8454,6 +8454,30 @@
 		)
 	)
 	(global_label "BTN1_PULSE"
+		(shape input)
+		(at 45.72 113.03 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a7b30ae3-b500-4961-83b6-a7ed19d903ee")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 31.0025 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "BTN1_PULSE"
 		(shape output)
 		(at 125.73 162.56 0)
 		(fields_autoplaced yes)
@@ -8538,30 +8562,6 @@
 		(uuid "f203cbc4-ea71-4a51-85dd-0e70fe90573d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 72.39 55.6162 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "BTN1_PULSE"
-		(shape input)
-		(at 101.6 118.11 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "f25a48ec-e509-4725-a545-2780d6f20f81")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 116.3175 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

@@ -4677,6 +4677,12 @@
 		(uuid "41f99bb8-15c9-4124-9d98-4452b820acc1")
 	)
 	(junction
+		(at 213.36 26.67)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4cf9ab3d-6bab-48bf-9524-9e1289d67346")
+	)
+	(junction
 		(at 176.53 82.55)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4735,6 +4741,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8406e30e-f477-40f8-928e-5215607d9cac")
+	)
+	(junction
+		(at 190.5 43.18)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a4967b16-93cc-4e0c-8c36-195a44ffe9a3")
 	)
 	(junction
 		(at 139.7 63.5)
@@ -4847,10 +4859,6 @@
 		(uuid "7ec0a372-7655-478a-a60e-ccc04fb7143e")
 	)
 	(no_connect
-		(at 27.94 102.87)
-		(uuid "82a798a7-843c-44a2-9c58-fa1d121e5149")
-	)
-	(no_connect
 		(at 27.94 87.63)
 		(uuid "87d4b273-a69c-45a4-b399-4984527e5934")
 	)
@@ -4877,10 +4885,6 @@
 	(no_connect
 		(at 78.74 102.87)
 		(uuid "d106d35d-c3c6-4dd9-bba7-07d64421cd96")
-	)
-	(no_connect
-		(at 27.94 107.95)
-		(uuid "e408bab0-5f36-429b-90ea-96d85be0ddbc")
 	)
 	(no_connect
 		(at 27.94 113.03)
@@ -6246,16 +6250,6 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 123.19) (xy 78.74 123.19)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e549874c-b292-40e3-b404-0019a7f34a3e")
-	)
-	(wire
-		(pts
 			(xy 81.28 120.65) (xy 78.74 120.65)
 		)
 		(stroke
@@ -6353,6 +6347,16 @@
 			(type default)
 		)
 		(uuid "f1a1a0bc-8f47-4043-81d4-08d3676f2d21")
+	)
+	(wire
+		(pts
+			(xy 81.28 123.19) (xy 78.74 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f2f79d29-01b8-480c-911e-96ccf2f6b0b7")
 	)
 	(wire
 		(pts
@@ -6530,30 +6534,6 @@
 			)
 		)
 	)
-	(global_label "CMD_REL_MES_MAN_RC"
-		(shape output)
-		(at 81.28 118.11 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "1cb6ccde-71d1-4b34-ad62-acc9c6e1f151")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 105.7945 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
 	(global_label "OSC1"
 		(shape output)
 		(at 92.71 26.67 0)
@@ -6567,30 +6547,6 @@
 		(uuid "2107c4c5-5183-486e-8f6f-69bf4ac658af")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 100.7147 26.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "CMD_REL_SWITCH_MAN_RC"
-		(shape output)
-		(at 81.28 123.19 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "2174fe51-0fad-4646-8824-aff0d6fd516d")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 108.8184 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7175,6 +7131,50 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+	)
+	(global_label "CMD_REL_MAN_RC"
+		(shape output)
+		(at 81.28 118.11 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ac1156a4-286a-418d-ba61-a24c1fe8df6a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 81.28 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "CMD_REL_URGENCE"
+		(shape output)
+		(at 81.28 123.19 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ac27069c-be63-48c2-a4cf-26a5bdb59ab5")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 81.28 123.19 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -11672,6 +11672,42 @@
 			(project "003_Contrôleur_Phares_Aileron"
 				(path "/04dfe2d8-753a-4f42-9e77-e20b98ce8689"
 					(page "2")
+				)
+			)
+		)
+	)
+	(no_connect
+		(at 27.94 102.87)
+		(uuid "bdd0a19a-a7a8-4edd-a71b-d7e9fedb0f87")
+	)
+	(wire
+		(pts
+			(xy 27.94 107.95) (xy 25.4 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dea3e2b7-c529-470f-a08a-dcff3e342795")
+	)
+	(global_label "REARM"
+		(shape input)
+		(at 25.4 107.95 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "c6c44c12-5533-4618-b432-394eb70d911c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 25.4 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)

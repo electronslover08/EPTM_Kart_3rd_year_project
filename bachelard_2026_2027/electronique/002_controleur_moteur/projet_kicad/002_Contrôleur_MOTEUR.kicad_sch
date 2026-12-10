@@ -4851,6 +4851,10 @@
 		(uuid "40b05e3b-6ac1-42e6-aa32-70362f89a504")
 	)
 	(no_connect
+		(at 78.74 123.19)
+		(uuid "44c6695b-58e5-412e-bec0-22ddcf731368")
+	)
+	(no_connect
 		(at 78.74 97.79)
 		(uuid "6874cd75-d807-42c8-ad6c-d1461015997c")
 	)
@@ -6288,16 +6292,6 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 123.19) (xy 78.74 123.19)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e549874c-b292-40e3-b404-0019a7f34a3e")
-	)
-	(wire
-		(pts
 			(xy 81.28 120.65) (xy 78.74 120.65)
 		)
 		(stroke
@@ -6562,30 +6556,6 @@
 			)
 		)
 	)
-	(global_label "CMD_REL_MES_MAN_RC"
-		(shape output)
-		(at 81.28 118.11 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "1cb6ccde-71d1-4b34-ad62-acc9c6e1f151")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 105.7945 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
 	(global_label "OSC1"
 		(shape output)
 		(at 92.71 26.67 0)
@@ -6599,30 +6569,6 @@
 		(uuid "2107c4c5-5183-486e-8f6f-69bf4ac658af")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 100.7147 26.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "CMD_REL_SWITCH_MAN_RC"
-		(shape output)
-		(at 81.28 123.19 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "2174fe51-0fad-4646-8824-aff0d6fd516d")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 108.8184 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6655,6 +6601,28 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+	)
+	(global_label "CMD_REL_MAN_RC"
+		(shape output)
+		(at 81.28 118.11 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "29bcb991-3c8c-4d0b-b890-e6a0529bccf1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 81.28 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
