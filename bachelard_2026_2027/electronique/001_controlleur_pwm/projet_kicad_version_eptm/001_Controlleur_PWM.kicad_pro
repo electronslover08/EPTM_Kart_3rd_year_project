@@ -665,7 +665,7 @@
       "netlist": "",
       "plot": "",
       "specctra_dsn": "",
-      "step": "",
+      "step": "001_Controlleur_PWM.stl",
       "vrml": ""
     },
     "page_layout_descr_file": ""
