@@ -1,0 +1,29 @@
+Drill report for 003_Controleur_Phares_Aileron_Urgence.kicad_pcb
+Created on 2026-12-17T12:13:15
+
+Copper Layer Stackup:
+    =============================================================
+    L1 :  F.Cu                      front
+    L2 :  B.Cu                      back
+
+
+Drill file '003_Controleur_Phares_Aileron_Urgence-PTH.drl' contains
+    plated through holes:
+    =============================================================
+    T1  0.300mm  0.0118"  (56 holes))
+    T2  0.500mm  0.0197"  (11 holes))
+    T3  0.760mm  0.0299"  (18 holes))
+    T4  0.900mm  0.0354"  (6 holes))
+    T5  1.000mm  0.0394"  (13 holes))
+    T6  1.300mm  0.0512"  (24 holes))
+
+    Total plated holes count 128
+
+
+Drill file '003_Controleur_Phares_Aileron_Urgence-NPTH.drl' contains
+    unplated through holes:
+    =============================================================
+    T1  3.200mm  0.1260"  (4 holes))
+    T2  3.250mm  0.1280"  (6 holes))
+
+    Total unplated holes count 10

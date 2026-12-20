@@ -1,0 +1,221 @@
+{
+ "dossier": "N:\\A_EPTM\\Professionel\\EPTM_Troisieme_annee\\Inf-Z_PROJET\\_agents_pcb_2026-12-11\\coordination\\003\\sorties_routage_v2\\export\\gerber",
+ "pcb": "N:\\A_EPTM\\Professionel\\EPTM_Troisieme_annee\\Inf-Z_PROJET\\_agents_pcb_2026-12-11\\coordination\\003\\sorties_routage_v2\\copie_ascii\\003_Controleur_Phares_Aileron_Urgence.kicad_pcb",
+ "date_pcb": "2026-12-17T12:00:01",
+ "gerbers": [
+  {
+   "fichier": "003_Controleur_Phares_Aileron_Urgence-B_Cu.gbl",
+   "octets": 288382,
+   "format_46": true,
+   "unite_mm": true,
+   "x2_filefunction": "Copper,L2,Bot",
+   "attributs_TO_N": 133,
+   "attributs_TO_P": 57,
+   "attributs_TO_C": 0,
+   "date_fichier": "2026-12-17T12:13:14",
+   "creation_date": "2026-12-17T12:13:14+01:00",
+   "bbox_mm": [
+    100.5005,
+    70.5005,
+    203.7995,
+    151.4995
+   ]
+  },
+  {
+   "fichier": "003_Controleur_Phares_Aileron_Urgence-B_Mask.gbs",
+   "octets": 4413,
+   "format_46": true,
+   "unite_mm": true,
+   "x2_filefunction": "Soldermask,Bot",
+   "attributs_TO_N": 0,
+   "attributs_TO_P": 0,
+   "attributs_TO_C": 26,
+   "date_fichier": "2026-12-17T12:13:14",
+   "creation_date": "2026-12-17T12:13:14+01:00",
+   "bbox_mm": [
+    103.0,
+    76.0,
+    201.19,
+    149.4
+   ]
+  },
+  {
+   "fichier": "003_Controleur_Phares_Aileron_Urgence-B_Silkscreen.gbo",
+   "octets": 42906,
+   "format_46": true,
+   "unite_mm": true,
+   "x2_filefunction": "Legend,Bot",
+   "attributs_TO_N": 0,
+   "attributs_TO_P": 0,
+   "attributs_TO_C": 30,
+   "date_fichier": "2026-12-17T12:13:14",
+   "creation_date": "2026-12-17T12:13:14+01:00",
+   "bbox_mm": [
+    102.2,
+    72.75,
+    202.1,
+    150.25
+   ]
+  },
+  {
+   "fichier": "003_Controleur_Phares_Aileron_Urgence-Edge_Cuts.gm1",
+   "octets": 1068,
+   "format_46": true,
+   "unite_mm": true,
+   "x2_filefunction": "Profile,NP",
+   "attributs_TO_N": 0,
+   "attributs_TO_P": 0,
+   "attributs_TO_C": 0,
+   "date_fichier": "2026-12-17T12:13:14",
+   "creation_date": "2026-12-17T12:13:14+01:00",
+   "bbox_mm": [
+    100.0,
+    70.0,
+    204.3,
+    152.0
+   ]
+  },
+  {
+   "fichier": "003_Controleur_Phares_Aileron_Urgence-F_Cu.gtl",
+   "octets": 647499,
+   "format_46": true,
+   "unite_mm": true,
+   "x2_filefunction": "Copper,L1,Top",
+   "attributs_TO_N": 480,
+   "attributs_TO_P": 238,
+   "attributs_TO_C": 0,
+   "date_fichier": "2026-12-17T12:13:14",
+   "creation_date": "2026-12-17T12:13:14+01:00",
+   "bbox_mm": [
+    100.5005,
+    70.5005,
+    203.7995,
+    151.4995
+   ]
+  },
+  {
+   "fichier": "003_Controleur_Phares_Aileron_Urgence-F_Mask.gts",
+   "octets": 13108,
+   "format_46": true,
+   "unite_mm": true,
+   "x2_filefunction": "Soldermask,Top",
+   "attributs_TO_N": 0,
+   "attributs_TO_P": 0,
+   "attributs_TO_C": 73,
+   "date_fichier": "2026-12-17T12:13:14",
+   "creation_date": "2026-12-17T12:13:14+01:00",
+   "bbox_mm": [
+    103.0,
+    76.0,
+    201.19,
+    149.4
+   ]
+  },
+  {
+   "fichier": "003_Controleur_Phares_Aileron_Urgence-F_Silkscreen.gto",
+   "octets": 240951,
+   "format_46": true,
+   "unite_mm": true,
+   "x2_filefunction": "Legend,Top",
+   "attributs_TO_N": 0,
+   "attributs_TO_P": 0,
+   "attributs_TO_C": 135,
+   "date_fichier": "2026-12-17T12:13:14",
+   "creation_date": "2026-12-17T12:13:14+01:00",
+   "bbox_mm": [
+    100.7,
+    71.0628,
+    203.2548,
+    151.3
+   ]
+  }
+ ],
+ "drills": [
+  {
+   "fichier": "003_Controleur_Phares_Aileron_Urgence-NPTH.drl",
+   "octets": 562,
+   "metric": true,
+   "format_decimal": true,
+   "outils": {
+    "T1": {
+     "diametre_mm": 3.2,
+     "trous": 4
+    },
+    "T2": {
+     "diametre_mm": 3.25,
+     "trous": 6
+    }
+   },
+   "total_trous": 10,
+   "oblongs_G85": 0,
+   "date_fichier": "2026-12-17T12:13:15"
+  },
+  {
+   "fichier": "003_Controleur_Phares_Aileron_Urgence-PTH.drl",
+   "octets": 2630,
+   "metric": true,
+   "format_decimal": true,
+   "outils": {
+    "T1": {
+     "diametre_mm": 0.3,
+     "trous": 56
+    },
+    "T2": {
+     "diametre_mm": 0.5,
+     "trous": 11
+    },
+    "T3": {
+     "diametre_mm": 0.76,
+     "trous": 18
+    },
+    "T4": {
+     "diametre_mm": 0.9,
+     "trous": 6
+    },
+    "T5": {
+     "diametre_mm": 1.0,
+     "trous": 13
+    },
+    "T6": {
+     "diametre_mm": 1.3,
+     "trous": 24
+    }
+   },
+   "total_trous": 128,
+   "oblongs_G85": 0,
+   "date_fichier": "2026-12-17T12:13:15"
+  }
+ ],
+ "edge": {
+  "segments": 8,
+  "arcs": 4,
+  "bbox_mm": [
+   100.0,
+   70.0,
+   204.3,
+   152.0
+  ],
+  "largeur_mm": 104.3,
+  "hauteur_mm": 82.0
+ },
+ "contour_pcbcheck": [
+  100.0,
+  70.0,
+  204.3,
+  152.0
+ ],
+ "contour_ok": true,
+ "trous_pcbcheck": {
+  "vias": 67,
+  "pth": 61,
+  "npth": 10,
+  "total": 138
+ },
+ "trous_excellon": {
+  "pth": 128,
+  "npth": 10,
+  "total": 138
+ },
+ "trous_ok": true,
+ "echecs": []
+}

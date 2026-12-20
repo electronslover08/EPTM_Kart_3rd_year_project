@@ -5186,7 +5186,7 @@
 	)
 	(rectangle
 		(start 200.66 114.3)
-		(end 281.94 147.32)
+		(end 281.94 158.75)
 		(stroke
 			(width 0)
 			(type default)
@@ -13926,7 +13926,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "PIC18F45K22-IP"
+		(property "Value" "PIC18F45K22-I/PT"
 			(at 160.8933 66.04 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17830,6 +17830,303 @@
 				)
 			)
 		)
+	)
+	(symbol
+		(lib_id "TestPoint_EPTM:TP")
+		(at 232.41 148.59 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ca4a182b-1d2f-47f5-9f8c-05ef821a950d")
+		(property "Reference" "TP6"
+			(at 237.49 148.59 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "48V"
+			(at 242.57 148.59 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint_EPTM:TP_Boucle_D2.2mm_Drill1.0mm"
+			(at 232.41 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 232.41 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Point de test : boucle Keystone 5000-5004 ou fil nu, pastille ronde 2,2 mm, trou 1,0 mm, soudé au BOTTOM"
+			(at 232.41 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "00f5d97b-4749-4649-844a-d2d29a4edd7b")
+		)
+		(instances
+			(project "001_Controlleur_PWM"
+				(path "/3b485aaf-0d2e-415b-b880-0effb00f7fd6"
+					(reference "TP6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TestPoint_EPTM:TP")
+		(at 232.41 152.4 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bb8e78c9-0365-435a-aabf-87c3e1053f3b")
+		(property "Reference" "TP7"
+			(at 237.49 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "12V"
+			(at 242.57 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint_EPTM:TP_Boucle_D2.2mm_Drill1.0mm"
+			(at 232.41 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 232.41 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Point de test : boucle Keystone 5000-5004 ou fil nu, pastille ronde 2,2 mm, trou 1,0 mm, soudé au BOTTOM"
+			(at 232.41 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "49426dd9-18d9-489c-ac9e-92b52b3dc642")
+		)
+		(instances
+			(project "001_Controlleur_PWM"
+				(path "/3b485aaf-0d2e-415b-b880-0effb00f7fd6"
+					(reference "TP7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TestPoint_EPTM:TP")
+		(at 232.41 156.21 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c23b9869-9f69-4804-8f1d-e9116152b7ce")
+		(property "Reference" "TP8"
+			(at 237.49 156.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BUS"
+			(at 242.57 156.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint_EPTM:TP_Boucle_D2.2mm_Drill1.0mm"
+			(at 232.41 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 232.41 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Point de test : boucle Keystone 5000-5004 ou fil nu, pastille ronde 2,2 mm, trou 1,0 mm, soudé au BOTTOM"
+			(at 232.41 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ba6b2052-97e7-490e-be02-ebe88c0dce8c")
+		)
+		(instances
+			(project "001_Controlleur_PWM"
+				(path "/3b485aaf-0d2e-415b-b880-0effb00f7fd6"
+					(reference "TP8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "+48V"
+		(at 232.41 148.59 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e19c54b0-0883-4e54-95db-7b31f9e43c0a")
+	)
+	(global_label "+12V"
+		(at 232.41 152.4 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "eeacfad1-021c-450a-8a11-bab90cac9199")
+	)
+	(global_label "VBUS"
+		(at 232.41 156.21 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "afce6243-eda9-4371-9f5f-93306d0425e8")
+	)
+	(text "raccord : piste +48V F.Cu (C14.1 - U5.1), apres F3 et D2"
+		(exclude_from_sim no)
+		(at 252.73 148.59 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e0e11fa1-366d-4bf2-a059-4c92b6e96a80")
+	)
+	(text "raccord : piste +12V B.Cu (U5.4 - F1/F2)"
+		(exclude_from_sim no)
+		(at 252.73 152.4 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8aabe9d3-bc5c-4a55-ad50-b0ac75596afa")
+	)
+	(text "raccord : piste VBUS F.Cu (apres F2, vers J9)"
+		(exclude_from_sim no)
+		(at 252.73 156.21 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "924bb553-2e4a-40c1-a3bf-6b9a0dfaf8ec")
 	)
 	(sheet_instances
 		(path "/"

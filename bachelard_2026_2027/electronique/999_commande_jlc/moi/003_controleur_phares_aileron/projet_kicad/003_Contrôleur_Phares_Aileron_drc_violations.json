@@ -1,0 +1,127 @@
+{
+  "board": "n:\\a_eptm\\professionel\\eptm_troisieme_annee\\inf-z_projet\\conceptions \u00e9lectroniques\\003_contr\u00f4leur_phares_aileron\\projet kicad 10.0\\003_contr\u00f4leur_phares_aileron\\003_contr\u00f4leur_phares_aileron.kicad_pcb",
+  "timestamp": "2026-12-10T10:35:43",
+  "total_violations": 4,
+  "violation_counts": {
+    "lib_footprint_mismatch": 1,
+    "silk_overlap": 3
+  },
+  "severity_counts": {
+    "error": 0,
+    "warning": 4,
+    "info": 0
+  },
+  "category_counts": {
+    "violations": 4
+  },
+  "violations": [
+    {
+      "type": "lib_footprint_mismatch",
+      "severity": "warning",
+      "category": "violations",
+      "message": "L\u2019empreinte 'C_0805_2012Metric_Pad1.18x1.45mm_HandSolder' ne correspond pas \u00e0 la copie en librairie 'Capacitor_SMD'",
+      "location": {
+        "x": 153.76165,
+        "y": 83.3,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Empreinte C7",
+          "uuid": "74544730-0be6-4898-b268-047ff9a51c10",
+          "pos": {
+            "x": 153.76165,
+            "y": 83.3
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 168.455,
+        "y": 138.15,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Texte PCB 'ENTR\u00c9E' surF.Silkscreen",
+          "uuid": "36d4a47c-cfeb-49b6-b7ac-895085369b9e",
+          "pos": {
+            "x": 168.455,
+            "y": 138.15
+          }
+        },
+        {
+          "description": "Segment de K6 sur F.Silkscreen",
+          "uuid": "9d1a553e-c2c0-4f1e-b758-d17d328f9f28",
+          "pos": {
+            "x": 171.6,
+            "y": 137.3
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 116.1,
+        "y": 137.3,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Segment de K4 sur F.Silkscreen",
+          "uuid": "2fd70d9c-603f-4cd1-8804-6fa517b6bc58",
+          "pos": {
+            "x": 116.1,
+            "y": 137.3
+          }
+        },
+        {
+          "description": "Texte PCB 'ENTR\u00c9E' surF.Silkscreen",
+          "uuid": "c9c4d7ea-1861-4d16-859d-f47124d8cded",
+          "pos": {
+            "x": 112.815,
+            "y": 138.15
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 140.1,
+        "y": 137.3,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Segment de K2 sur F.Silkscreen",
+          "uuid": "1d41d6ce-7636-48e5-a33e-2545d8c8023e",
+          "pos": {
+            "x": 140.1,
+            "y": 137.3
+          }
+        },
+        {
+          "description": "Texte PCB 'ENTR\u00c9E' surF.Silkscreen",
+          "uuid": "a958acf1-eaa6-4a90-b59f-e72073c68bdd",
+          "pos": {
+            "x": 138.095,
+            "y": 138.15
+          }
+        }
+      ]
+    }
+  ]
+}

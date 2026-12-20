@@ -1,0 +1,213 @@
+{
+ "dossier": "N:\\A_EPTM\\Professionel\\EPTM_Troisieme_annee\\Inf-Z_PROJET\\_agents_pcb_2026-12-11\\coordination\\004\\fabrication_2026-12-17_v3\\export\\gerber",
+ "pcb": "N:\\A_EPTM\\Professionel\\EPTM_Troisieme_annee\\Inf-Z_PROJET\\_agents_pcb_2026-12-11\\coordination\\004\\fabrication_2026-12-17_v3\\copie_ascii\\004_Controleur_Direction.kicad_pcb",
+ "date_pcb": "2026-12-17T12:28:32",
+ "gerbers": [
+  {
+   "fichier": "004_Controleur_Direction-B_Cu.gbl",
+   "octets": 211498,
+   "format_46": true,
+   "unite_mm": true,
+   "x2_filefunction": "Copper,L2,Bot",
+   "attributs_TO_N": 116,
+   "attributs_TO_P": 41,
+   "attributs_TO_C": 0,
+   "date_fichier": "2026-12-17T13:08:37",
+   "creation_date": "2026-12-17T13:08:37+01:00",
+   "bbox_mm": [
+    100.5005,
+    60.5005,
+    199.4995,
+    113.4995
+   ]
+  },
+  {
+   "fichier": "004_Controleur_Direction-B_Mask.gbs",
+   "octets": 3667,
+   "format_46": true,
+   "unite_mm": true,
+   "x2_filefunction": "Soldermask,Bot",
+   "attributs_TO_N": 0,
+   "attributs_TO_P": 0,
+   "attributs_TO_C": 20,
+   "date_fichier": "2026-12-17T13:08:37",
+   "creation_date": "2026-12-17T13:08:37+01:00",
+   "bbox_mm": [
+    103.88,
+    63.88,
+    195.0,
+    109.0
+   ]
+  },
+  {
+   "fichier": "004_Controleur_Direction-B_Silkscreen.gbo",
+   "octets": 36926,
+   "format_46": true,
+   "unite_mm": true,
+   "x2_filefunction": "Legend,Bot",
+   "attributs_TO_N": 0,
+   "attributs_TO_P": 0,
+   "attributs_TO_C": 24,
+   "date_fichier": "2026-12-17T13:08:37",
+   "creation_date": "2026-12-17T13:08:37+01:00",
+   "bbox_mm": [
+    102.0857,
+    61.75,
+    197.8,
+    112.25
+   ]
+  },
+  {
+   "fichier": "004_Controleur_Direction-Edge_Cuts.gm1",
+   "octets": 1055,
+   "format_46": true,
+   "unite_mm": true,
+   "x2_filefunction": "Profile,NP",
+   "attributs_TO_N": 0,
+   "attributs_TO_P": 0,
+   "attributs_TO_C": 0,
+   "date_fichier": "2026-12-17T13:08:37",
+   "creation_date": "2026-12-17T13:08:37+01:00",
+   "bbox_mm": [
+    100.0,
+    60.0,
+    200.0,
+    114.0
+   ]
+  },
+  {
+   "fichier": "004_Controleur_Direction-F_Cu.gtl",
+   "octets": 328205,
+   "format_46": true,
+   "unite_mm": true,
+   "x2_filefunction": "Copper,L1,Top",
+   "attributs_TO_N": 313,
+   "attributs_TO_P": 151,
+   "attributs_TO_C": 0,
+   "date_fichier": "2026-12-17T13:08:37",
+   "creation_date": "2026-12-17T13:08:37+01:00",
+   "bbox_mm": [
+    100.5005,
+    60.5005,
+    199.4995,
+    113.4995
+   ]
+  },
+  {
+   "fichier": "004_Controleur_Direction-F_Mask.gts",
+   "octets": 9259,
+   "format_46": true,
+   "unite_mm": true,
+   "x2_filefunction": "Soldermask,Top",
+   "attributs_TO_N": 0,
+   "attributs_TO_P": 0,
+   "attributs_TO_C": 52,
+   "date_fichier": "2026-12-17T13:08:37",
+   "creation_date": "2026-12-17T13:08:37+01:00",
+   "bbox_mm": [
+    103.88,
+    63.88,
+    195.0,
+    109.0
+   ]
+  },
+  {
+   "fichier": "004_Controleur_Direction-F_Silkscreen.gto",
+   "octets": 164640,
+   "format_46": true,
+   "unite_mm": true,
+   "x2_filefunction": "Legend,Top",
+   "attributs_TO_N": 0,
+   "attributs_TO_P": 0,
+   "attributs_TO_C": 95,
+   "date_fichier": "2026-12-17T13:08:37",
+   "creation_date": "2026-12-17T13:08:37+01:00",
+   "bbox_mm": [
+    102.32,
+    61.3548,
+    198.8,
+    113.322
+   ]
+  }
+ ],
+ "drills": [
+  {
+   "fichier": "004_Controleur_Direction-NPTH.drl",
+   "octets": 562,
+   "metric": true,
+   "format_decimal": true,
+   "outils": {
+    "T1": {
+     "diametre_mm": 3.2,
+     "trous": 4
+    },
+    "T2": {
+     "diametre_mm": 3.25,
+     "trous": 6
+    }
+   },
+   "total_trous": 10,
+   "oblongs_G85": 0,
+   "date_fichier": "2026-12-17T13:08:37"
+  },
+  {
+   "fichier": "004_Controleur_Direction-PTH.drl",
+   "octets": 1843,
+   "metric": true,
+   "format_decimal": true,
+   "outils": {
+    "T1": {
+     "diametre_mm": 0.3,
+     "trous": 44
+    },
+    "T2": {
+     "diametre_mm": 0.76,
+     "trous": 18
+    },
+    "T3": {
+     "diametre_mm": 1.0,
+     "trous": 11
+    },
+    "T4": {
+     "diametre_mm": 1.3,
+     "trous": 16
+    }
+   },
+   "total_trous": 89,
+   "oblongs_G85": 0,
+   "date_fichier": "2026-12-17T13:08:37"
+  }
+ ],
+ "edge": {
+  "segments": 8,
+  "arcs": 4,
+  "bbox_mm": [
+   100.0,
+   60.0,
+   200.0,
+   114.0
+  ],
+  "largeur_mm": 100.0,
+  "hauteur_mm": 54.0
+ },
+ "contour_pcbcheck": [
+  100.0,
+  60.0,
+  200.0,
+  114.0
+ ],
+ "contour_ok": true,
+ "trous_pcbcheck": {
+  "vias": 44,
+  "pth": 45,
+  "npth": 10,
+  "total": 99
+ },
+ "trous_excellon": {
+  "pth": 89,
+  "npth": 10,
+  "total": 99
+ },
+ "trous_ok": true,
+ "echecs": []
+}
