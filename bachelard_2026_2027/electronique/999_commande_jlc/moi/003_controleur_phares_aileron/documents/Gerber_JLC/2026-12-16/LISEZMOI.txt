@@ -1,0 +1,174 @@
+LISEZMOI - fichiers de fabrication JLCPCB de la carte 003_Contrôleur_Phares_Aileron_Urgence (V1, BACNAT - 16.12.2026) - REGENERES le 17.12.2026 (routage V2)
+=====================================================================================================================
+Version : APRÈS le ROUTAGE V2 (pistes à 0/45/90°, coudes inutiles retirés, bornier étiquetés J2-J7 / J10, EXT/BUS près de JP1).
+Ce jeu REMPLACE celui du 16.12.2026 21:39 (fait sur le PCB B8BC585E…, périmé) : l'ancien jeu est archivé dans
+Conceptions électroniques\_archives\2026-12-16\003_gerber_avant_routage_v2\2026-12-16\ (27 fichiers, déplacés, rien supprimé).
+Le dossier Documents\Gerber_Eurocircuits\ (10.12.2026, ancien nom, contour rectangulaire) est PÉRIMÉ et ne doit pas être commandé.
+
+Fichier à téléverser chez JLCPCB : 003_Controleur_Phares_Aileron_Urgence_Gerber_JLC_2026-12-16.zip
+  282 539 octets ; SHA-256 7B2E5F241E09C1A05E0182B766B2042E0BFAF19DFCBEDCE275B98B8BF51395F1
+  9 fichiers, noms ASCII sans accent ni espace (= fichiers du dossier gerber\, 9/9 identiques, testzip sans erreur ;
+  contrôle : COORD\scripts\004_fab2_zip_controle.py). (Le nom du zip garde la date 2026-12-16 de la série ; il a été refait le 17.12.2026.)
+Aucune commande n'a été passée. Tout ce qui suit sous « Options à choisir » est à régler par Nathanaël.
+(Nathanaël a dit le 16.12 ne pas avoir besoin de Gerber ni de BOM : ce jeu existait déjà, il est donc tenu à jour pour ne pas rester périmé.)
+
+1. Source
+---------
+- PCB : Projet KICAD 10.0\003_Contrôleur_Phares_Aileron_Urgence\003_Contrôleur_Phares_Aileron_Urgence.kicad_pcb
+  1 576 457 octets, modifié le 17.12.2026 12:00:01
+  SHA-256 380E69E9AEA134C5A747BA4325636DB65FDE9BA0041160B8A7E3E73A9A60732C
+  (= SHA contrôlé par la vérification indépendante n° 2 du routage V2 du 17.12 : tous les critères remplis, 0 .lck).
+- Export depuis une COPIE renommée en ASCII (COORD\003\sorties_routage_v2\copie_ascii\003_Controleur_Phares_Aileron_Urgence.kicad_pcb,
+  même SHA, relu après les exports : inchangé ; le PCB du projet n'a pas été touché), par kicad-cli 10.0.8, le 17.12.2026 à
+  12:13:14 (Gerbers) et 12:13:15 (perçage) : POSTÉRIEUR au .kicad_pcb (12:00:01).
+- Restent « à la main » sans effet sur ces fichiers : instances (project ...) à l'ancien nom, note du schéma « F1 : 150 mA »,
+  vias libres sans goutte. Si le PCB est retouché, son SHA-256 change : refaire TOUT ce dossier avant de commander.
+
+2. Carte
+--------
+- Contour (Edge.Cuts) : 104,3 × 82,0 mm hors tout, de (100 ; 70) à (204,3 ; 152) mm (repère KiCad),
+  un seul contour fermé de 8 éléments : 4 droites (94,3 / 72,0 / 94,3 / 72,0 mm) + 4 arcs de 90°, rayon 5,000 mm.
+  Coins arrondis et trous de fixation M3 (NPTH Ø 3,20), mesurés dans le Gerber Edge.Cuts et le NPTH.drl :
+    bas-gauche  : arc centré (105 ; 147)   = trou M3x3 (105 ; 147)   : écart 0,000 mm (concentrique)
+    bas-droit   : arc centré (199,3 ; 147) = trou M3x4 (199,3 ; 147) : écart 0,000 mm (concentrique)
+    haut-gauche : arc centré (105 ; 75)    ; trou M3x1 (105 ; 76)    : écart 1,000 mm (trou à 5 mm du bord gauche et
+                  6 mm du bord haut : rayon = le plus petit des deux = 5 mm, arc tangent, non concentrique)
+    haut-droit  : arc centré (199,3 ; 75)  ; trou M3x2 (199,3 ; 76)  : écart 1,000 mm (même cas)
+  Bord du trou -> bord de carte : 3,40 mm au plus près (les 4 trous). Trait du contour 0,15 mm (JLC le conseille [ORD]).
+  Le fichier job indique 104,45 × 82,15 mm : même boîte, plus l'épaisseur du trait.
+  Cuivre le plus proche du bord : 0,5005 mm (remplissage GND ; boîte du cuivre dans les Gerbers 100,5005-203,7995 ×
+  70,5005-151,4995 mm). Contour Gerber = contour mesuré par pcbcheck.py dans le .kicad_pcb (boîte 100-204,3 × 70-152,
+  écart 0,000 mm ; 4 lignes + 4 arcs, contour fermé).
+- 2 couches cuivre (F.Cu, B.Cu), FR-4, épaisseur 1,6 mm (.kicad_pcb « thickness 1.6 »), cuivre extérieur 35 µm
+  (1 oz : valeur du fichier job KiCad « Thickness 0.035 » pour F.Cu et B.Cu ; empilage par défaut de KiCad, le
+  .kicad_pcb n'en définit pas ; à choisir à la commande : « Outer Copper Weight 1 oz »).
+- Composants : tous sur la face avant (73 empreintes F.Cu, 0 sur B.Cu ; liste de montage : 73 références, 24 polarisées).
+- Vias : couverts de vernis (« tented ») dans les fichiers : 0 ouverture de masque sur les 67 vias (aucun attribut ViaPad ni
+  ouverture Ø 0,7 / 1,0 mm dans F.Mask / B.Mask ; réglage « tenting front yes / back yes » du PCB).
+  (67 vias au lieu de 68 le 16.12 : le routage V2 en a ajouté 9 et retiré 10, soit - 1 net ; diff de la vérification n° 2.)
+
+3. Couches incluses (format Gerber X2, attributs de netlist, extensions Protel, coordonnées 4.6 mm)
+--------------------------------------------------------------------------------------------------
+  003_Controleur_Phares_Aileron_Urgence-F_Cu.gtl          cuivre face avant      (X2 Copper,L1,Top ; 480 attributs TO.N)
+  003_Controleur_Phares_Aileron_Urgence-B_Cu.gbl          cuivre face arrière    (X2 Copper,L2,Bot ; 133 attributs TO.N)
+  003_Controleur_Phares_Aileron_Urgence-F_Mask.gts        vernis épargne avant   (X2 Soldermask,Top)
+  003_Controleur_Phares_Aileron_Urgence-B_Mask.gbs        vernis épargne arrière (X2 Soldermask,Bot)
+  003_Controleur_Phares_Aileron_Urgence-F_Silkscreen.gto  sérigraphie avant      (X2 Legend,Top ; masque soustrait)
+  003_Controleur_Phares_Aileron_Urgence-B_Silkscreen.gbo  sérigraphie arrière    (X2 Legend,Bot ; masque soustrait ; textes en miroir)
+  003_Controleur_Phares_Aileron_Urgence-Edge_Cuts.gm1     contour                (X2 Profile,NP ; 4 droites + 4 arcs)
+  003_Controleur_Phares_Aileron_Urgence-PTH.drl           perçages métallisés    (Excellon, mm, décimal, origine absolue)
+  003_Controleur_Phares_Aileron_Urgence-NPTH.drl          perçages non métallisés (idem, fichier séparé)
+  Non inclus (volontairement) : pâte F.Paste/B.Paste (pas de pochoir ni d'assemblage JLC), fichier job .gbrjob
+  (gardé dans gerber\), cartes de perçage PDF et rapport de perçage (dans controle\).
+
+4. Trous (fichiers Excellon = PCB)
+----------------------------------
+  PTH.drl  : 128 trous = 67 vias (56 × 0,30 mm + 11 × 0,50 mm) + 61 trous de composants
+             (18 × 0,76 ; 6 × 0,90 ; 13 × 1,00 ; 24 × 1,30 mm)
+  NPTH.drl : 10 trous = 4 × 3,20 mm (fixations M3) + 6 × 3,25 mm (ergots des 3 RJ12 J1, J9, J11)
+  Total 138 = pcbcheck.py : 67 vias + 61 PTH + 10 NPTH. Trous oblongs : 0 (mode « alterné » demandé, sans objet).
+
+5. Réglages d'export (lus dans « kicad-cli pcb export gerbers --help » et « ... drill --help », KiCad 10.0.8)
+-----------------------------------------------------------------------------------------------------------
+  Identiques au jeu du 16.12 :
+  kicad-cli pcb export gerbers -o <dossier> -l F.Cu,B.Cu,F.Mask,B.Mask,F.Silkscreen,B.Silkscreen,Edge.Cuts
+            --subtract-soldermask --check-zones --precision 6 003_Controleur_Phares_Aileron_Urgence.kicad_pcb
+            (X2, attributs de netlist et extensions Protel = défauts : options --no-x2, --no-netlist,
+            --no-protel-ext NON utilisées)
+  kicad-cli pcb export drill -o <dossier> --format excellon --drill-origin absolute --excellon-zeros-format decimal
+            --excellon-oval-format alternate -u mm --excellon-separate-th 003_Controleur_Phares_Aileron_Urgence.kicad_pcb
+            (+ --generate-map --map-format pdf --generate-report --report-path ... pour controle\ ; les deux
+            exports de perçage donnent des fichiers .drl de même contenu)
+  Source des réglages : COORD\REGLES_UNIFIEES.md § 5, d'après l'article JLC KiCad 9 [K9]
+  https://jlcpcb.com/help/article/how-to-generate-gerber-and-drill-files-in-kicad-9 (pas d'article KiCad 10) ;
+  « Subtract soldermask from silkscreen » : articles JLC KiCad 6 à 8.
+
+6. Contrôles faits (dossier controle\)
+--------------------------------------
+- controle_gerber.json (COORD\scripts\004_fab_gerber_controle.py) : 7 Gerbers en 4.6 mm, unité mm, X2 présent ;
+  contour Gerber = pcbcheck ; 138 trous = pcbcheck ; 2 fichiers de perçage (PTH / NPTH) ; dates des 9 fichiers
+  (12:13:14-12:13:15) > date du .kicad_pcb (12:00:01) : 0 échec (code de sortie 0).
+- contour_arcs.json (COORD\scripts\004_fab2_contour_arcs.py, sur le Gerber et le NPTH.drl) : contour fermé
+  (0 extrémité non appariée), 4 arcs de 90,0°, rayon 5,000 mm au départ et à l'arrivée, centres et écarts du § 2.
+- png\ : une image par couche, rendue DEPUIS LES GERBERS par pygerber 2.4.3 (environnement virtuel
+  COORD\scripts\venv_gerber, « pygerber render raster -t infer -i png -p rgb -d 20 », 20 points/mm), plus une
+  image des 138 trous avec le contour à arcs (COORD\scripts\004_fab2_percage_png.py). Toutes regardées le 17.12 :
+    Edge_Cuts    : un seul contour fermé, 4 coins arrondis, rien d'autre ;
+    F_Cu         : plan GND qui suit les coins arrondis, 4 dégagements M3, 3 RJ12, TQFP U3, relais, borniers,
+                   pistes à 0/45/90°, pistes de puissance larges vers les borniers, textes cuivre « BACNAT - 16.12.2026 »
+                   et « 003_Contrôleur_Phares_Aileron_Urgence V1 » en réserve, étiquettes des TP (GND, B, VDD, 12V, A,
+                   DAC, GND) ;
+    B_Cu         : plan GND qui suit les coins, quelques pistes de liaison et deux grandes pistes de puissance en bas
+                   à gauche, aucun texte ;
+    F_Mask       : ouvertures des pastilles CMS (TQFP, SOIC, 0805, SOT-23, relais) et traversantes, trous NPTH,
+                   aucune ouverture de via ;
+    B_Mask       : ouvertures des seules pastilles traversantes et des trous NPTH, aucune ouverture de via ;
+    F_Silkscreen : références, logo EPTM, titres et libellés des borniers (ALIM 5V EXT. / 0V / +5V, ALIM PHARES + -,
+                   -> PHARES + -, POT. AILERON GND MES 5V, CARTE AILERON GND MES 5V, BOUCLE URGENCE BP BP KART KART,
+                   RÉARM.), EXT / BUS près de JP1, « BACNAT - 16.12.2026 », « 003_Contrôleur_Phares_Aileron_Urgence V1 »,
+                   « GO KART GO », « BUS RS-485 », « D9: K7 ACTIF », « <- ICSP », étiquettes des TP ;
+    B_Silkscreen : 4 hexagones des entretoises M3, « KART EPTM 2026 » en miroir (lisible vu de dessous), damier,
+                   repères des TP ;
+    perçage      : 128 PTH (noir) + 10 NPTH (rouge) ; les 2 M3 du bas au centre des arcs, les 2 du haut 1 mm sous
+                   le centre des arcs.
+- DRC de la vérification n° 2 du routage V2 (même SHA) : 0 erreur, 0 non connecté, parité 0 ; 12 avertissements seulement
+  (11 sérigraphie sur cuivre : traits de bibliothèque de F1, F2, D2 et du logo U4, acceptés par Q2 ; 1 écart de
+  bibliothèque C7 de 2 µm) ; le masque est soustrait de la sérigraphie, JLC retire aussi la sérigraphie sur cuivre nu.
+  DRC JLC (audit_JLC.kicad_dru) : 0 violation de cuivre ou de perçage. pcbcheck : 20 écarts, tous couverts par les
+  dérogations D-003-01 à D-003-06 (pcbcheck_derog.py : 0 non couverte).
+- angles_pistes.py sur ce PCB : 0 segment hors 45°, 0 coude aigu, 0 coude hors 45°.
+
+7. Options de commande JLCPCB à choisir (RECOMMANDATIONS ; aucune commande passée)
+-----------------------------------------------------------------------------------
+Pages citées : [CAP] https://jlcpcb.com/capabilities/pcb-capabilities ; [ORD] https://jlcpcb.com/help/article/instructions-for-ordering ;
+[XTRA] https://jlcpcb.com/help/article/in-what-cases-will-there-be-charged-extra ; [QUOTE] https://cart.jlcpcb.com/quote ;
+[MARK] https://jlcpcb.com/help/article/how-to-mark-on-pcb ; [CONF] https://jlcpcb.com/help/article/how-to-confirm-the-production-file
+(relevé vérifié du 16.12 : COORD\jlc_releve_verifie_2026-12-16.json ; synthèse : COORD\REGLES_UNIFIEES.md et
+_agents_pcb_2026-12-11\panneau\ADMISSIBILITE.md). Inchangées par rapport au jeu du 16.12.
+
+  Option                    Recommandation                 Pourquoi
+  Base Material             FR-4                           = conception (R27)
+  Layers                    2                              2 couches cuivre
+  Dimensions                104,3 × 82 mm                  contour mesuré ; 104,3 > 102 mm : la carte n'a PAS droit au tarif
+                                                           spécial des cartes ≤ 102 × 102 mm [XTRA] (ADMISSIBILITE.md ;
+                                                           écart de prix NON TROUVÉ, calculateur dynamique).
+                                                           Coins arrondis : effet sur le prix NON VÉRIFIÉ (aucune source relevée)
+  PCB Qty                   5                              plus petite quantité proposée (5, 10, 15...) [QUOTE] ; 1 carte 003 par
+                                                           kart = 4 de réserve (à ajuster si d'autres modules 003 sont prévus)
+  Delivery Format           Single PCB                     décision Q11 : commande séparée par carte, pas de panneau ;
+                                                           1 design (≤ 5 admis en « Single PCB ») [ORD]
+  Different Design          1                              une seule carte dans le zip
+  PCB Thickness             1,6 mm                         = conception ; tolérance ± 10 % (1,44-1,76 mm) [CAP]
+  PCB Color                 Vert                           pont de masque min 0,10 mm en vert contre 0,13 mm en noir/blanc [CAP]
+  Silkscreen                Blanc                          imposé pour un masque vert (noir seulement sur masque blanc) [QUOTE]
+  Surface Finish            LeadFree HASL                  soudure à la main du TQFP 0,8 mm : HASL suffit ; ENIG = surface plane,
+                                                           plus cher (écart NON TROUVÉ) [QUOTE]
+  Outer Copper Weight       1 oz                           = conception (35 µm) ; règles et calculs IPC faits à 1 oz
+  Via Covering              Tented                         les fichiers ont 0 ouverture de masque sur les 67 vias ; libellé exact
+                                                           de l'option NON TROUVÉ sur la page de devis rendue [QUOTE] : choisir
+                                                           « Tented » (vias couverts) si elle apparaît
+  Mark on PCB               Remove Mark                    aucun marquage par défaut [QUOTE] ; « Order Number » supprimé depuis mai 2026 [MARK]
+  Electrical Test           Flying Probe (gratuit)         ADMISSIBILITE.md [QUOTE]
+  Gold Fingers / Castellated  Non                          sans objet
+  Edge Rails / Fiducials    Non                            pas de panneau, pas d'assemblage JLC
+  Confirm Production File   Oui                            « fortement recommandé » [CONF] : vérifier sur l'aperçu JLC les 4 coins
+                                                           arrondis et les textes cuivre du haut de la carte
+  PCB Assembly / Stencil    Non                            montage à la main (voir Documents\Implantation\)
+  Numéro de commande        à noter après la commande      aucun numéro n'existe (aucune commande passée)
+
+8. Autres documents
+-------------------
+- Documents\Implantation\003_Controleur_Phares_Aileron_Urgence_Implantation_face_avant.pdf (6 pages A4 paysage, refait le 17.12 :
+  références 2:1, valeurs 2:1, détails 4:1 de la zone U3 / U1 / U2 (x 112-167,5, y 73-117, 32 composants) et des
+  commandes de relais (x 112-160 et 154-198, y 107-124), plus, NOUVEAU, détail 2,2:1 de la rangée des borniers
+  (x 104-204, y 128-152 : titres et libellés des bornes J2 à J7, SW2), chacun avec sa table référence / valeur ;
+  échelle contrôlée dans le PDF : contour 104,30 × 82,00 mm, coins R 5). Échelle 2:1 et non 2,5:1 : à 2,5:1 la carte ferait
+  260,8 × 205 mm, plus que la page. Pas de plan de face arrière : 0 composant sur B.Cu (les easter eggs de B.SilkS
+  sont dans le Gerber B_Silkscreen). Sur la page 2 (valeurs, 2:1), les valeurs de bibliothèque des relais (G6S-2F 5VDC)
+  chevauchent les titres des borniers : lire les valeurs dans la liste de montage.
+- Documents\Implantation\003_Controleur_Phares_Aileron_Urgence_Liste_montage.xlsx et .pdf (73 références, triées par
+  valeur, 24 polarisées, net de la pastille 1 de chaque composant ; JP2 sur le PCB mais exclu de la BOM par le schéma).
+  Seul écart de position avec la liste du 16.12 : TP7 (144,0 ; 106,0) -> (144,8 ; 94,0).
+- Documents\BOM\003_Liste_Composants.xlsx : NON refaite (non demandée ; le schéma est inchangé depuis le 16.12, la BOM du
+  16.12 21:41 reste valable : 72 références, 31 lignes + 2 accessoires ; aucun stock école sur le 003, tout chez Farnell
+  Suisse ; 8 codes Farnell NON VÉRIFIÉS : ch.farnell.com refuse l'accès automatisé, à relire à la main dans un navigateur).

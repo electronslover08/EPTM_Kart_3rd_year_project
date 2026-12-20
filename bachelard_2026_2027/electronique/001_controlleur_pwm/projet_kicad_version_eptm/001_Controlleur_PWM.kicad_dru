@@ -1,31 +1,76 @@
 (version 1)
 
-# Regles de fabrication Eurocircuits (PCB proto / classe 6, 2 couches, trous metallises), 2026-12-02.
-# Minimums Eurocircuits : piste 0,150 mm, isolation 0,150 mm, anneau exterieur (OAR) 0,125 mm
-# calcule sur l'outil de percage = trou fini + 0,10 mm (trou <= 0,45 mm) ou + 0,15 mm (au-dessus),
-# cuivre-bord 0,25 mm. Valeurs du projet (plus prudentes, classes dans Fichier > Configuration de la carte) :
-#   isolation 0,30 mm (Alim_1A 0,40 mm ; Alim_48V 0,60 mm = IPC-2221 B2, 31-150 V), pistes 0,30 / 0,50 / 1,00 mm,
-#   vias 0,7/0,3 mm (signaux, GND), 0,8/0,4 mm (VDD), 1,0/0,5 mm (Alim_1A, Alim_48V).
-# Anciennes regles : _sauvegarde_2026-12-02_avant_alim48V\
+# Regles du projet kart EPTM, carte 001_Controlleur_PWM, fabrication JLCPCB, version du 2026-12-16 (phase CORRECTION).
+# Base commune des 4 cartes : COORD\scripts\UNIFIE_2026-12-16.kicad_dru (copie de audit_UNIFIE.kicad_dru,
+# COORD\REGLES_UNIFIEES.md), avec les adaptations du 001 (audit 001 et 001\audit_travail\dru\001_PROPOSE.kicad_dru) :
+#  - U02 piste 0,381 mm minimum absolu (Q1 du 16.12 = elargir sur place) ;
+#  - U04 trou-cuivre 0,35 mm (arbitrage A8, decision de Nathanael du 16.12) ;
+#  - U12 : U3 est en B.Cu ; pistes B.Cu qui touchent le courtyard de U3 (A.Layer == 'B.Cu').
+#    intersectsFrontCourtyard / intersectsBackCourtyard NE SONT PAS utilises : resultat faux pour une empreinte
+#    retournee (audit 001 section 2.6 : Front = 37 pistes dont 3 F.Cu, Back = 0 objet) ;
+#  - U13 pastilles = A.memberOfFootprint('U3') (44 pastilles exactement) ;
+#  - J01 / J02 : embases J2 a J8 empilees volontairement au pas de 2,54 mm (recepteur enfiche, 001-A02).
+# Chaque valeur >= minimum JLCPCB correspondant. Priorite KiCad 10 : la derniere regle est evaluee en premier.
 
-(rule "Trou-cuivre 0,25 mm"
-  (constraint hole_clearance (min 0.25mm)))
+(rule "U01 isolation 0,30 mm par defaut"
+  (constraint clearance (min 0.30mm)))
 
-(rule "Cuivre-bord 0,5 mm"
+(rule "U02 piste 0,381 mm minimum absolu"
+  (constraint track_width (min 0.381mm)))
+
+(rule "U03 cuivre-bord 0,5 mm"
   (constraint edge_clearance (min 0.5mm)))
 
-# Eurocircuits : OAR >= 0,125 mm avec l'outil (trou fini + 0,10 mm) -> anneau fini >= 0,175 mm.
-(rule "Eurocircuits : anneau des vias 0,175 mm"
+(rule "U04 trou-cuivre 0,35 mm (>= JLC PTH 0,28)"
+  (constraint hole_clearance (min 0.35mm)))
+
+(rule "U05 trou-trou 0,50 mm (>= JLC pastilles 0,45)"
+  (constraint hole_to_hole (min 0.50mm)))
+
+(rule "U06 via 0,7/0,3 minimum, anneau 0,2"
   (condition "A.Type == 'Via'")
-  (constraint annular_width (min 0.175mm)))
+  (constraint via_diameter (min 0.7mm))
+  (constraint hole_size (min 0.3mm))
+  (constraint annular_width (min 0.2mm)))
 
-# 48 V batterie : isolation 0,6 mm vers tout autre net (IPC-2221, B2 : 31-150 V, cuivre externe nu).
-(rule "48 V : isolation 0,6 mm"
-  (condition "A.NetClass == 'Alim_48V'")
-  (constraint clearance (min 0.6mm)))
+(rule "U07 anneau PTH 0,25 mm (= JLC recommande)"
+  (condition "A.Type == 'Pad' && A.Pad_Type == 'Through-hole'")
+  (constraint annular_width (min 0.25mm)))
 
-# Seule exception : les pastilles du TQFP-44 du PIC (pas 0,8 mm, pastilles 0,55 mm
-# -> 0,25 mm entre deux pastilles voisines). Ne concerne que les pastilles de U3.
-(rule "Pastilles TQFP U3 : isolation 0,24 mm"
-  (condition "(A.Type == 'Pad' && A.intersectsCourtyard('U3')) || (B.Type == 'Pad' && B.intersectsCourtyard('U3'))")
+(rule "U08 serigraphie 0,15 mm des pastilles"
+  (condition "(A.Layer == 'F.SilkS' || A.Layer == 'B.SilkS') && B.Type == 'Pad'")
+  (constraint silk_clearance (min 0.15mm)))
+
+(rule "U09 texte serigraphie hauteur 1,0 trait 0,15"
+  (condition "A.Layer == 'F.SilkS' || A.Layer == 'B.SilkS'")
+  (constraint text_height (min 1.0mm))
+  (constraint text_thickness (min 0.15mm)))
+
+# U12 : pistes B.Cu dont le trace touche le courtyard de U3 (U3 en B.Cu sur le 001).
+(rule "U12 pied du TQFP U3 : isolation pistes 0,25 mm"
+  (condition "A.Type == 'Track' && A.Layer == 'B.Cu' && A.intersectsCourtyard('U3')")
+  (constraint clearance (min 0.25mm)))
+
+(rule "U13 pastilles du TQFP U3 : isolation 0,24 mm"
+  (condition "(A.Type == 'Pad' && A.memberOfFootprint('U3')) || (B.Type == 'Pad' && B.memberOfFootprint('U3'))")
   (constraint clearance (min 0.24mm)))
+
+# J01 / J02 : les 7 embases J2 a J8 recoivent directement les 3 x 7 broches du recepteur : pas de 2,54 mm impose,
+# corps de 2,54 mm de large (HYPOTHESE : fiche Harwin D01 non lue). Courtyards KiCad de 3,54 mm -> chevauchement
+# de 1,00 mm et traits de serigraphie voisins a 0,12 mm : voulus (derogations D-001-08 et D-001-09).
+(rule "J01 embases J2 a J8 empilees au pas de 2,54 mm : courtyards"
+  (condition "(A.Reference == 'J2' || A.Reference == 'J3' || A.Reference == 'J4' || A.Reference == 'J5' || A.Reference == 'J6' || A.Reference == 'J7' || A.Reference == 'J8') && (B.Reference == 'J2' || B.Reference == 'J3' || B.Reference == 'J4' || B.Reference == 'J5' || B.Reference == 'J6' || B.Reference == 'J7' || B.Reference == 'J8')")
+  (constraint courtyard_clearance (min -1.1mm)))
+
+(rule "J02 embases J2 a J8 empilees au pas de 2,54 mm : serigraphie"
+  (condition "(A.memberOfFootprint('J2') || A.memberOfFootprint('J3') || A.memberOfFootprint('J4') || A.memberOfFootprint('J5') || A.memberOfFootprint('J6') || A.memberOfFootprint('J7') || A.memberOfFootprint('J8')) && (B.memberOfFootprint('J2') || B.memberOfFootprint('J3') || B.memberOfFootprint('J4') || B.memberOfFootprint('J5') || B.memberOfFootprint('J6') || B.memberOfFootprint('J7') || B.memberOfFootprint('J8'))")
+  (constraint silk_clearance (min -1.0mm)))
+
+# Places en dernier = evalues en premier : les classes de puissance priment sur les exceptions du TQFP.
+(rule "U10 isolation 0,40 mm classe Alim_1A"
+  (condition "A.NetClass == 'Alim_1A' || B.NetClass == 'Alim_1A'")
+  (constraint clearance (min 0.40mm)))
+
+(rule "U11 isolation 0,60 mm 48 V et charge LED"
+  (condition "A.NetClass == 'Alim_48V' || B.NetClass == 'Alim_48V' || A.NetClass == 'Charge_LED' || B.NetClass == 'Charge_LED'")
+  (constraint clearance (min 0.60mm)))

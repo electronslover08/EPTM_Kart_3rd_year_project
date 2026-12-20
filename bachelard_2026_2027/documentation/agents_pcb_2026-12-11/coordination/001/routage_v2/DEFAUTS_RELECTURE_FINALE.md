@@ -1,0 +1,38 @@
+# Relecture finale (n° 9) du routage V2 de la carte 001 : verdict A REPRENDRE (1 defaut a corriger, le reste en Facultatif)
+
+Relecteur : agent Sonnet effort high, sans MCP, lecture seule. Copie jugee : `COORD\001\routage_v2\simulation\rev1_final\001_Controlleur_PWM\001_Controlleur_PWM.kicad_pcb` (SHA-256 743F25B776466D2AF76B0060D8BDB2F52A5F1121EAADD75851108DBCE5430134, inchange avant/apres mes mesures). PCB du projet : SHA D2C81214...FCF9, inchange, aucun *.lck.
+Plan juge : `PLAN_ROUTAGE_V2.json/.md` (revision 1). Je n'ai trouve aucune copie plus recente sur disque (derniere ecriture du dossier 001 avant ma relecture : 09:50).
+
+## FAITS (mesures refaites par moi)
+- angles_pistes.py : 422 segments ; 0 hors 45 deg ; 0 coude aigu ; 0 coude hors 45 deg ; 13 segments < 0,3 mm.
+- Mon controle 001_rel1_revue.py (graphe par net et couche) : 213 virages a 45 deg et 2 virages a 90 deg (DIR en (157,6 ; 87,044) ; VDD en (144,175 ; 110,315)), tous deux justifies dans le plan avec chiffres (DIR : chanfrein a 0,113 mm de U3.2 ; VDD : un 45 deg passerait a 0,04 mm du coin de C7.2). 3 segments de 0,283 mm entre deux coudes (DB1, AUX1, THR) : sorties du TQFP au pas de 0,8 mm, exception admise. Largeurs identiques a celles du 16.12 (largeurs_diff vide). 118 -> 117 vias (via GND b40b6429 supprime, relie par ailleurs), 6 deplaces, 0 nouveau.
+- drc_copie.py (canari .kicad_dru OUI 117/117) : 0 erreur, 0 non connecte, parite 0 ; 31 avertissements (16 silk_over_copper, 14 lib_footprint_issues, 1 lib_footprint_mismatch) ; ERC 28 avertissements, 0 erreur. Les 16 silk_over_copper sont sur F1, F2, F3, D3, C6, U1 (traits de silk sur pastilles) et le « * » de U2 contre R8.2 : hors routage, identiques a la v1.
+- netcompare : 0 difference (72 composants, 229 pastilles, 71 nets).
+- pcbcheck : 24 violations, pcbcheck_derog : 24 couvertes, 0 non couverte, code 0.
+- diff_pcb projet -> copie hors pistes : seuls TP3 (+0,25), TP8 (+0,3), TP6 (texte silk masque), « ICSP » (+2,3 mm), « PLEIN GAZ » et 2 textes J10 ajoutes ont change. Contour, coins arrondis M3, zones, textes BACNAT / V1, fusibles et schema : conserves.
+- Chaque libelle de bornier verifie contre le schema et le PCB : J10 = « BATTERIE 48 V » / « [ 0V | +48V ] » (pastille 1 carree x = 125,7 = GND_BAT, pastille 2 x = 130,78 = +48V_IN : ordre des vis correct, texte 1,5 / 0,25 a droite du bornier, hors corps) ; TP : GND, VDD, A, B, 12V, BUS corrects.
+- Images (toutes regardees) : `relecture_9\photos\001_rel9_*` (2D et 3D, dessus et dessous), `relecture_9\zooms\R9_B_*`, `R9_F_*`, `R9h_B_*`, `R9z_B_*`, `3D_*` (zones J7/J8, U1, U3, U2, J9, puissance, haut, hairpin J4/J5, J10, J9, J1).
+
+## DEFAUT A CORRIGER
+
+### D-R9-1 - TP6 (+48V) : etiquette « 48V » seulement en cuivre, quasi illisible en 3D ; la serigraphie « 48V » a ete masquee
+- FAIT : TP6 (132,6 ; 130,0) a deux textes ${VALUE} : F.Cu en (+3,9 ; 0) taille 1,4 / 0,381 (visible) et F.SilkS en (+2,4 ; +2,1) (uuid ef22e47b-7da2-4e78-9ecd-c94d8ed641cf), avec `(hide yes)` dans la copie (le projet actuel a les deux visibles mais desalignes, defaut note dans ETAT_REPRISE). Tous les autres TP (TP1, 2, 3, 4, 5, 7, 8) ont un texte F.Cu ET un texte F.SilkS superposes : en 3D ils sont blancs sur fond sombre. « 48V » est le seul vert-olive sur fond vert fonce (cuivre sous vernis) : voir `relecture_9\zooms\3D_48V_J10.png`. C'est precisement le point 48 V que Nathanael veut « tres visible ».
+- A FAIRE : rendre l'etiquette 48 V en serigraphie, alignee sur le texte cuivre, comme les autres TP : ajouter un gr_text « 48V » sur F.SilkS, taille 1,4 / 0,3, en (136,5 ; 130,0) (meme position que le texte cuivre ; zone libre : le disque de serigraphie de C14 ne monte pas au-dessus de y = 137,7 a x = 136,5 ; aucune pastille ni piste a moins de 1 mm hors la piste +48V F.Cu verticale x = 132,6, a 3,9 mm). Garder le texte F.Cu et le texte F.SilkS d'origine masque (ne pas deplacer). Verifier ensuite au DRC (silk_over_copper : aucun nouvel avertissement) et sur une image 3D. NON VERIFIE : que `add_board_text` accepte layer F.SilkS (le schema de l'outil n'a pas ete relu par moi, a lire avant l'appel) ; `move_footprint_text` ne traite que la 1re etiquette ${VALUE} (piege du MCP_CAPACITES).
+
+## FACULTATIF (ne pas corriger sans decision ; chiffre, aucun n'est un angle, un coude ou une isolation en defaut)
+
+F1. Boucles J7 (49,5 mm) et J8 (40,6 mm) en B.Cu : rapports bruts 2,84 et 2,16 (17,4 et 18,8 mm en octilineaire), les plus gros detours visibles de la carte. Verifie sur les zooms : J7.1 et J8.1 ne peuvent rejoindre U1.6 / R14.1 sans croiser les pistes J6, J5, J4, J3 issues de la meme colonne de broches (B.Cu et F.Cu), donc la boucle par la gauche du bornier est imposee par la topologie de Nathanael (identique a l'origine). Question a lui : accepte-t-il 2 vias de plus pour un trajet de ~20 mm ?
+F2. Hairpin F.Cu de J5 autour du via J4 04ffd414 (137,3 ; 96,6) : le via J5 (136,7 ; 97,8) est sous la ligne J4, d'ou le crochet diagonale-verticale-diagonale (rapport 1,34). Origine identique. Fixable seulement en changeant l'ordre des vias J4/J5.
+F3. Arrivees a 45 deg en biais sur des pastilles de passifs (54 d'apres 001_rv2b_sorties.py, toleree par le plan pour les pastilles >= 1 mm, a confirmer par le chef de projet). Les moins centrees (decalage du centre >= 0,35 mm) : R8.2 0,453 (3aa0529f), R9.2 0,407 (ce31b265), C9.1 0,398 (5e616fdc), C12.2 0,397 (5c0ffe38), R7.2 0,389 (1530dc06), R18.1 0,362 (67dddca4), R12.1 0,354 (x2 : 4551f577, 40b176c5), R14.2 0,354 (e1c9ed5e). Aucune ne depasse du cuivre.
+F4. J4.1 (F.Cu, uuid f583812d) : horizontale y = 96,6, diagonale de 1,33 mm qui arrive dans le coin haut droit de la pastille (centre 97,54) ; J5.1 (uuid 9e9b3602) : horizontale y = 95,407 decalee de 0,407 mm du centre. Alternative pour J4 : horizontale y = 97,54 depuis la pastille jusqu'a x = 135,0 puis 45 deg vers y = 96,6 (a 1,4 mm du via J5 (136,7 ; 97,8)).
+F5. J6 (B.Cu) : petit decrochement vertical de 0,5 mm en (129,6 ; 95,3 -> 95,8) sur la diagonale J6.1 -> R12.1 (uuid 745aed69, cree par le plan). Le supprimer (diagonale x - y = 34,18 jusqu'a y = 96,6) ramenerait la piste a moins de 0,12 mm de R13 : le decrochement est donc justifie par l'isolation.
+F6. Textes sous ou contre une tete de vis (Ø 7 mm), signales sans les deplacer comme demande : « 001_Contrôleur_PWM V1 » (le « 1 » est sous la tete M3 du coin haut droit, vu en 3D), « VDD » de TP3 (touche le bord de la rondelle en 3D), « BUS RS-485 » (extremite basse a 4,3 mm de l'axe du trou (184 ; 114), au ras de la tete en 3D).
+F7. J2-J8 (embases du recepteur) : les libelles de canal (AUX4 ... STR, BATT/PROG) existent mais la fonction de chaque canal (volant, accelerateur, phares, avant/arriere, aileron, arret d'urgence) et le role des 3 broches ne sont pas ecrits ; ce ne sont pas des borniers a vis, et le recepteur enfiche les cache. Question deja posee a Nathanael dans le plan. « BATT/PROG » est place sous la derniere rangee (y = 105) et non a sa gauche (rangee y = 102,6), lecture un peu ambigue.
+F8. TP3 : la verticale VDD du via a4e5dbe2 entre dans la pastille a 0,25 mm du centre (justifie par le plan : courtyard avec J1).
+
+## HYPOTHESES / NON VERIFIE
+- Je n'ai pas simule la correction D-R9-1 (ni DRC ni rendu apres ajout du texte).
+- L'etat reel de TP6 apres un `move_footprint_text visible=false` par le vrai MCP n'est pas verifie (le plan note que la simulation le transforme en propriete masquee).
+
+## RECOMMANDATION
+Corriger D-R9-1 pendant l'execution (une seule ecriture, sans risque pour le routage), puis relancer DRC et rendu 3D de la zone TP6. Le routage lui-meme est conforme aux regles (0 angle hors 45 deg, 0 coude aigu, 2 coudes a 90 deg justifies chiffres, DRC propre).

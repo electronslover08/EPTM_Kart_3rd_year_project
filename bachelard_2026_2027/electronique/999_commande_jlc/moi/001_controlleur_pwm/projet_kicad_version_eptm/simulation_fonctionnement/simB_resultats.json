@@ -1,0 +1,29 @@
+{
+ "a_actuelle_T160": {
+  "I_total_A": 1.088,
+  "I_PIC_mA": 362.7,
+  "I_MAX485_mA": 362.7,
+  "I_HCT_mA": 362.7,
+  "V_inverse_V": 0.974,
+  "t_fusion_s": 0.122
+ },
+ "a_actuelle_T630": {
+  "I_total_A": 9.398,
+  "I_PIC_mA": 3132.8,
+  "I_MAX485_mA": 3132.8,
+  "I_HCT_mA": 3132.8,
+  "V_inverse_V": 2.415
+ },
+ "b_TVS_SMBJ6.0A_T630": {
+  "I_total_A": 13.532,
+  "I_PIC_mA": 923.1,
+  "I_MAX485_mA": 923.1,
+  "I_HCT_mA": 923.1,
+  "V_inverse_V": 1.279
+ },
+ "c_PMOS_AO3401A": {
+  "I_total_A": 1e-06,
+  "note": "IDSS max 1 uA a VDS=-30 V : rien ne conduit",
+  "chute_normale_mV_a_1.13A": 67.8
+ }
+}

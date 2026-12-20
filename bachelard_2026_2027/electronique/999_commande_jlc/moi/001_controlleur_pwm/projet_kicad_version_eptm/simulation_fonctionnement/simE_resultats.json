@@ -1,0 +1,119 @@
+{
+ "A_fronts_montants_simultanes": {
+  "trames_envoyees": 6,
+  "STR": {
+   "module": "CCP1 (RC2)",
+   "attendu_pas": 7500,
+   "mesure_pas": 7500,
+   "erreur_us": 0.0,
+   "erreur_pct_course_1000us": 0.0
+  },
+  "THR": {
+   "module": "CCP2 (RC1)",
+   "attendu_pas": 5000,
+   "mesure_pas": 5000,
+   "erreur_us": 0.0,
+   "erreur_pct_course_1000us": 0.0
+  },
+  "AUX1": {
+   "module": "INT2 (RB2)",
+   "attendu_pas": 10000,
+   "mesure_pas": 9946,
+   "erreur_us": -10.8,
+   "erreur_pct_course_1000us": -1.08
+  },
+  "AUX2": {
+   "module": "INT1 (RB1)",
+   "attendu_pas": 6172,
+   "mesure_pas": 6133,
+   "erreur_us": -7.8,
+   "erreur_pct_course_1000us": -0.78
+  },
+  "AUX4": {
+   "module": "INT0 (RB0)",
+   "attendu_pas": 8750,
+   "mesure_pas": 8726,
+   "erreur_us": -4.8,
+   "erreur_pct_course_1000us": -0.48
+  },
+  "UART_bouclage_identique": true
+ },
+ "B_voies_decalees_sequentielles": {
+  "trames_envoyees": 5,
+  "STR": {
+   "module": "CCP1 (RC2)",
+   "attendu_pas": 7500,
+   "mesure_pas": 7500,
+   "erreur_us": 0.0,
+   "erreur_pct_course_1000us": 0.0
+  },
+  "THR": {
+   "module": "CCP2 (RC1)",
+   "attendu_pas": 5000,
+   "mesure_pas": 5000,
+   "erreur_us": 0.0,
+   "erreur_pct_course_1000us": 0.0
+  },
+  "AUX1": {
+   "module": "INT2 (RB2)",
+   "attendu_pas": 10000,
+   "mesure_pas": 10000,
+   "erreur_us": 0.0,
+   "erreur_pct_course_1000us": 0.0
+  },
+  "AUX2": {
+   "module": "INT1 (RB1)",
+   "attendu_pas": 6172,
+   "mesure_pas": 6172,
+   "erreur_us": 0.0,
+   "erreur_pct_course_1000us": 0.0
+  },
+  "AUX4": {
+   "module": "INT0 (RB0)",
+   "attendu_pas": 8750,
+   "mesure_pas": 8750,
+   "erreur_us": 0.0,
+   "erreur_pct_course_1000us": 0.0
+  },
+  "UART_bouclage_identique": true
+ },
+ "C_tout_simultane_1500us": {
+  "trames_envoyees": 6,
+  "STR": {
+   "module": "CCP1 (RC2)",
+   "attendu_pas": 7500,
+   "mesure_pas": 7500,
+   "erreur_us": 0.0,
+   "erreur_pct_course_1000us": 0.0
+  },
+  "THR": {
+   "module": "CCP2 (RC1)",
+   "attendu_pas": 7500,
+   "mesure_pas": 7500,
+   "erreur_us": 0.0,
+   "erreur_pct_course_1000us": 0.0
+  },
+  "AUX1": {
+   "module": "INT2 (RB2)",
+   "attendu_pas": 7500,
+   "mesure_pas": 7516,
+   "erreur_us": 3.2,
+   "erreur_pct_course_1000us": 0.32
+  },
+  "AUX2": {
+   "module": "INT1 (RB1)",
+   "attendu_pas": 7500,
+   "mesure_pas": 7512,
+   "erreur_us": 2.4,
+   "erreur_pct_course_1000us": 0.24
+  },
+  "AUX4": {
+   "module": "INT0 (RB0)",
+   "attendu_pas": 7500,
+   "mesure_pas": 7508,
+   "erreur_us": 1.6,
+   "erreur_pct_course_1000us": 0.16
+  },
+  "UART_bouclage_identique": true
+ }
+}

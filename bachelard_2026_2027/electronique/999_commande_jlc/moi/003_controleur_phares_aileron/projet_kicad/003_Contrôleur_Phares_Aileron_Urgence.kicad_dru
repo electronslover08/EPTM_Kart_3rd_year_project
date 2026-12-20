@@ -1,0 +1,60 @@
+(version 1)
+
+# Regles du projet kart EPTM (cartes 001 a 004), fabrication JLCPCB, version du 2026-12-16 (phase CORRECTION).
+# Base commune des 4 cartes : copie de audit_UNIFIE.kicad_dru (COORD\REGLES_UNIFIEES.md) avec
+#  - U04 trou-cuivre 0,35 mm (arbitrage A8, decision de Nathanael du 16.12) ;
+#  - U12/U13 reecrites : pastilles = A.memberOfFootprint('U3') ; pistes = A.intersectsFrontCourtyard('U3')
+#    (U3 en F.Cu ; utiliser intersectsBackCourtyard si U3 est en B.Cu).
+# Chaque valeur >= minimum JLCPCB correspondant. Priorite KiCad 10 : la derniere regle est evaluee en premier.
+
+(rule "U01 isolation 0,30 mm par defaut"
+  (constraint clearance (min 0.30mm)))
+
+(rule "U02 piste 0,381 mm minimum absolu"
+  (constraint track_width (min 0.381mm)))
+
+(rule "U03 cuivre-bord 0,5 mm"
+  (constraint edge_clearance (min 0.5mm)))
+
+(rule "U04 trou-cuivre 0,35 mm (>= JLC PTH 0,28)"
+  (constraint hole_clearance (min 0.35mm)))
+
+(rule "U05 trou-trou 0,50 mm (>= JLC pastilles 0,45)"
+  (constraint hole_to_hole (min 0.50mm)))
+
+(rule "U06 via 0,7/0,3 minimum, anneau 0,2"
+  (condition "A.Type == 'Via'")
+  (constraint via_diameter (min 0.7mm))
+  (constraint hole_size (min 0.3mm))
+  (constraint annular_width (min 0.2mm)))
+
+(rule "U07 anneau PTH 0,25 mm (= JLC recommande)"
+  (condition "A.Type == 'Pad' && A.Pad_Type == 'Through-hole'")
+  (constraint annular_width (min 0.25mm)))
+
+(rule "U08 serigraphie 0,15 mm des pastilles"
+  (condition "(A.Layer == 'F.SilkS' || A.Layer == 'B.SilkS') && B.Type == 'Pad'")
+  (constraint silk_clearance (min 0.15mm)))
+
+(rule "U09 texte serigraphie hauteur 1,0 trait 0,15"
+  (condition "A.Layer == 'F.SilkS' || A.Layer == 'B.SilkS'")
+  (constraint text_height (min 1.0mm))
+  (constraint text_thickness (min 0.15mm)))
+
+# U12 : pistes dont le trace touche le courtyard AVANT de U3 (FAIT du 16.12 : la piste peut etre en B.Cu).
+(rule "U12 pied du TQFP U3 : isolation pistes 0,25 mm"
+  (condition "A.Type == 'Track' && A.intersectsFrontCourtyard('U3')")
+  (constraint clearance (min 0.25mm)))
+
+(rule "U13 pastilles du TQFP U3 : isolation 0,24 mm"
+  (condition "(A.Type == 'Pad' && A.memberOfFootprint('U3')) || (B.Type == 'Pad' && B.memberOfFootprint('U3'))")
+  (constraint clearance (min 0.24mm)))
+
+# Places en dernier = evalues en premier : les classes de puissance priment sur les exceptions du TQFP.
+(rule "U10 isolation 0,40 mm classe Alim_1A"
+  (condition "A.NetClass == 'Alim_1A' || B.NetClass == 'Alim_1A'")
+  (constraint clearance (min 0.40mm)))
+
+(rule "U11 isolation 0,60 mm 48 V et charge LED"
+  (condition "A.NetClass == 'Alim_48V' || B.NetClass == 'Alim_48V' || A.NetClass == 'Charge_LED' || B.NetClass == 'Charge_LED'")
+  (constraint clearance (min 0.60mm)))

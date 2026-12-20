@@ -1,0 +1,2391 @@
+{
+  "board": "N:\\A_EPTM\\Professionel\\EPTM_Troisieme_annee\\Inf-Z_PROJET\\Conceptions \u00e9lectroniques\\001_Controlleur_PWM\\Projet KICAD 10.0\\001_Controlleur_PWM\\001_Controlleur_PWM.kicad_pcb",
+  "timestamp": "2026-12-10T09:54:56",
+  "total_violations": 82,
+  "violation_counts": {
+    "courtyards_overlap": 6,
+    "lib_footprint_mismatch": 1,
+    "silk_overlap": 51,
+    "silk_over_copper": 24
+  },
+  "severity_counts": {
+    "error": 6,
+    "warning": 76,
+    "info": 0
+  },
+  "category_counts": {
+    "violations": 82
+  },
+  "violations": [
+    {
+      "type": "courtyards_overlap",
+      "severity": "error",
+      "category": "violations",
+      "message": "Courtyards overlap",
+      "location": {
+        "x": 126.64,
+        "y": 95.0,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Empreinte J5",
+          "uuid": "5d4502d6-6865-4f89-986e-115a6c40206e",
+          "pos": {
+            "x": 126.64,
+            "y": 95.0
+          }
+        },
+        {
+          "description": "Empreinte J6",
+          "uuid": "c87bbbd3-76c2-45e9-aa3a-bf8f674e28a8",
+          "pos": {
+            "x": 126.64,
+            "y": 92.46
+          }
+        }
+      ]
+    },
+    {
+      "type": "courtyards_overlap",
+      "severity": "error",
+      "category": "violations",
+      "message": "Courtyards overlap",
+      "location": {
+        "x": 126.64,
+        "y": 95.0,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Empreinte J5",
+          "uuid": "5d4502d6-6865-4f89-986e-115a6c40206e",
+          "pos": {
+            "x": 126.64,
+            "y": 95.0
+          }
+        },
+        {
+          "description": "Empreinte J4",
+          "uuid": "dd383d06-1a1f-4787-8c43-5ebb92ce7211",
+          "pos": {
+            "x": 126.64,
+            "y": 97.54
+          }
+        }
+      ]
+    },
+    {
+      "type": "courtyards_overlap",
+      "severity": "error",
+      "category": "violations",
+      "message": "Courtyards overlap",
+      "location": {
+        "x": 126.64,
+        "y": 89.92,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Empreinte J7",
+          "uuid": "676724e3-fd7d-44fb-8aec-5b1fe090094c",
+          "pos": {
+            "x": 126.64,
+            "y": 89.92
+          }
+        },
+        {
+          "description": "Empreinte J6",
+          "uuid": "c87bbbd3-76c2-45e9-aa3a-bf8f674e28a8",
+          "pos": {
+            "x": 126.64,
+            "y": 92.46
+          }
+        }
+      ]
+    },
+    {
+      "type": "courtyards_overlap",
+      "severity": "error",
+      "category": "violations",
+      "message": "Courtyards overlap",
+      "location": {
+        "x": 126.64,
+        "y": 89.92,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Empreinte J7",
+          "uuid": "676724e3-fd7d-44fb-8aec-5b1fe090094c",
+          "pos": {
+            "x": 126.64,
+            "y": 89.92
+          }
+        },
+        {
+          "description": "Empreinte J8",
+          "uuid": "edfc1067-4a5c-41b4-ba03-dd2cf82c17cf",
+          "pos": {
+            "x": 126.64,
+            "y": 87.38
+          }
+        }
+      ]
+    },
+    {
+      "type": "courtyards_overlap",
+      "severity": "error",
+      "category": "violations",
+      "message": "Courtyards overlap",
+      "location": {
+        "x": 126.64,
+        "y": 102.62,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Empreinte J2",
+          "uuid": "bdc9fefa-9bf3-4049-b68d-70a9d26e9bf0",
+          "pos": {
+            "x": 126.64,
+            "y": 102.62
+          }
+        },
+        {
+          "description": "Empreinte J3",
+          "uuid": "f3ca515d-7f4f-43b8-9d8b-fddd0d4fbc06",
+          "pos": {
+            "x": 126.64,
+            "y": 100.08
+          }
+        }
+      ]
+    },
+    {
+      "type": "courtyards_overlap",
+      "severity": "error",
+      "category": "violations",
+      "message": "Courtyards overlap",
+      "location": {
+        "x": 126.64,
+        "y": 97.54,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Empreinte J4",
+          "uuid": "dd383d06-1a1f-4787-8c43-5ebb92ce7211",
+          "pos": {
+            "x": 126.64,
+            "y": 97.54
+          }
+        },
+        {
+          "description": "Empreinte J3",
+          "uuid": "f3ca515d-7f4f-43b8-9d8b-fddd0d4fbc06",
+          "pos": {
+            "x": 126.64,
+            "y": 100.08
+          }
+        }
+      ]
+    },
+    {
+      "type": "lib_footprint_mismatch",
+      "severity": "warning",
+      "category": "violations",
+      "message": "L\u2019empreinte 'LOGO_EPTM_15mm_s\u00e9rigraphie' ne correspond pas \u00e0 la copie en librairie '00_Misc'",
+      "location": {
+        "x": 147.1,
+        "y": 74.7,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Empreinte U4",
+          "uuid": "7e10f155-1eaa-49f1-b66c-f98c723f0acb",
+          "pos": {
+            "x": 147.1,
+            "y": 74.7
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 174.77,
+        "y": 97.84,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Champ r\u00e9f\u00e9rence de J9",
+          "uuid": "020cf79c-ff41-4e89-8c26-3bb171772829",
+          "pos": {
+            "x": 174.77,
+            "y": 97.84
+          }
+        },
+        {
+          "description": "Segment de F2 sur F.Silkscreen",
+          "uuid": "bb9f8f35-7f4a-4ffd-92f7-b694b9a8d304",
+          "pos": {
+            "x": 174.1,
+            "y": 99.3
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 125.37,
+        "y": 91.25,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Segment de J7 sur F.Silkscreen",
+          "uuid": "962717aa-5786-4828-a088-6c7692c187b3",
+          "pos": {
+            "x": 125.37,
+            "y": 91.25
+          }
+        },
+        {
+          "description": "Segment de J6 sur F.Silkscreen",
+          "uuid": "ba652d6a-7caf-4f87-bf27-598ce5077c05",
+          "pos": {
+            "x": 120.23,
+            "y": 91.13
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 125.37,
+        "y": 91.13,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Segment de J6 sur F.Silkscreen",
+          "uuid": "42e58117-8fe9-4b50-81aa-cf4396dd5850",
+          "pos": {
+            "x": 125.37,
+            "y": 91.13
+          }
+        },
+        {
+          "description": "Segment de J7 sur F.Silkscreen",
+          "uuid": "962717aa-5786-4828-a088-6c7692c187b3",
+          "pos": {
+            "x": 125.37,
+            "y": 91.25
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 125.37,
+        "y": 101.29,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Segment de J2 sur F.Silkscreen",
+          "uuid": "83a7396c-8d15-4290-8de2-9632e13191d4",
+          "pos": {
+            "x": 125.37,
+            "y": 101.29
+          }
+        },
+        {
+          "description": "Segment de J3 sur F.Silkscreen",
+          "uuid": "96d71ecb-7e0f-46cd-ba2b-11998c5e7d18",
+          "pos": {
+            "x": 125.37,
+            "y": 98.75
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 125.37,
+        "y": 101.29,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Segment de J2 sur F.Silkscreen",
+          "uuid": "83a7396c-8d15-4290-8de2-9632e13191d4",
+          "pos": {
+            "x": 125.37,
+            "y": 101.29
+          }
+        },
+        {
+          "description": "Segment de J3 sur F.Silkscreen",
+          "uuid": "b8dc99a6-953e-4ba3-80aa-dae90ac094bd",
+          "pos": {
+            "x": 125.37,
+            "y": 101.41
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 120.23,
+        "y": 98.75,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Segment de J3 sur F.Silkscreen",
+          "uuid": "8e5325d0-36af-4aa6-b173-a6ec1cb9c9ea",
+          "pos": {
+            "x": 120.23,
+            "y": 98.75
+          }
+        },
+        {
+          "description": "Segment de J2 sur F.Silkscreen",
+          "uuid": "94e90fd2-9b81-4cfa-99a2-43db2f4eb0be",
+          "pos": {
+            "x": 120.23,
+            "y": 101.29
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 120.23,
+        "y": 101.29,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Segment de J2 sur F.Silkscreen",
+          "uuid": "94e90fd2-9b81-4cfa-99a2-43db2f4eb0be",
+          "pos": {
+            "x": 120.23,
+            "y": 101.29
+          }
+        },
+        {
+          "description": "Segment de J3 sur F.Silkscreen",
+          "uuid": "b8dc99a6-953e-4ba3-80aa-dae90ac094bd",
+          "pos": {
+            "x": 125.37,
+            "y": 101.41
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 125.37,
+        "y": 101.29,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Segment de J2 sur F.Silkscreen",
+          "uuid": "1f85fe08-c8d4-48df-b2b1-799d487e9724",
+          "pos": {
+            "x": 125.37,
+            "y": 101.29
+          }
+        },
+        {
+          "description": "Segment de J3 sur F.Silkscreen",
+          "uuid": "8e5325d0-36af-4aa6-b173-a6ec1cb9c9ea",
+          "pos": {
+            "x": 120.23,
+            "y": 98.75
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 125.37,
+        "y": 98.87,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Segment de J4 sur F.Silkscreen",
+          "uuid": "20699831-7a16-4461-970a-2dc6261c6973",
+          "pos": {
+            "x": 125.37,
+            "y": 98.87
+          }
+        },
+        {
+          "description": "Segment de J3 sur F.Silkscreen",
+          "uuid": "8e5325d0-36af-4aa6-b173-a6ec1cb9c9ea",
+          "pos": {
+            "x": 120.23,
+            "y": 98.75
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 120.23,
+        "y": 98.75,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Segment de J3 sur F.Silkscreen",
+          "uuid": "8e5325d0-36af-4aa6-b173-a6ec1cb9c9ea",
+          "pos": {
+            "x": 120.23,
+            "y": 98.75
+          }
+        },
+        {
+          "description": "Segment de J4 sur F.Silkscreen",
+          "uuid": "e3bb5f03-d583-4a76-a40b-61f270a26d0e",
+          "pos": {
+            "x": 120.23,
+            "y": 96.21
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 125.37,
+        "y": 101.29,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Segment de J2 sur F.Silkscreen",
+          "uuid": "1f85fe08-c8d4-48df-b2b1-799d487e9724",
+          "pos": {
+            "x": 125.37,
+            "y": 101.29
+          }
+        },
+        {
+          "description": "Segment de J3 sur F.Silkscreen",
+          "uuid": "96d71ecb-7e0f-46cd-ba2b-11998c5e7d18",
+          "pos": {
+            "x": 125.37,
+            "y": 98.75
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 125.37,
+        "y": 96.21,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Segment de J4 sur F.Silkscreen",
+          "uuid": "68ada886-cdde-4c1d-b0a7-999e866b2a5a",
+          "pos": {
+            "x": 125.37,
+            "y": 96.21
+          }
+        },
+        {
+          "description": "Segment de J3 sur F.Silkscreen",
+          "uuid": "96d71ecb-7e0f-46cd-ba2b-11998c5e7d18",
+          "pos": {
+            "x": 125.37,
+            "y": 98.75
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 125.37,
+        "y": 98.87,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Segment de J4 sur F.Silkscreen",
+          "uuid": "20699831-7a16-4461-970a-2dc6261c6973",
+          "pos": {
+            "x": 125.37,
+            "y": 98.87
+          }
+        },
+        {
+          "description": "Segment de J3 sur F.Silkscreen",
+          "uuid": "96d71ecb-7e0f-46cd-ba2b-11998c5e7d18",
+          "pos": {
+            "x": 125.37,
+            "y": 98.75
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 135.84,
+        "y": 82.93,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Champ r\u00e9f\u00e9rence de J1",
+          "uuid": "66536c09-bc37-4475-b354-662333151e9a",
+          "pos": {
+            "x": 135.84,
+            "y": 82.93
+          }
+        },
+        {
+          "description": "Rectangle sur F.Silkscreen",
+          "uuid": "ce33f6d8-84b5-4dcf-a2dd-3b6f04785e2c",
+          "pos": {
+            "x": 115.2,
+            "y": 82.9
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 125.37,
+        "y": 88.59,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Segment de J7 sur F.Silkscreen",
+          "uuid": "75998b6b-2f25-4593-b0bd-634f08eac60d",
+          "pos": {
+            "x": 125.37,
+            "y": 88.59
+          }
+        },
+        {
+          "description": "Segment de J8 sur F.Silkscreen",
+          "uuid": "cd7b829f-06b2-4961-aef2-f77ae62d8955",
+          "pos": {
+            "x": 125.37,
+            "y": 86.05
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 125.37,
+        "y": 88.59,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Segment de J7 sur F.Silkscreen",
+          "uuid": "8b6d6002-b85c-4686-b3a8-b6ac81645c63",
+          "pos": {
+            "x": 125.37,
+            "y": 88.59
+          }
+        },
+        {
+          "description": "Segment de J8 sur F.Silkscreen",
+          "uuid": "cd7b829f-06b2-4961-aef2-f77ae62d8955",
+          "pos": {
+            "x": 125.37,
+            "y": 86.05
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 120.23,
+        "y": 86.05,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Segment de J8 sur F.Silkscreen",
+          "uuid": "6f20ebf5-35a3-4b5e-bcbf-6bf1aaee8de7",
+          "pos": {
+            "x": 120.23,
+            "y": 86.05
+          }
+        },
+        {
+          "description": "Segment de J7 sur F.Silkscreen",
+          "uuid": "75998b6b-2f25-4593-b0bd-634f08eac60d",
+          "pos": {
+            "x": 125.37,
+            "y": 88.59
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 120.23,
+        "y": 86.05,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Segment de J8 sur F.Silkscreen",
+          "uuid": "6f20ebf5-35a3-4b5e-bcbf-6bf1aaee8de7",
+          "pos": {
+            "x": 120.23,
+            "y": 86.05
+          }
+        },
+        {
+          "description": "Segment de J7 sur F.Silkscreen",
+          "uuid": "cd3ab705-59f7-4932-8fba-6392336e5940",
+          "pos": {
+            "x": 120.23,
+            "y": 88.59
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 125.37,
+        "y": 93.79,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Segment de J6 sur F.Silkscreen",
+          "uuid": "0a6a47c5-bd48-48dc-ab22-03bf4f3e50c6",
+          "pos": {
+            "x": 125.37,
+            "y": 93.79
+          }
+        },
+        {
+          "description": "Segment de J5 sur F.Silkscreen",
+          "uuid": "576afe40-e135-4f9a-988d-ff845402dd51",
+          "pos": {
+            "x": 120.23,
+            "y": 93.67
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 120.23,
+        "y": 93.67,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Segment de J5 sur F.Silkscreen",
+          "uuid": "576afe40-e135-4f9a-988d-ff845402dd51",
+          "pos": {
+            "x": 120.23,
+            "y": 93.67
+          }
+        },
+        {
+          "description": "Segment de J4 sur F.Silkscreen",
+          "uuid": "7d03d5a1-d4ae-41e0-b44a-ef4f17ed0f03",
+          "pos": {
+            "x": 125.37,
+            "y": 96.21
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 120.23,
+        "y": 93.67,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Segment de J5 sur F.Silkscreen",
+          "uuid": "576afe40-e135-4f9a-988d-ff845402dd51",
+          "pos": {
+            "x": 120.23,
+            "y": 93.67
+          }
+        },
+        {
+          "description": "Segment de J6 sur F.Silkscreen",
+          "uuid": "ba652d6a-7caf-4f87-bf27-598ce5077c05",
+          "pos": {
+            "x": 120.23,
+            "y": 91.13
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 120.23,
+        "y": 93.67,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Segment de J5 sur F.Silkscreen",
+          "uuid": "576afe40-e135-4f9a-988d-ff845402dd51",
+          "pos": {
+            "x": 120.23,
+            "y": 93.67
+          }
+        },
+        {
+          "description": "Segment de J4 sur F.Silkscreen",
+          "uuid": "e3bb5f03-d583-4a76-a40b-61f270a26d0e",
+          "pos": {
+            "x": 120.23,
+            "y": 96.21
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 125.37,
+        "y": 93.67,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Segment de J5 sur F.Silkscreen",
+          "uuid": "1270acad-7d1d-4313-b40b-554065672053",
+          "pos": {
+            "x": 125.37,
+            "y": 93.67
+          }
+        },
+        {
+          "description": "Segment de J6 sur F.Silkscreen",
+          "uuid": "ba652d6a-7caf-4f87-bf27-598ce5077c05",
+          "pos": {
+            "x": 120.23,
+            "y": 91.13
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 125.37,
+        "y": 93.67,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Segment de J5 sur F.Silkscreen",
+          "uuid": "1270acad-7d1d-4313-b40b-554065672053",
+          "pos": {
+            "x": 125.37,
+            "y": 93.67
+          }
+        },
+        {
+          "description": "Segment de J6 sur F.Silkscreen",
+          "uuid": "42e58117-8fe9-4b50-81aa-cf4396dd5850",
+          "pos": {
+            "x": 125.37,
+            "y": 91.13
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 125.37,
+        "y": 96.21,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Segment de J4 sur F.Silkscreen",
+          "uuid": "68ada886-cdde-4c1d-b0a7-999e866b2a5a",
+          "pos": {
+            "x": 125.37,
+            "y": 96.21
+          }
+        },
+        {
+          "description": "Segment de J5 sur F.Silkscreen",
+          "uuid": "aa0d75bc-0262-4d6d-aa71-4ef0c760b884",
+          "pos": {
+            "x": 125.37,
+            "y": 96.33
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 125.37,
+        "y": 96.33,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Segment de J5 sur F.Silkscreen",
+          "uuid": "aa0d75bc-0262-4d6d-aa71-4ef0c760b884",
+          "pos": {
+            "x": 125.37,
+            "y": 96.33
+          }
+        },
+        {
+          "description": "Segment de J4 sur F.Silkscreen",
+          "uuid": "e3bb5f03-d583-4a76-a40b-61f270a26d0e",
+          "pos": {
+            "x": 120.23,
+            "y": 96.21
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 125.37,
+        "y": 93.79,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Segment de J6 sur F.Silkscreen",
+          "uuid": "0a6a47c5-bd48-48dc-ab22-03bf4f3e50c6",
+          "pos": {
+            "x": 125.37,
+            "y": 93.79
+          }
+        },
+        {
+          "description": "Segment de J5 sur F.Silkscreen",
+          "uuid": "f3055b98-da4a-402c-8db2-274fcf191a94",
+          "pos": {
+            "x": 125.37,
+            "y": 93.67
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 125.37,
+        "y": 96.21,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Segment de J4 sur F.Silkscreen",
+          "uuid": "7d03d5a1-d4ae-41e0-b44a-ef4f17ed0f03",
+          "pos": {
+            "x": 125.37,
+            "y": 96.21
+          }
+        },
+        {
+          "description": "Segment de J5 sur F.Silkscreen",
+          "uuid": "f3055b98-da4a-402c-8db2-274fcf191a94",
+          "pos": {
+            "x": 125.37,
+            "y": 93.67
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 125.37,
+        "y": 91.13,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Segment de J6 sur F.Silkscreen",
+          "uuid": "2a9a1af4-ce76-4b8a-9fc6-80932bec7550",
+          "pos": {
+            "x": 125.37,
+            "y": 91.13
+          }
+        },
+        {
+          "description": "Segment de J7 sur F.Silkscreen",
+          "uuid": "8b6d6002-b85c-4686-b3a8-b6ac81645c63",
+          "pos": {
+            "x": 125.37,
+            "y": 88.59
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 125.37,
+        "y": 91.13,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Segment de J6 sur F.Silkscreen",
+          "uuid": "42e58117-8fe9-4b50-81aa-cf4396dd5850",
+          "pos": {
+            "x": 125.37,
+            "y": 91.13
+          }
+        },
+        {
+          "description": "Segment de J7 sur F.Silkscreen",
+          "uuid": "8b6d6002-b85c-4686-b3a8-b6ac81645c63",
+          "pos": {
+            "x": 125.37,
+            "y": 88.59
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 125.37,
+        "y": 88.71,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Segment de J8 sur F.Silkscreen",
+          "uuid": "44b9fbbe-a8ab-4675-83d9-42b9bb1d371c",
+          "pos": {
+            "x": 125.37,
+            "y": 88.71
+          }
+        },
+        {
+          "description": "Segment de J7 sur F.Silkscreen",
+          "uuid": "8b6d6002-b85c-4686-b3a8-b6ac81645c63",
+          "pos": {
+            "x": 125.37,
+            "y": 88.59
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 120.23,
+        "y": 91.13,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Segment de J6 sur F.Silkscreen",
+          "uuid": "ba652d6a-7caf-4f87-bf27-598ce5077c05",
+          "pos": {
+            "x": 120.23,
+            "y": 91.13
+          }
+        },
+        {
+          "description": "Segment de J7 sur F.Silkscreen",
+          "uuid": "cd3ab705-59f7-4932-8fba-6392336e5940",
+          "pos": {
+            "x": 120.23,
+            "y": 88.59
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 125.37,
+        "y": 91.13,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Segment de J6 sur F.Silkscreen",
+          "uuid": "2a9a1af4-ce76-4b8a-9fc6-80932bec7550",
+          "pos": {
+            "x": 125.37,
+            "y": 91.13
+          }
+        },
+        {
+          "description": "Segment de J7 sur F.Silkscreen",
+          "uuid": "cd3ab705-59f7-4932-8fba-6392336e5940",
+          "pos": {
+            "x": 120.23,
+            "y": 88.59
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 125.37,
+        "y": 91.13,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Segment de J6 sur F.Silkscreen",
+          "uuid": "42e58117-8fe9-4b50-81aa-cf4396dd5850",
+          "pos": {
+            "x": 125.37,
+            "y": 91.13
+          }
+        },
+        {
+          "description": "Segment de J5 sur F.Silkscreen",
+          "uuid": "f3055b98-da4a-402c-8db2-274fcf191a94",
+          "pos": {
+            "x": 125.37,
+            "y": 93.67
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 125.37,
+        "y": 88.71,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Segment de J8 sur F.Silkscreen",
+          "uuid": "44b9fbbe-a8ab-4675-83d9-42b9bb1d371c",
+          "pos": {
+            "x": 125.37,
+            "y": 88.71
+          }
+        },
+        {
+          "description": "Segment de J7 sur F.Silkscreen",
+          "uuid": "cd3ab705-59f7-4932-8fba-6392336e5940",
+          "pos": {
+            "x": 120.23,
+            "y": 88.59
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 125.37,
+        "y": 96.21,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Segment de J4 sur F.Silkscreen",
+          "uuid": "68ada886-cdde-4c1d-b0a7-999e866b2a5a",
+          "pos": {
+            "x": 125.37,
+            "y": 96.21
+          }
+        },
+        {
+          "description": "Segment de J5 sur F.Silkscreen",
+          "uuid": "f3055b98-da4a-402c-8db2-274fcf191a94",
+          "pos": {
+            "x": 125.37,
+            "y": 93.67
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 125.37,
+        "y": 96.21,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Segment de J4 sur F.Silkscreen",
+          "uuid": "68ada886-cdde-4c1d-b0a7-999e866b2a5a",
+          "pos": {
+            "x": 125.37,
+            "y": 96.21
+          }
+        },
+        {
+          "description": "Segment de J3 sur F.Silkscreen",
+          "uuid": "cc6d860d-0c16-41af-97c6-ee27ba7ff585",
+          "pos": {
+            "x": 125.37,
+            "y": 98.75
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 125.37,
+        "y": 98.75,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Segment de J3 sur F.Silkscreen",
+          "uuid": "cc6d860d-0c16-41af-97c6-ee27ba7ff585",
+          "pos": {
+            "x": 125.37,
+            "y": 98.75
+          }
+        },
+        {
+          "description": "Segment de J4 sur F.Silkscreen",
+          "uuid": "e3bb5f03-d583-4a76-a40b-61f270a26d0e",
+          "pos": {
+            "x": 120.23,
+            "y": 96.21
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 158.04,
+        "y": 104.99,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Segment de Y1 sur B.Silkscreen",
+          "uuid": "b3dec534-e26a-4f96-8a6c-9b72fb9ec7d1",
+          "pos": {
+            "x": 158.04,
+            "y": 104.99
+          }
+        },
+        {
+          "description": "Champ r\u00e9f\u00e9rence de C1",
+          "uuid": "cf3417f1-2b03-4cb4-a08f-4c3d0522cf81",
+          "pos": {
+            "x": 171.0,
+            "y": 104.83
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 162.6,
+        "y": 104.68,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Champ r\u00e9f\u00e9rence de C4",
+          "uuid": "6d3358ec-e602-4e5f-b458-17176eb82070",
+          "pos": {
+            "x": 162.6,
+            "y": 104.68
+          }
+        },
+        {
+          "description": "Segment de Y1 sur B.Silkscreen",
+          "uuid": "b3dec534-e26a-4f96-8a6c-9b72fb9ec7d1",
+          "pos": {
+            "x": 158.04,
+            "y": 104.99
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 164.0,
+        "y": 104.05,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Champ r\u00e9f\u00e9rence de Y1",
+          "uuid": "25c6c417-c24d-4772-a51d-a027b346d0d4",
+          "pos": {
+            "x": 164.0,
+            "y": 104.05
+          }
+        },
+        {
+          "description": "Champ r\u00e9f\u00e9rence de C4",
+          "uuid": "6d3358ec-e602-4e5f-b458-17176eb82070",
+          "pos": {
+            "x": 162.6,
+            "y": 104.68
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 148.15,
+        "y": 90.25,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Champ r\u00e9f\u00e9rence de R8",
+          "uuid": "2beb50d8-84af-48d2-8147-26ad3bcd8e04",
+          "pos": {
+            "x": 148.15,
+            "y": 90.25
+          }
+        },
+        {
+          "description": "Segment de U2 sur B.Silkscreen",
+          "uuid": "f35e2095-a61a-4f63-b250-b79df11820a1",
+          "pos": {
+            "x": 144.8791,
+            "y": 90.1711
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 149.97815,
+        "y": 89.2186,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Texte empreinte de U2 (*)",
+          "uuid": "650e2abf-2b02-4bc9-bebd-e84c1133be92",
+          "pos": {
+            "x": 149.97815,
+            "y": 89.2186
+          }
+        },
+        {
+          "description": "Texte empreinte de U2 (*)",
+          "uuid": "da4bfd37-5cd3-449a-afde-e4ac4beb73f2",
+          "pos": {
+            "x": 149.97815,
+            "y": 89.2186
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 134.665,
+        "y": 94.627064,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Segment de R11 sur B.Silkscreen",
+          "uuid": "6bd01c69-bf96-4f1a-af0c-f0c32c88ff99",
+          "pos": {
+            "x": 134.665,
+            "y": 94.627064
+          }
+        },
+        {
+          "description": "Champ r\u00e9f\u00e9rence de R12",
+          "uuid": "85b2fe5f-ad50-4f95-9f84-35725b827435",
+          "pos": {
+            "x": 135.05,
+            "y": 94.4
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 146.6,
+        "y": 84.25,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Champ r\u00e9f\u00e9rence de R19",
+          "uuid": "3891c84a-bc59-43e7-9253-cfa5da5a40a2",
+          "pos": {
+            "x": 146.6,
+            "y": 84.25
+          }
+        },
+        {
+          "description": "Segment de R21 sur B.Silkscreen",
+          "uuid": "d6d5bd22-6b1d-4fae-9e66-e3b7325f5f54",
+          "pos": {
+            "x": 146.372936,
+            "y": 84.665
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 132.665,
+        "y": 94.627064,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Segment de R12 sur B.Silkscreen",
+          "uuid": "2293d96e-61a1-40aa-9d4a-c0a4b22a2032",
+          "pos": {
+            "x": 132.665,
+            "y": 94.627064
+          }
+        },
+        {
+          "description": "Champ r\u00e9f\u00e9rence de R13",
+          "uuid": "343baeb7-f8ad-4d76-bf0a-cff8e6cffa41",
+          "pos": {
+            "x": 133.05,
+            "y": 94.4
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 136.665,
+        "y": 94.627064,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Segment de R10 sur B.Silkscreen",
+          "uuid": "7917ec70-dd4b-4772-a862-bcadb7788439",
+          "pos": {
+            "x": 136.665,
+            "y": 94.627064
+          }
+        },
+        {
+          "description": "Champ r\u00e9f\u00e9rence de R11",
+          "uuid": "b717c9b7-7a8f-4063-8d69-7f20bce63ea0",
+          "pos": {
+            "x": 137.05,
+            "y": 94.4
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 146.861252,
+        "y": 110.065,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Segment de C7 sur B.Silkscreen",
+          "uuid": "245c305a-368e-4169-9add-56acf05bcafd",
+          "pos": {
+            "x": 146.861252,
+            "y": 110.065
+          }
+        },
+        {
+          "description": "Champ r\u00e9f\u00e9rence de R16",
+          "uuid": "6c0e7356-7ca0-4237-8378-e8d3ca09fd36",
+          "pos": {
+            "x": 147.4,
+            "y": 109.65
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 146.6,
+        "y": 109.12,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Champ r\u00e9f\u00e9rence de C7",
+          "uuid": "32d98f82-4d24-4ee7-97f2-4eb9fa056311",
+          "pos": {
+            "x": 146.6,
+            "y": 109.12
+          }
+        },
+        {
+          "description": "Champ r\u00e9f\u00e9rence de R16",
+          "uuid": "6c0e7356-7ca0-4237-8378-e8d3ca09fd36",
+          "pos": {
+            "x": 147.4,
+            "y": 109.65
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 146.6,
+        "y": 109.12,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Champ r\u00e9f\u00e9rence de C7",
+          "uuid": "32d98f82-4d24-4ee7-97f2-4eb9fa056311",
+          "pos": {
+            "x": 146.6,
+            "y": 109.12
+          }
+        },
+        {
+          "description": "Segment de R16 sur B.Silkscreen",
+          "uuid": "e3f18e57-8cab-4c6f-b354-c1f136532f90",
+          "pos": {
+            "x": 147.172936,
+            "y": 108.735
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 147.172936,
+        "y": 107.265,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Segment de R16 sur B.Silkscreen",
+          "uuid": "47d32dc9-c617-45ad-8605-658bad1b84f4",
+          "pos": {
+            "x": 147.172936,
+            "y": 107.265
+          }
+        },
+        {
+          "description": "Champ r\u00e9f\u00e9rence de R17",
+          "uuid": "ae8919b4-5640-4cf7-a926-b83604162d69",
+          "pos": {
+            "x": 147.4,
+            "y": 107.45
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_over_copper",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clipped by solder mask",
+      "location": {
+        "x": 184.45,
+        "y": 104.8,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Champ r\u00e9f\u00e9rence de R4",
+          "uuid": "bad5c9fb-5329-479b-94b6-3eceea0d4ae9",
+          "pos": {
+            "x": 184.45,
+            "y": 104.8
+          }
+        },
+        {
+          "description": "Pad m\u00e9tallis\u00e9 1 [RS485_B] de TP5",
+          "uuid": "35e788bc-884f-456e-b637-53a8c31e2077",
+          "pos": {
+            "x": 185.25,
+            "y": 103.75
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_over_copper",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clipped by solder mask",
+      "location": {
+        "x": 164.0,
+        "y": 104.05,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Champ r\u00e9f\u00e9rence de Y1",
+          "uuid": "25c6c417-c24d-4772-a51d-a027b346d0d4",
+          "pos": {
+            "x": 164.0,
+            "y": 104.05
+          }
+        },
+        {
+          "description": "Pad 2 [GND] de C4 sur B.Cu",
+          "uuid": "a5d1ce7b-7d7f-4dd8-a343-4b4d398a7d45",
+          "pos": {
+            "x": 163.6375,
+            "y": 103.0
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_over_copper",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clipped by solder mask",
+      "location": {
+        "x": 178.25,
+        "y": 104.8,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Champ r\u00e9f\u00e9rence de R3",
+          "uuid": "65a2c1ac-4f96-4693-9adc-4fe817e91baf",
+          "pos": {
+            "x": 178.25,
+            "y": 104.8
+          }
+        },
+        {
+          "description": "Pad 1 [RS485_B] de R5 sur B.Cu",
+          "uuid": "4ebd6c5a-e55f-4c30-9aa6-e05c0adb3ec6",
+          "pos": {
+            "x": 178.7,
+            "y": 103.4
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_over_copper",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clipped by solder mask",
+      "location": {
+        "x": 156.1625,
+        "y": 116.9975,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Segment de C6 sur B.Silkscreen",
+          "uuid": "9dd0c087-a2fd-4b3f-9aff-26c08718f350",
+          "pos": {
+            "x": 156.1625,
+            "y": 116.9975
+          }
+        },
+        {
+          "description": "Pad m\u00e9tallis\u00e9 1 [+12V] de F1",
+          "uuid": "b4c3678b-4c59-4ee7-aa70-c8b5d84accc3",
+          "pos": {
+            "x": 155.0,
+            "y": 117.2
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_over_copper",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clipped by solder mask",
+      "location": {
+        "x": 149.52,
+        "y": 87.2,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Champ r\u00e9f\u00e9rence de C8",
+          "uuid": "86d6ab4b-01b4-4f0a-af42-18103164fc6c",
+          "pos": {
+            "x": 149.52,
+            "y": 87.2
+          }
+        },
+        {
+          "description": "Pad 2 [GND] de R8 sur B.Cu",
+          "uuid": "94908a19-dc66-4fed-8f09-55ae3773c1eb",
+          "pos": {
+            "x": 149.15,
+            "y": 88.6
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_over_copper",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clipped by solder mask",
+      "location": {
+        "x": 149.97815,
+        "y": 89.2186,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Texte empreinte de U2 (*)",
+          "uuid": "da4bfd37-5cd3-449a-afde-e4ac4beb73f2",
+          "pos": {
+            "x": 149.97815,
+            "y": 89.2186
+          }
+        },
+        {
+          "description": "Pad 2 [GND] de R8 sur B.Cu",
+          "uuid": "94908a19-dc66-4fed-8f09-55ae3773c1eb",
+          "pos": {
+            "x": 149.15,
+            "y": 88.6
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_over_copper",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clipped by solder mask",
+      "location": {
+        "x": 149.97815,
+        "y": 89.2186,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Texte empreinte de U2 (*)",
+          "uuid": "650e2abf-2b02-4bc9-bebd-e84c1133be92",
+          "pos": {
+            "x": 149.97815,
+            "y": 89.2186
+          }
+        },
+        {
+          "description": "Pad 2 [GND] de R8 sur B.Cu",
+          "uuid": "94908a19-dc66-4fed-8f09-55ae3773c1eb",
+          "pos": {
+            "x": 149.15,
+            "y": 88.6
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_over_copper",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clipped by solder mask",
+      "location": {
+        "x": 146.6,
+        "y": 84.25,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Champ r\u00e9f\u00e9rence de R19",
+          "uuid": "3891c84a-bc59-43e7-9253-cfa5da5a40a2",
+          "pos": {
+            "x": 146.6,
+            "y": 84.25
+          }
+        },
+        {
+          "description": "Pad 2 [AUX4] de R21 sur B.Cu",
+          "uuid": "e0298ad5-5487-4e3f-b8bd-0b3e23ec163f",
+          "pos": {
+            "x": 147.6,
+            "y": 85.4
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_over_copper",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clipped by solder mask",
+      "location": {
+        "x": 135.05,
+        "y": 94.4,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Champ r\u00e9f\u00e9rence de R12",
+          "uuid": "85b2fe5f-ad50-4f95-9f84-35725b827435",
+          "pos": {
+            "x": 135.05,
+            "y": 94.4
+          }
+        },
+        {
+          "description": "Pad 2 [GND] de R11 sur B.Cu",
+          "uuid": "d644d80b-90bd-4b14-ae40-4cf0578842b9",
+          "pos": {
+            "x": 135.4,
+            "y": 93.4
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_over_copper",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clipped by solder mask",
+      "location": {
+        "x": 133.05,
+        "y": 94.4,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Champ r\u00e9f\u00e9rence de R13",
+          "uuid": "343baeb7-f8ad-4d76-bf0a-cff8e6cffa41",
+          "pos": {
+            "x": 133.05,
+            "y": 94.4
+          }
+        },
+        {
+          "description": "Pad 2 [GND] de R12 sur B.Cu",
+          "uuid": "3697abf2-6675-4b6e-a171-fb3e03aa81f5",
+          "pos": {
+            "x": 133.4,
+            "y": 93.4
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_over_copper",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clipped by solder mask",
+      "location": {
+        "x": 146.6,
+        "y": 84.25,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Champ r\u00e9f\u00e9rence de R19",
+          "uuid": "3891c84a-bc59-43e7-9253-cfa5da5a40a2",
+          "pos": {
+            "x": 146.6,
+            "y": 84.25
+          }
+        },
+        {
+          "description": "Pad 1 [Net-(U1-Y5)] de R21 sur B.Cu",
+          "uuid": "269d4d8c-f87e-4813-a0d6-0a25c5f7e035",
+          "pos": {
+            "x": 145.6,
+            "y": 85.4
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_over_copper",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clipped by solder mask",
+      "location": {
+        "x": 135.05,
+        "y": 94.4,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Champ r\u00e9f\u00e9rence de R12",
+          "uuid": "85b2fe5f-ad50-4f95-9f84-35725b827435",
+          "pos": {
+            "x": 135.05,
+            "y": 94.4
+          }
+        },
+        {
+          "description": "Pad 1 [Net-(J5-Pin_1)] de R11 sur B.Cu",
+          "uuid": "a84fe9e0-51a7-4b68-905c-9a22d674330e",
+          "pos": {
+            "x": 135.4,
+            "y": 95.4
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_over_copper",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clipped by solder mask",
+      "location": {
+        "x": 133.05,
+        "y": 94.4,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Champ r\u00e9f\u00e9rence de R13",
+          "uuid": "343baeb7-f8ad-4d76-bf0a-cff8e6cffa41",
+          "pos": {
+            "x": 133.05,
+            "y": 94.4
+          }
+        },
+        {
+          "description": "Pad 1 [Net-(J6-Pin_1)] de R12 sur B.Cu",
+          "uuid": "ca97a592-e841-40eb-b9fa-a0668b9e1fc3",
+          "pos": {
+            "x": 133.4,
+            "y": 95.4
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_over_copper",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clipped by solder mask",
+      "location": {
+        "x": 132.05,
+        "y": 101.0,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Champ r\u00e9f\u00e9rence de R14",
+          "uuid": "84afdefe-2115-440f-b78d-0cea2f8944b9",
+          "pos": {
+            "x": 132.05,
+            "y": 101.0
+          }
+        },
+        {
+          "description": "Pad 8 [GND] de U1 sur B.Cu",
+          "uuid": "58749f3f-7a3a-49a5-a471-755c4835cd04",
+          "pos": {
+            "x": 133.35,
+            "y": 101.425
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_over_copper",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clipped by solder mask",
+      "location": {
+        "x": 132.05,
+        "y": 101.0,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Champ r\u00e9f\u00e9rence de R14",
+          "uuid": "84afdefe-2115-440f-b78d-0cea2f8944b9",
+          "pos": {
+            "x": 132.05,
+            "y": 101.0
+          }
+        },
+        {
+          "description": "Pad 9 [GND] de U1 sur B.Cu",
+          "uuid": "5d107430-9049-4a14-8034-4381a55f13b9",
+          "pos": {
+            "x": 133.35,
+            "y": 100.155
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_over_copper",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clipped by solder mask",
+      "location": {
+        "x": 137.05,
+        "y": 94.4,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Champ r\u00e9f\u00e9rence de R11",
+          "uuid": "b717c9b7-7a8f-4063-8d69-7f20bce63ea0",
+          "pos": {
+            "x": 137.05,
+            "y": 94.4
+          }
+        },
+        {
+          "description": "Pad 1 [Net-(J4-Pin_1)] de R10 sur B.Cu",
+          "uuid": "8892f685-3f73-439e-9837-305d62aefa3b",
+          "pos": {
+            "x": 137.4,
+            "y": 95.4
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_over_copper",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clipped by solder mask",
+      "location": {
+        "x": 143.78,
+        "y": 90.6,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Champ r\u00e9f\u00e9rence de C5",
+          "uuid": "b5082fe2-df18-40c0-9d40-c3721680dd0a",
+          "pos": {
+            "x": 143.78,
+            "y": 90.6
+          }
+        },
+        {
+          "description": "Pad 8 [VDD] de U2 sur B.Cu",
+          "uuid": "64f8e725-d006-4e00-96a3-ab6211136996",
+          "pos": {
+            "x": 144.27585,
+            "y": 90.895
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_over_copper",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clipped by solder mask",
+      "location": {
+        "x": 137.05,
+        "y": 94.4,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Champ r\u00e9f\u00e9rence de R11",
+          "uuid": "b717c9b7-7a8f-4063-8d69-7f20bce63ea0",
+          "pos": {
+            "x": 137.05,
+            "y": 94.4
+          }
+        },
+        {
+          "description": "Pad 2 [GND] de R10 sur B.Cu",
+          "uuid": "97aebf92-ce28-46a5-8058-2f8a92dba6be",
+          "pos": {
+            "x": 137.4,
+            "y": 93.4
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_over_copper",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clipped by solder mask",
+      "location": {
+        "x": 134.14,
+        "y": 111.11,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Segment de U1 sur B.Silkscreen",
+          "uuid": "6cddc23b-fb4c-434e-95c9-bb7a9fb79593",
+          "pos": {
+            "x": 134.14,
+            "y": 111.11
+          }
+        },
+        {
+          "description": "Pad m\u00e9tallis\u00e9 2 [+12V_LOC] de F1",
+          "uuid": "1d349e28-617a-4e49-8685-3bd6c785b2bb",
+          "pos": {
+            "x": 140.0,
+            "y": 112.2
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_over_copper",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clipped by solder mask",
+      "location": {
+        "x": 147.4,
+        "y": 109.65,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Champ r\u00e9f\u00e9rence de R16",
+          "uuid": "6c0e7356-7ca0-4237-8378-e8d3ca09fd36",
+          "pos": {
+            "x": 147.4,
+            "y": 109.65
+          }
+        },
+        {
+          "description": "Pad 1 [VDD] de C7 sur B.Cu",
+          "uuid": "d053a380-248c-45a7-abfe-84fbe5d76008",
+          "pos": {
+            "x": 147.6375,
+            "y": 110.8
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_over_copper",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clipped by solder mask",
+      "location": {
+        "x": 146.6,
+        "y": 109.12,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Champ r\u00e9f\u00e9rence de C7",
+          "uuid": "32d98f82-4d24-4ee7-97f2-4eb9fa056311",
+          "pos": {
+            "x": 146.6,
+            "y": 109.12
+          }
+        },
+        {
+          "description": "Pad 1 [Net-(U1-Y0)] de R16 sur B.Cu",
+          "uuid": "2c464b74-38a1-4bca-8776-f7572eb5f57c",
+          "pos": {
+            "x": 146.4,
+            "y": 108.0
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_over_copper",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clipped by solder mask",
+      "location": {
+        "x": 147.4,
+        "y": 107.45,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Champ r\u00e9f\u00e9rence de R17",
+          "uuid": "ae8919b4-5640-4cf7-a926-b83604162d69",
+          "pos": {
+            "x": 147.4,
+            "y": 107.45
+          }
+        },
+        {
+          "description": "Pad 2 [STR] de R16 sur B.Cu",
+          "uuid": "72ca5fe0-881a-4ac5-ae24-7ebfc0c23cf5",
+          "pos": {
+            "x": 148.4,
+            "y": 108.0
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_over_copper",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clipped by solder mask",
+      "location": {
+        "x": 147.4,
+        "y": 107.45,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Champ r\u00e9f\u00e9rence de R17",
+          "uuid": "ae8919b4-5640-4cf7-a926-b83604162d69",
+          "pos": {
+            "x": 147.4,
+            "y": 107.45
+          }
+        },
+        {
+          "description": "Pad 1 [Net-(U1-Y0)] de R16 sur B.Cu",
+          "uuid": "2c464b74-38a1-4bca-8776-f7572eb5f57c",
+          "pos": {
+            "x": 146.4,
+            "y": 108.0
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_over_copper",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clipped by solder mask",
+      "location": {
+        "x": 154.28,
+        "y": 108.6,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Champ r\u00e9f\u00e9rence de C12",
+          "uuid": "87d0d558-6009-43c6-a0a7-20ee2cb68745",
+          "pos": {
+            "x": 154.28,
+            "y": 108.6
+          }
+        },
+        {
+          "description": "Pad 2 [OSC2] de Y1 sur B.Cu",
+          "uuid": "03663307-e3bf-40f5-87ae-49e6854f6423",
+          "pos": {
+            "x": 158.0625,
+            "y": 107.6
+          }
+        }
+      ]
+    }
+  ]
+}

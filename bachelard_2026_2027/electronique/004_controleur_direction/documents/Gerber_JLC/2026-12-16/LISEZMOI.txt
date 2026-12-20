@@ -1,0 +1,105 @@
+﻿LISEZMOI - fichiers de fabrication JLCPCB de la carte 004_Contrôleur_Direction (V1, BACNAT - 16.12.2026)
+=====================================================================================================
+Version : APRÈS le routage esthétique V2 (17.12.2026), coins arrondis R 5 mm conservés. Régénérée le 17.12.2026 à
+13:08 (Gerbers et perçage), zip de 13:09. Remplace le jeu du 16.12.2026 21:08 (PCB 664503B6...), déplacé sans suppression dans
+  Conceptions électroniques\_archives\2026-12-16\004_gerber_avant_routage_v2\2026-12-16\
+Aucune commande n'a été passée. Les options de commande sont à régler par Nathanaël (voir § 7, inchangé).
+Le dossier garde le nom « 2026-12-16 » (même dossier que la version précédente, remplacé à l'identique).
+
+Fichier à téléverser chez JLCPCB : 004_Controleur_Direction_Gerber_JLC_2026-12-16.zip
+  177 974 octets ; SHA-256 4D1B4D83241B029885ACDD7B5DA92D27179D7B942F1BB4DB2124119AD3A706E1
+  9 fichiers à la racine du zip, noms ASCII sans accent ni espace (= fichiers du dossier gerber\, identiques 9/9 ;
+  contrôle COORD\scripts\004_fab2_zip_controle.py : « entrees 9 ok 9 testzip None »).
+
+1. Source
+---------
+- PCB : Projet KICAD 10.0\004_Contrôleur_Direction\004_Contrôleur_Direction.kicad_pcb
+  938 365 octets, modifié le 17.12.2026 12:28:32
+  SHA-256 2F9193359CB69268EE59EFC2952FF63C04C341803D34FAC4A3446EBDFC7C7384
+  (= SHA contrôlé par la vérification n° 1 du routage V2 : 8 critères sur 8 remplis ; 0 segment hors 45 deg, 0 coude aigu,
+  DRC 0 erreur, 0 non connecté, netcompare 0 différence).
+- Export depuis une COPIE renommée en ASCII (COORD\004\fabrication_2026-12-17_v3\copie_ascii\004_Controleur_Direction.kicad_pcb,
+  SHA identique, relu après export), par kicad-cli 10.0.8, le 17.12.2026 à 13:08:37 : POSTÉRIEUR au .kicad_pcb (12:28:32).
+- Par rapport au jeu du 16.12 21:08 (lignes de date exclues) : Edge_Cuts (.gm1) et NPTH.drl identiques (0 ligne différente) ;
+  F.Mask et B.Mask : 2 lignes de différence ; PTH.drl : 26 lignes (44 vias au lieu de 46) ; F.Cu, B.Cu et F.Silkscreen /
+  B.Silkscreen changent (nouveau routage V2, remplissages GND, textes de bornes DRIVER CL86T / RETOURS / COMMANDE / SORTIE 5V
+  et TP déplacés).
+
+2. Carte
+--------
+- Contour (Edge.Cuts) : 100,0 × 54,0 mm hors tout, de (100 ; 60) à (200 ; 114) mm (repère KiCad), un seul contour fermé de
+  8 éléments : 4 droites (90,0 / 44,0 / 90,0 / 44,0 mm) + 4 arcs de 90 deg, rayon 5,000 mm, centrés sur les 4 trous M3
+  (105 ; 65), (195 ; 65), (105 ; 109), (195 ; 109) : écart centre d'arc - trou 0,000 mm (mesuré dans le Gerber et le NPTH.drl,
+  COORD\scripts\004_fab2_contour_arcs.py). Trait 0,15 mm. Bord du trou -> bord de carte 3,40 mm.
+- 2 couches cuivre (F.Cu, B.Cu), FR-4, 1,6 mm, cuivre extérieur 35 µm (1 oz).
+- Composants : tous sur la face avant (52 empreintes F.Cu, 0 sur B.Cu ; 31 CMS, 20 traversantes).
+- Vias : couverts de vernis (« tented ») : aucune ouverture de masque sur les 44 vias.
+
+3. Couches incluses (Gerber X2, attributs de netlist, extensions Protel, coordonnées 4.6 mm)
+--------------------------------------------------------------------------------------------
+  004_Controleur_Direction-F_Cu.gtl           cuivre face avant      (X2 Copper,L1,Top ; 313 attributs TO.N)
+  004_Controleur_Direction-B_Cu.gbl           cuivre face arrière    (X2 Copper,L2,Bot ; 116 attributs TO.N)
+  004_Controleur_Direction-F_Mask.gts         vernis épargne avant
+  004_Controleur_Direction-B_Mask.gbs         vernis épargne arrière
+  004_Controleur_Direction-F_Silkscreen.gto   sérigraphie avant      (masque soustrait)
+  004_Controleur_Direction-B_Silkscreen.gbo   sérigraphie arrière    (masque soustrait ; textes en miroir)
+  004_Controleur_Direction-Edge_Cuts.gm1      contour                (4 droites + 4 arcs)
+  004_Controleur_Direction-PTH.drl            perçages métallisés    (Excellon, mm, décimal, origine absolue)
+  004_Controleur_Direction-NPTH.drl           perçages non métallisés
+  Non inclus (volontairement) : pâte F.Paste/B.Paste, fichier job .gbrjob (gardé dans gerber\), cartes de perçage PDF
+  et rapport de perçage (dans controle\).
+
+4. Trous (fichiers Excellon = PCB)
+----------------------------------
+  PTH.drl  : 89 trous = 44 vias Ø 0,30 mm + 45 trous de composants (18 × 0,76 ; 11 × 1,00 ; 16 × 1,30 mm)
+  NPTH.drl : 10 trous = 4 × 3,20 mm (fixations M3, centres des arcs) + 6 × 3,25 mm (ergots des 3 RJ12)
+  Total 99 = pcbcheck.py : 44 vias + 45 PTH + 10 NPTH (la version du 16.12 avait 46 vias / 101 trous : le routage V2 a
+  retiré 2 vias nets). Trous oblongs : 0.
+
+5. Réglages d'export (identiques à la version du 16.12, lus dans « kicad-cli pcb export gerbers --help » et « ... drill --help »)
+------------------------------------------------------------------------------------------------------------------------------
+  kicad-cli pcb export gerbers -o <dossier> -l F.Cu,B.Cu,F.Mask,B.Mask,F.Silkscreen,B.Silkscreen,Edge.Cuts
+            --subtract-soldermask --check-zones --precision 6 004_Controleur_Direction.kicad_pcb
+  kicad-cli pcb export drill -o <dossier> --format excellon --drill-origin absolute --excellon-zeros-format decimal
+            --excellon-oval-format alternate -u mm --excellon-separate-th 004_Controleur_Direction.kicad_pcb
+            (+ --generate-map --map-format pdf --generate-report --report-path ... pour controle\ ; les .drl des deux
+            exports sont identiques, SHA-256 vérifié)
+
+6. Contrôles faits (dossier controle\)
+--------------------------------------
+- controle_gerber.json (COORD\scripts\004_fab_gerber_controle.py) : 7 Gerbers en 4.6 mm, unité mm, X2 présent ; contour
+  Gerber (100-200 × 60-114) = pcbcheck ; 99 trous Excellon = pcbcheck ; 2 fichiers de perçage ; dates des fichiers
+  (13:08:37) > date du .kicad_pcb (12:28:32) : 0 échec.
+- Arcs du contour : fermé (0 extrémité non appariée), 4 arcs de 90,0 deg, rayon 5,000 mm, centres = trous M3 (écart 0,000 mm).
+- png\ : une image par couche rendue DEPUIS LES GERBERS par pygerber (COORD\scripts\venv_gerber,
+  « pygerber render raster -t infer -i png -p rgb -d 20 », 20 points/mm), plus l'image des 99 trous avec le contour à arcs
+  (004_fab2_percage_png.py). Toutes regardées le 17.12 :
+    Edge_Cuts    : un seul contour fermé, 4 coins arrondis, rien d'autre ;
+    F_Cu         : plan GND rempli qui suit les coins, pistes à 0/45/90 deg, textes cuivre PEND+/ALM+/DIR-/PUL-/GND/+5V/
+                   12V/VDD/B/A/GND en réserve ;
+    B_Cu         : plan GND, pistes (A, B, DIR, etc.), textes en miroir « 004_Contrôleur_Direction V1 » et
+                   « BACNAT - 16.12.2026 » en réserve ;
+    F_Mask       : ouvertures des pastilles et trous NPTH, aucune ouverture de via ;
+    B_Mask       : ouvertures des seules pastilles traversantes et trous NPTH, aucune ouverture de via ;
+    F_Silkscreen : références, légendes DRIVER CL86T / RETOURS PEND+ ALM+ / COMMANDE DIR- PUL- / SORTIE 5V GND +5V,
+                   J10 GND / 5V EXT, JP1 EXT / BUS 1 2 3, « Tout droit ! », ENTREE 5V EXT, logo EPTM ;
+    B_Silkscreen : 4 hexagones des entretoises M3, « 1 pas = 0,36° », « JP2 = fin de bus », textes V1 / BACNAT, en miroir ;
+    perçage      : 89 PTH (noir) + 10 NPTH (rouge), les 4 M3 au centre des 4 arcs.
+- DRC de la vérification n° 1 du routage V2 (même SHA, COORD\004\verification_routage_v2_1.md) : 0 erreur, 0 non connecté,
+  parité 0 ; 29 avertissements de sérigraphie seulement ; DRC JLC (audit_JLC.kicad_dru) 0 violation de cuivre ou de perçage ;
+  pcbcheck.py : 15 violations, toutes couvertes par les dérogations D-004-04 et D-004-06 (pcbcheck_derog.py : 0 non couverte).
+  Je n'ai pas relancé le DRC ici (SORTIES seulement) : pcbcheck relancé sur la copie d'export donne les mêmes 15 violations.
+
+7. Options de commande JLCPCB à choisir (RECOMMANDATIONS ; inchangées par rapport au jeu du 16.12)
+------------------------------------------------------------------------------------------------
+  FR-4, 2 couches, 100 × 54 mm, 5 pièces, Single PCB, 1,6 mm, vert, sérigraphie blanche, LeadFree HASL, 1 oz,
+  vias couverts (« Tented »), Mark on PCB : Remove Mark, test Flying Probe, pas d'assemblage ni de pochoir.
+  (Pages JLC citées et justifications : voir la version archivée du LISEZMOI, § 7.)
+
+8. Autres documents
+-------------------
+- Documents\Implantation\004_Controleur_Direction_Implantation_face_avant.pdf (3 pages A4 paysage, régénéré le 17.12) et
+  ..._Liste_montage.xlsx / .pdf (52 références, 12 polarisées).
+- Documents\BOM\004_Liste_Composants.xlsx : NON régénérée (non demandée) ; elle date du 16.12 21:14.
+- Si le PCB est retouché, son SHA-256 change : refaire TOUT ce dossier avant de commander.
+

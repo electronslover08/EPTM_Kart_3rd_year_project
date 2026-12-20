@@ -1,0 +1,1103 @@
+{
+  "board": "N:\\A_EPTM\\Professionel\\EPTM_Troisieme_annee\\Inf-Z_PROJET\\Conceptions \u00e9lectroniques\\004_Contr\u00f4leur_Direction\\Projet KICAD 10.0\\004_Contr\u00f4leur_Direction\\004_Contr\u00f4leur_Direction.kicad_pcb",
+  "timestamp": "2026-12-11T14:46:09",
+  "total_violations": 39,
+  "violation_counts": {
+    "silk_overlap": 14,
+    "silk_over_copper": 19,
+    "nonmirrored_text_on_back_layer": 6
+  },
+  "severity_counts": {
+    "error": 0,
+    "warning": 39,
+    "info": 0
+  },
+  "category_counts": {
+    "violations": 39
+  },
+  "violations": [
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 136.772936,
+        "y": 78.935,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Segment de R10 sur F.Silkscreen",
+          "uuid": "30cf0cf3-50c2-4b19-b339-4d0dfb3e4c76",
+          "pos": {
+            "x": 136.772936,
+            "y": 78.935
+          }
+        },
+        {
+          "description": "Champ r\u00e9f\u00e9rence de R9",
+          "uuid": "a5e1e956-e647-469a-a8ba-b9cd409f4a73",
+          "pos": {
+            "x": 137.0,
+            "y": 78.95
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 137.0,
+        "y": 76.55,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Champ r\u00e9f\u00e9rence de R10",
+          "uuid": "29c3555d-f403-45a8-8b67-ffa072315acc",
+          "pos": {
+            "x": 137.0,
+            "y": 76.55
+          }
+        },
+        {
+          "description": "Segment de R11 sur F.Silkscreen",
+          "uuid": "3cf35acc-894b-43ce-93e7-bfb1e9e7b6db",
+          "pos": {
+            "x": 136.772936,
+            "y": 76.535
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 136.772936,
+        "y": 69.335,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Segment de R6 sur F.Silkscreen",
+          "uuid": "300fa998-5fd7-4533-843c-e63261fac72e",
+          "pos": {
+            "x": 136.772936,
+            "y": 69.335
+          }
+        },
+        {
+          "description": "Champ r\u00e9f\u00e9rence de R13",
+          "uuid": "facb1a79-4ab3-4eae-8849-14b43502eae7",
+          "pos": {
+            "x": 137.0,
+            "y": 69.35
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 143.96,
+        "y": 74.665,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Segment de D5 sur F.Silkscreen",
+          "uuid": "39872cae-95ee-4725-8d37-7ae3550e7b86",
+          "pos": {
+            "x": 143.96,
+            "y": 74.665
+          }
+        },
+        {
+          "description": "Champ r\u00e9f\u00e9rence de D6",
+          "uuid": "6624ea38-aa17-425f-978e-55ea2528d66a",
+          "pos": {
+            "x": 141.5,
+            "y": 75.22
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 143.96,
+        "y": 72.265,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Segment de D6 sur F.Silkscreen",
+          "uuid": "5508ec39-97cd-487a-9aa7-70a3c075b718",
+          "pos": {
+            "x": 143.96,
+            "y": 72.265
+          }
+        },
+        {
+          "description": "Champ r\u00e9f\u00e9rence de D7",
+          "uuid": "9b0c343d-17a2-4eaf-aed9-414b927a304a",
+          "pos": {
+            "x": 141.5,
+            "y": 72.82
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 141.5,
+        "y": 70.42,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Champ r\u00e9f\u00e9rence de D1",
+          "uuid": "aad93939-c9f3-40e9-a714-b2e735f64fc0",
+          "pos": {
+            "x": 141.5,
+            "y": 70.42
+          }
+        },
+        {
+          "description": "Segment de D7 sur F.Silkscreen",
+          "uuid": "b2fe9b5e-176a-471f-844b-b6b2dc2c11dc",
+          "pos": {
+            "x": 143.96,
+            "y": 69.865
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 137.0,
+        "y": 71.75,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Champ r\u00e9f\u00e9rence de R12",
+          "uuid": "357967ba-46fc-45a2-988d-c946f2963724",
+          "pos": {
+            "x": 137.0,
+            "y": 71.75
+          }
+        },
+        {
+          "description": "Segment de R13 sur F.Silkscreen",
+          "uuid": "4812a1bb-7d55-4ea0-be70-4d9df8652867",
+          "pos": {
+            "x": 136.772936,
+            "y": 71.735
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 137.0,
+        "y": 74.15,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Champ r\u00e9f\u00e9rence de R11",
+          "uuid": "46fcbfe3-c674-46a7-84d9-482bc873897d",
+          "pos": {
+            "x": 137.0,
+            "y": 74.15
+          }
+        },
+        {
+          "description": "Segment de R12 sur F.Silkscreen",
+          "uuid": "a8ab6fb6-6f72-49ab-a085-f20762fe2c68",
+          "pos": {
+            "x": 136.772936,
+            "y": 74.135
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 141.5,
+        "y": 80.02,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Champ r\u00e9f\u00e9rence de D4",
+          "uuid": "3c7ad712-e343-497f-aefa-24563c632248",
+          "pos": {
+            "x": 141.5,
+            "y": 80.02
+          }
+        },
+        {
+          "description": "Segment de D3 sur F.Silkscreen",
+          "uuid": "93f3bd8e-3851-4454-b184-5f25c2c062e4",
+          "pos": {
+            "x": 143.96,
+            "y": 79.465
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 141.5,
+        "y": 80.02,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Champ r\u00e9f\u00e9rence de D4",
+          "uuid": "3c7ad712-e343-497f-aefa-24563c632248",
+          "pos": {
+            "x": 141.5,
+            "y": 80.02
+          }
+        },
+        {
+          "description": "Segment de D4 sur F.Silkscreen",
+          "uuid": "b5859268-0bab-4393-8a85-c591c7371640",
+          "pos": {
+            "x": 139.9,
+            "y": 79.335
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 143.96,
+        "y": 77.065,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Segment de D4 sur F.Silkscreen",
+          "uuid": "8ef6c98d-e095-49f4-883d-db90294e31b4",
+          "pos": {
+            "x": 143.96,
+            "y": 77.065
+          }
+        },
+        {
+          "description": "Champ r\u00e9f\u00e9rence de D5",
+          "uuid": "ac002003-ce74-4d9d-9623-ec63f0c2ab9f",
+          "pos": {
+            "x": 141.5,
+            "y": 77.62
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 150.0,
+        "y": 82.82,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Champ r\u00e9f\u00e9rence de C5",
+          "uuid": "87528403-d1a4-4d11-851f-86ed3640bb6c",
+          "pos": {
+            "x": 150.0,
+            "y": 82.82
+          }
+        },
+        {
+          "description": "Segment de U2 sur F.Silkscreen",
+          "uuid": "e845daed-9afa-47ab-976e-f1deb8338115",
+          "pos": {
+            "x": 147.8791,
+            "y": 82.1289
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 147.02185,
+        "y": 75.9186,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Texte empreinte de U2 (*)",
+          "uuid": "06e99bf0-e2f7-4fba-9002-e79717bdd724",
+          "pos": {
+            "x": 147.02185,
+            "y": 75.9186
+          }
+        },
+        {
+          "description": "Texte empreinte de U2 (*)",
+          "uuid": "2911dae0-f04d-4a38-8d09-2119856d0f4d",
+          "pos": {
+            "x": 147.02185,
+            "y": 75.9186
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 143.6,
+        "y": 103.5,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Segment de F1 sur F.Silkscreen",
+          "uuid": "3a3d94b9-511d-48e7-b666-89aa375a1a66",
+          "pos": {
+            "x": 143.6,
+            "y": 103.5
+          }
+        },
+        {
+          "description": "Champ r\u00e9f\u00e9rence de JP1",
+          "uuid": "b8f30373-2a36-4793-84f9-9a9cb4e03f33",
+          "pos": {
+            "x": 143.62,
+            "y": 109.0
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_over_copper",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clipped by solder mask",
+      "location": {
+        "x": 137.0,
+        "y": 78.95,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Champ r\u00e9f\u00e9rence de R9",
+          "uuid": "a5e1e956-e647-469a-a8ba-b9cd409f4a73",
+          "pos": {
+            "x": 137.0,
+            "y": 78.95
+          }
+        },
+        {
+          "description": "Pad 1 [LED_CW] de R10 sur F.Cu",
+          "uuid": "c2322d78-7cf4-435e-b918-50f793f8c02d",
+          "pos": {
+            "x": 136.0,
+            "y": 78.2
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_over_copper",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clipped by solder mask",
+      "location": {
+        "x": 137.0,
+        "y": 78.95,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Champ r\u00e9f\u00e9rence de R9",
+          "uuid": "a5e1e956-e647-469a-a8ba-b9cd409f4a73",
+          "pos": {
+            "x": 137.0,
+            "y": 78.95
+          }
+        },
+        {
+          "description": "Pad 2 [Net-(D4-A)] de R10 sur F.Cu",
+          "uuid": "60f8281b-c3fd-4abc-9999-6d0651e061fd",
+          "pos": {
+            "x": 138.0,
+            "y": 78.2
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_over_copper",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clipped by solder mask",
+      "location": {
+        "x": 137.0,
+        "y": 76.55,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Champ r\u00e9f\u00e9rence de R10",
+          "uuid": "29c3555d-f403-45a8-8b67-ffa072315acc",
+          "pos": {
+            "x": 137.0,
+            "y": 76.55
+          }
+        },
+        {
+          "description": "Pad 1 [LED_CCW] de R11 sur F.Cu",
+          "uuid": "183e1510-57f4-491b-b079-c8f90a10bde0",
+          "pos": {
+            "x": 136.0,
+            "y": 75.8
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_over_copper",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clipped by solder mask",
+      "location": {
+        "x": 137.0,
+        "y": 76.55,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Champ r\u00e9f\u00e9rence de R10",
+          "uuid": "29c3555d-f403-45a8-8b67-ffa072315acc",
+          "pos": {
+            "x": 137.0,
+            "y": 76.55
+          }
+        },
+        {
+          "description": "Pad 2 [Net-(D5-A)] de R11 sur F.Cu",
+          "uuid": "7a84a3c8-d7db-4133-b262-cf3c1e4b9781",
+          "pos": {
+            "x": 138.0,
+            "y": 75.8
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_over_copper",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clipped by solder mask",
+      "location": {
+        "x": 137.0,
+        "y": 69.35,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Champ r\u00e9f\u00e9rence de R13",
+          "uuid": "facb1a79-4ab3-4eae-8849-14b43502eae7",
+          "pos": {
+            "x": 137.0,
+            "y": 69.35
+          }
+        },
+        {
+          "description": "Pad 1 [VDD] de R6 sur F.Cu",
+          "uuid": "a8e20226-07d1-4c87-a5c9-ed1c42337cab",
+          "pos": {
+            "x": 136.0,
+            "y": 68.6
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_over_copper",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clipped by solder mask",
+      "location": {
+        "x": 137.0,
+        "y": 74.15,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Champ r\u00e9f\u00e9rence de R11",
+          "uuid": "46fcbfe3-c674-46a7-84d9-482bc873897d",
+          "pos": {
+            "x": 137.0,
+            "y": 74.15
+          }
+        },
+        {
+          "description": "Pad 1 [LED_ALARM] de R12 sur F.Cu",
+          "uuid": "9f171050-3b32-461a-a045-77d7d9c41345",
+          "pos": {
+            "x": 136.0,
+            "y": 73.4
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_over_copper",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clipped by solder mask",
+      "location": {
+        "x": 141.5,
+        "y": 72.82,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Champ r\u00e9f\u00e9rence de D7",
+          "uuid": "9b0c343d-17a2-4eaf-aed9-414b927a304a",
+          "pos": {
+            "x": 141.5,
+            "y": 72.82
+          }
+        },
+        {
+          "description": "Pad 2 [Net-(D6-A)] de D6 sur F.Cu",
+          "uuid": "80cb2055-0278-4d0d-b75f-71a65f357748",
+          "pos": {
+            "x": 140.0125,
+            "y": 73.4
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_over_copper",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clipped by solder mask",
+      "location": {
+        "x": 137.0,
+        "y": 69.35,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Champ r\u00e9f\u00e9rence de R13",
+          "uuid": "facb1a79-4ab3-4eae-8849-14b43502eae7",
+          "pos": {
+            "x": 137.0,
+            "y": 69.35
+          }
+        },
+        {
+          "description": "Pad 2 [Net-(D1-A)] de R6 sur F.Cu",
+          "uuid": "bbd9adec-b902-4ec6-bf31-6c65191ec2db",
+          "pos": {
+            "x": 138.0,
+            "y": 68.6
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_over_copper",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clipped by solder mask",
+      "location": {
+        "x": 141.5,
+        "y": 70.42,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Champ r\u00e9f\u00e9rence de D1",
+          "uuid": "aad93939-c9f3-40e9-a714-b2e735f64fc0",
+          "pos": {
+            "x": 141.5,
+            "y": 70.42
+          }
+        },
+        {
+          "description": "Pad 2 [Net-(D7-A)] de D7 sur F.Cu",
+          "uuid": "2c1bcaec-16c5-4b74-8604-813ce50d5b2a",
+          "pos": {
+            "x": 140.0125,
+            "y": 71.0
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_over_copper",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clipped by solder mask",
+      "location": {
+        "x": 137.0,
+        "y": 71.75,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Champ r\u00e9f\u00e9rence de R12",
+          "uuid": "357967ba-46fc-45a2-988d-c946f2963724",
+          "pos": {
+            "x": 137.0,
+            "y": 71.75
+          }
+        },
+        {
+          "description": "Pad 2 [Net-(D7-A)] de R13 sur F.Cu",
+          "uuid": "e6ae46f2-0267-4f6e-997e-fc64b2c0d274",
+          "pos": {
+            "x": 138.0,
+            "y": 71.0
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_over_copper",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clipped by solder mask",
+      "location": {
+        "x": 137.0,
+        "y": 71.75,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Champ r\u00e9f\u00e9rence de R12",
+          "uuid": "357967ba-46fc-45a2-988d-c946f2963724",
+          "pos": {
+            "x": 137.0,
+            "y": 71.75
+          }
+        },
+        {
+          "description": "Pad 1 [LED_PEND] de R13 sur F.Cu",
+          "uuid": "662fe502-2a73-43bb-a223-6eb7aa15ec0b",
+          "pos": {
+            "x": 136.0,
+            "y": 71.0
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_over_copper",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clipped by solder mask",
+      "location": {
+        "x": 137.0,
+        "y": 74.15,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Champ r\u00e9f\u00e9rence de R11",
+          "uuid": "46fcbfe3-c674-46a7-84d9-482bc873897d",
+          "pos": {
+            "x": 137.0,
+            "y": 74.15
+          }
+        },
+        {
+          "description": "Pad 2 [Net-(D6-A)] de R12 sur F.Cu",
+          "uuid": "ea884dc9-719b-4bb1-963d-f4f551a03b05",
+          "pos": {
+            "x": 138.0,
+            "y": 73.4
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_over_copper",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clipped by solder mask",
+      "location": {
+        "x": 141.5,
+        "y": 70.42,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Champ r\u00e9f\u00e9rence de D1",
+          "uuid": "aad93939-c9f3-40e9-a714-b2e735f64fc0",
+          "pos": {
+            "x": 141.5,
+            "y": 70.42
+          }
+        },
+        {
+          "description": "Pad 1 [GND] de D7 sur F.Cu",
+          "uuid": "e77b5940-0530-4951-a66b-41188c90a4d3",
+          "pos": {
+            "x": 142.9875,
+            "y": 71.0
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_over_copper",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clipped by solder mask",
+      "location": {
+        "x": 141.5,
+        "y": 80.02,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Champ r\u00e9f\u00e9rence de D4",
+          "uuid": "3c7ad712-e343-497f-aefa-24563c632248",
+          "pos": {
+            "x": 141.5,
+            "y": 80.02
+          }
+        },
+        {
+          "description": "Pad 1 [GND] de D3 sur F.Cu",
+          "uuid": "8a908a43-9754-49ec-aad8-6bca4a553a1d",
+          "pos": {
+            "x": 142.9875,
+            "y": 80.6
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_over_copper",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clipped by solder mask",
+      "location": {
+        "x": 141.5,
+        "y": 77.62,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Champ r\u00e9f\u00e9rence de D5",
+          "uuid": "ac002003-ce74-4d9d-9623-ec63f0c2ab9f",
+          "pos": {
+            "x": 141.5,
+            "y": 77.62
+          }
+        },
+        {
+          "description": "Pad 1 [GND] de D4 sur F.Cu",
+          "uuid": "c4cb6623-2816-47d7-b6ad-840add89cd30",
+          "pos": {
+            "x": 142.9875,
+            "y": 78.2
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_over_copper",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clipped by solder mask",
+      "location": {
+        "x": 141.5,
+        "y": 80.02,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Champ r\u00e9f\u00e9rence de D4",
+          "uuid": "3c7ad712-e343-497f-aefa-24563c632248",
+          "pos": {
+            "x": 141.5,
+            "y": 80.02
+          }
+        },
+        {
+          "description": "Pad 2 [Net-(D3-A)] de D3 sur F.Cu",
+          "uuid": "c2dfffa5-8147-475c-89a9-ec1bb6675a02",
+          "pos": {
+            "x": 140.0125,
+            "y": 80.6
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_over_copper",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clipped by solder mask",
+      "location": {
+        "x": 141.5,
+        "y": 75.22,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Champ r\u00e9f\u00e9rence de D6",
+          "uuid": "6624ea38-aa17-425f-978e-55ea2528d66a",
+          "pos": {
+            "x": 141.5,
+            "y": 75.22
+          }
+        },
+        {
+          "description": "Pad 2 [Net-(D5-A)] de D5 sur F.Cu",
+          "uuid": "e267b092-cb11-4d7b-84da-5784ac60c930",
+          "pos": {
+            "x": 140.0125,
+            "y": 75.8
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_over_copper",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clipped by solder mask",
+      "location": {
+        "x": 141.5,
+        "y": 77.62,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Champ r\u00e9f\u00e9rence de D5",
+          "uuid": "ac002003-ce74-4d9d-9623-ec63f0c2ab9f",
+          "pos": {
+            "x": 141.5,
+            "y": 77.62
+          }
+        },
+        {
+          "description": "Pad 2 [Net-(D4-A)] de D4 sur F.Cu",
+          "uuid": "bf6cda11-b96b-4e20-9002-f4feacba1c97",
+          "pos": {
+            "x": 140.0125,
+            "y": 78.2
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_over_copper",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clipped by solder mask",
+      "location": {
+        "x": 141.5,
+        "y": 75.22,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Champ r\u00e9f\u00e9rence de D6",
+          "uuid": "6624ea38-aa17-425f-978e-55ea2528d66a",
+          "pos": {
+            "x": 141.5,
+            "y": 75.22
+          }
+        },
+        {
+          "description": "Pad 1 [GND] de D5 sur F.Cu",
+          "uuid": "82c2fb35-3826-4aaf-b628-0d8db6d2cb53",
+          "pos": {
+            "x": 142.9875,
+            "y": 75.8
+          }
+        }
+      ]
+    },
+    {
+      "type": "nonmirrored_text_on_back_layer",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Non-Mirrored text on back layer",
+      "location": {
+        "x": 176.0,
+        "y": 105.5,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Texte PCB 'DIRECTION' surB.Cu",
+          "uuid": "e434a957-5e29-43bf-b8c9-2539c5475abb",
+          "pos": {
+            "x": 176.0,
+            "y": 105.5
+          }
+        }
+      ]
+    },
+    {
+      "type": "nonmirrored_text_on_back_layer",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Non-Mirrored text on back layer",
+      "location": {
+        "x": 176.0,
+        "y": 108.0,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Texte PCB 'V1.0 NATBAC' surB.Cu",
+          "uuid": "bf13c115-d1d6-4351-ab30-0e3644bab55e",
+          "pos": {
+            "x": 176.0,
+            "y": 108.0
+          }
+        }
+      ]
+    },
+    {
+      "type": "nonmirrored_text_on_back_layer",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Non-Mirrored text on back layer",
+      "location": {
+        "x": 176.0,
+        "y": 110.5,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Texte PCB '11.12.2026' surB.Cu",
+          "uuid": "86bfed0d-e809-4df2-a6e0-9d52a1e2987c",
+          "pos": {
+            "x": 176.0,
+            "y": 110.5
+          }
+        }
+      ]
+    },
+    {
+      "type": "nonmirrored_text_on_back_layer",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Non-Mirrored text on back layer",
+      "location": {
+        "x": 176.0,
+        "y": 105.5,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Texte PCB 'DIRECTION' surB.Silkscreen",
+          "uuid": "c85b35d0-b7bc-4a04-aaef-5b823e5e5e6f",
+          "pos": {
+            "x": 176.0,
+            "y": 105.5
+          }
+        }
+      ]
+    },
+    {
+      "type": "nonmirrored_text_on_back_layer",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Non-Mirrored text on back layer",
+      "location": {
+        "x": 176.0,
+        "y": 108.0,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Texte PCB 'V1.0 NATBAC' surB.Silkscreen",
+          "uuid": "9fe9b869-0137-45c5-8771-a2468d8dd71a",
+          "pos": {
+            "x": 176.0,
+            "y": 108.0
+          }
+        }
+      ]
+    },
+    {
+      "type": "nonmirrored_text_on_back_layer",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Non-Mirrored text on back layer",
+      "location": {
+        "x": 176.0,
+        "y": 110.5,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Texte PCB '11.12.2026' surB.Silkscreen",
+          "uuid": "c4bc1f4f-c808-418d-a148-7260bb0c5c15",
+          "pos": {
+            "x": 176.0,
+            "y": 110.5
+          }
+        }
+      ]
+    }
+  ]
+}

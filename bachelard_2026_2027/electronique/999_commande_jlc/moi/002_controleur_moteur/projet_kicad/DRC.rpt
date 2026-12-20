@@ -1,0 +1,76 @@
+** Drc report for 002_Contrôleur_MOTEUR.kicad_pcb **
+** Created on 2026-12-04T12:37:05 **
+** Report includes: Errors, Warnings **
+
+** Found 15 DRC violations **
+[annular_width]: Largeur des anneaux (règle 'Eurocircuits : anneau des vias 0,175 mm' largeur d'anneau min 6,89 mils; réelle 5,91 mils)
+    Rule: Eurocircuits : anneau des vias 0,175 mm; error
+    @(5621.07 mils, 3494.75 mils): Via [VDD] on F.Cu - B.Cu
+[annular_width]: Largeur des anneaux (règle 'Eurocircuits : anneau des vias 0,175 mm' largeur d'anneau min 6,89 mils; réelle 5,91 mils)
+    Rule: Eurocircuits : anneau des vias 0,175 mm; error
+    @(5149.61 mils, 3895.67 mils): Via [VDD] on F.Cu - B.Cu
+[clearance]: Violation d'isolation (netclasse 'GND' isolation 11,81 mils; réel 9,53 mils)
+    Rule: netclasse 'GND'; error
+    @(6271.42 mils, 5834.49 mils): Track [Net-(J2-Pin_3)] on B.Cu, length 506.22 mils
+    @(5942.13 mils, 5763.78 mils): PTH pad 1 [GND] of J3
+[clearance]: Violation d'isolation (netclasse 'Default' isolation 11,81 mils; réel 7,80 mils)
+    Rule: netclasse 'Default'; error
+    @(5450.71 mils, 5060.24 mils): Track [CMD_MES] on F.Cu, length 659.76 mils
+    @(5511.81 mils, 5160.24 mils): Pad 4 [CTRL_MES] of K2 on F.Cu
+[clearance]: Violation d'isolation (netclasse 'Alim_5V' isolation 11,81 mils; réel 8,86 mils)
+    Rule: netclasse 'Alim_5V'; error
+    @(5650.75 mils, 4091.97 mils): Track [PCB_ADC] on F.Cu, length 1133.19 mils
+    @(5562.99 mils, 4393.70 mils): Pad 1 [VDD] of C6 on F.Cu
+[clearance]: Violation d'isolation (netclasse 'Default' isolation 11,81 mils; réel 7,80 mils)
+    Rule: netclasse 'Default'; error
+    @(5019.69 mils, 5260.24 mils): Pad 5 [PCB_IN] of K5 on F.Cu
+    @(4958.58 mils, 5187.09 mils): Track [PCB_OUT] on F.Cu, length 57.52 mils
+[clearance]: Violation d'isolation (netclasse 'Default' isolation 11,81 mils; réel 7,95 mils)
+    Rule: netclasse 'Default'; error
+    @(4820.79 mils, 5214.65 mils): Track [CTRL_OUT] on F.Cu, length 323.07 mils
+    @(4628.03 mils, 5160.24 mils): Track [CTRL_IN] on F.Cu, length 233.07 mils
+[clearance]: Violation d'isolation (netclasse 'Default' isolation 11,81 mils; réel 7,80 mils)
+    Rule: netclasse 'Default'; error
+    @(5019.69 mils, 5260.24 mils): Pad 5 [PCB_IN] of K5 on F.Cu
+    @(4958.58 mils, 5244.61 mils): Track [PCB_OUT] on F.Cu, length 22.08 mils
+[clearance]: Violation d'isolation (netclasse 'Default' isolation 11,81 mils; réel 7,95 mils)
+    Rule: netclasse 'Default'; error
+    @(4820.79 mils, 5537.72 mils): Track [CTRL_OUT] on F.Cu, length 319.70 mils
+    @(4792.83 mils, 5325.04 mils): Track [CTRL_IN] on F.Cu, length 315.75 mils
+[clearance]: Violation d'isolation (règle 'Pastilles TQFP U3 : isolation 0,24 mm' isolation 9,45 mils; réel 5,91 mils)
+    Rule: Pastilles TQFP U3 : isolation 0,24 mm; error
+    @(5149.61 mils, 3846.46 mils): Pad 29 [GND] of U3 on F.Cu
+    @(5149.61 mils, 3895.67 mils): Via [VDD] on F.Cu - B.Cu
+[starved_thermal]: Connexion de frein thermique à la zone incomplète (couche F.Cu ; zone nbre min de rayons 2 ; réel 1)
+    Local override; error
+    @(3937.01 mils, 2755.91 mils): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(6477.95 mils, 3509.06 mils): PTH pad 2 [GND] of J9
+[starved_thermal]: Connexion de frein thermique à la zone incomplète (couche F.Cu ; zone nbre min de rayons 2 ; réel 1)
+    Local override; error
+    @(3937.01 mils, 2755.91 mils): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(6377.95 mils, 3359.06 mils): PTH pad 5 [GND] of J9
+[starved_thermal]: Connexion de frein thermique à la zone incomplète (couche F.Cu ; zone nbre min de rayons 2 ; réel 1)
+    Local override; error
+    @(3937.01 mils, 2755.91 mils): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(5149.61 mils, 3846.46 mils): Pad 29 [GND] of U3 on F.Cu
+[starved_thermal]: Connexion de frein thermique à la zone incomplète (couche F.Cu ; zone nbre min de rayons 2 ; réel 1)
+    Local override; error
+    @(3937.01 mils, 2755.91 mils): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(6012.76 mils, 3539.57 mils): Pad 5 [GND] of U2 on F.Cu
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(5788.26 mils, 3323.57 mils): Footprint text of U2 (*)
+    @(5788.26 mils, 3323.57 mils): Footprint text of U2 (*)
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

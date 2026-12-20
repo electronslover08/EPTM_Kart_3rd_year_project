@@ -1,0 +1,136 @@
+{
+ "edge": "N:\\A_EPTM\\Professionel\\EPTM_Troisieme_annee\\Inf-Z_PROJET\\_agents_pcb_2026-12-11\\coordination\\003\\sorties_routage_v2\\export\\gerber\\003_Controleur_Phares_Aileron_Urgence-Edge_Cuts.gm1",
+ "npth": "N:\\A_EPTM\\Professionel\\EPTM_Troisieme_annee\\Inf-Z_PROJET\\_agents_pcb_2026-12-11\\coordination\\003\\sorties_routage_v2\\export\\gerber\\003_Controleur_Phares_Aileron_Urgence-NPTH.drl",
+ "elements": 8,
+ "lignes": 4,
+ "arcs": 4,
+ "ferme": true,
+ "extremites_non_appariees": [],
+ "bbox_mm": [
+  100.0,
+  70.0,
+  204.3,
+  152.0
+ ],
+ "largeur_mm": 104.3,
+ "hauteur_mm": 82.0,
+ "trous_npth_diametre": 3.2,
+ "trous_npth_trouves": [
+  [
+   105.0,
+   76.0
+  ],
+  [
+   105.0,
+   147.0
+  ],
+  [
+   199.3,
+   76.0
+  ],
+  [
+   199.3,
+   147.0
+  ]
+ ],
+ "detail_arcs": [
+  {
+   "centre": [
+    105.0,
+    75.0
+   ],
+   "rayon_mm": 5.0,
+   "rayon_fin_mm": 5.0,
+   "angle_deg": 90.0,
+   "debut": [
+    100.0,
+    75.0
+   ],
+   "fin": [
+    105.0,
+    70.0
+   ],
+   "trou_le_plus_proche": [
+    105.0,
+    76.0
+   ],
+   "ecart_centre_trou_mm": 1.0,
+   "distance_trou_bord_mm": 3.4
+  },
+  {
+   "centre": [
+    105.0,
+    147.0
+   ],
+   "rayon_mm": 5.0,
+   "rayon_fin_mm": 5.0,
+   "angle_deg": 90.0,
+   "debut": [
+    105.0,
+    152.0
+   ],
+   "fin": [
+    100.0,
+    147.0
+   ],
+   "trou_le_plus_proche": [
+    105.0,
+    147.0
+   ],
+   "ecart_centre_trou_mm": 0.0,
+   "distance_trou_bord_mm": 3.4
+  },
+  {
+   "centre": [
+    199.3,
+    75.0
+   ],
+   "rayon_mm": 5.0,
+   "rayon_fin_mm": 5.0,
+   "angle_deg": 90.0,
+   "debut": [
+    199.3,
+    70.0
+   ],
+   "fin": [
+    204.3,
+    75.0
+   ],
+   "trou_le_plus_proche": [
+    199.3,
+    76.0
+   ],
+   "ecart_centre_trou_mm": 1.0,
+   "distance_trou_bord_mm": 3.4
+  },
+  {
+   "centre": [
+    199.3,
+    147.0
+   ],
+   "rayon_mm": 5.0,
+   "rayon_fin_mm": 5.0,
+   "angle_deg": 90.0,
+   "debut": [
+    204.3,
+    147.0
+   ],
+   "fin": [
+    199.3,
+    152.0
+   ],
+   "trou_le_plus_proche": [
+    199.3,
+    147.0
+   ],
+   "ecart_centre_trou_mm": 0.0,
+   "distance_trou_bord_mm": 3.4
+  }
+ ],
+ "longueurs_lignes_mm": [
+  72.0,
+  94.3,
+  94.3,
+  72.0
+ ]
+}
